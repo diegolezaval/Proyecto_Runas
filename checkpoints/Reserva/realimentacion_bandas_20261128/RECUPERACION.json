@@ -1,0 +1,16 @@
+{
+  "base": "9ac5a72aa94c4b5cd86f388f5973c5adecd4ecee",
+  "sha256": {
+    "checkpoints/Reserva/realimentacion_bandas_20261128/comparar.py": "0f300e26cc6c6dd7c3b0e1934ba30ac9805ea182e7014dc0451653720466cf82",
+    "checkpoints/Reserva/realimentacion_bandas_20261128/resultado.json": "dac30a3efc3b097eac2cc1105b626115d1227e75bd12b1f9f836c6216a552100",
+    "checkpoints/Reserva/nucleo_carga_fija_20261127/continuar.py": "2a649c87082cd57498d2df319d13af44c16f5351e478ef30e01a96dad19f51f7",
+    "checkpoints/Reserva/desplazamiento_local_20261127/desplazar.py": "f5b1c2f0b1f53b45961473fef9cd3b4eddd1342fbe68eb9d1e6f224f207b9d21"
+  },
+  "numero_reproducciones": 2,
+  "metodo": "Segundo clon remoto limpio en la misma base, con los tres mismos archivos de código. OPENBLAS_NUM_THREADS=1 python3 comparar.py y cmp devuelven coincidencia exacta.",
+  "prefijo": 23.25,
+  "primer_no_acreditado": 23.375,
+  "bandas_limitantes": [
+    "60<=r<160"
+  ]
+}

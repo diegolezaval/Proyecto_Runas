@@ -143,6 +143,13 @@ class Comparison:
             if feedback_cap is not None:
                 fb=np.minimum(fb,feedback_cap)
             if _<3: x=rhs+self.K[0]*(shifted+fb)
+        if getattr(self,"feedback_diagnostic",False):
+            self.feedback_terms=dict(
+                global_=max(remainder)*x,
+                mascara=np.linalg.norm(self.mask*(remainder*x),axis=1),
+                celular=feedback_cap,
+                aplicada=fb.copy(),
+                rem=np.asarray(remainder).copy())
         self.history.append(Fj+fb+shifted)
         e=ne+np.sum(self.E[:j+1]*self.history[::-1],axis=0)
         pt=np.minimum(self.inv*x,self.vol*x+self.res*e)

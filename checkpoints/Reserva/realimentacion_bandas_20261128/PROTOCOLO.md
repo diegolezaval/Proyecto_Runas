@@ -1,0 +1,5 @@
+# Resto exterior promediado en la comparación de bandas
+
+Base 9ac5a72aa94c4b5cd86f388f5973c5adecd4ecee. Recuperar s=23,25 con el método anterior y registrar las tres cotas efectivas de fuerza: global, máscara por banda y techo celular. Identificar qué mínimo determina 60–160. Repetir a igual entrada y radios promediando el radio polinómico del resto en r≥40 con Simpson antes del máximo por banda. Conservar el radio de referencia, las dos bandas interiores y el Jacobiano físico para carga, interfaz y núcleo. Aplicar solo un mayorante no negativo menor o igual que el previo. Mantener el techo celular integrado del ensayo anterior.
+
+Hacer un cribado con las últimas 32 emisiones empleando las cajas y presupuestos antiguos. Seleccionar la primera ventana candidata de 4, 8, 16 o 32 emisiones según los mismos núcleos, saltos, X, E y coeficientes puntuales. Esa proyección no modifica ningún historial. Repetir causalmente recalculando todos los intervalos activados y conservando exactamente el prefijo anterior a la activación. Verificar todas las cajas y los cinco radios. Reproducir en otro clon limpio. No cambiar ventanas de corona, umbrales ni piloto.

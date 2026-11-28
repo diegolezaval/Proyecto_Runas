@@ -51,7 +51,7 @@ class Core:
                     no_lineal=nl,prescrita=F,dq=qdot,cinematica=row["pos"],velocidad=row["vel"])
 
 
-def solve(step,march,table,adj=None,observe=None,core_model=None,box_observer=None,radii_policy=None,limit=None,budget_observer=None,shift_refiner=None,feedback_refiner=None,point_refiner=None,core_final_refiner=None):
+def solve(step,march,table,adj=None,observe=None,core_model=None,box_observer=None,radii_policy=None,limit=None,budget_observer=None,shift_refiner=None,feedback_refiner=None,point_refiner=None,core_final_refiner=None,energy_remainder_refiner=None,feedback_diagnostic=False):
     V,S,s,rate=d.floor_operator()
     shapes,rates=d.geometry()
     ext=d.loc.i40
@@ -64,6 +64,8 @@ def solve(step,march,table,adj=None,observe=None,core_model=None,box_observer=No
     prior=json.loads((d.HERE/"resultado.json").read_text())
     assert abs(control-prior["control_lineal_40"])<1e-16
     state=d.Comparison("firmado",shapes,rates,s,rate)
+    if feedback_diagnostic:
+        state.feedback_diagnostic=True
     kernel=Core() if core_model is None else core_model
     ladder=np.array(d.columnas.dense)
     entry=np.zeros(5)
@@ -96,6 +98,11 @@ def solve(step,march,table,adj=None,observe=None,core_model=None,box_observer=No
             parallel=np.minimum(parallel,kernel.uw*physical)
             rem=physical.copy()
             rem[2:]=[max(d.blocks(rad)[b].sum(axis=2).max(axis=1)) for b in d.bands[2:]]
+            if energy_remainder_refiner is not None:
+                refined=np.asarray(energy_remainder_refiner(j,centre,width,cells,rem),float)
+                assert refined.shape==rem.shape and np.array_equal(refined[:2],rem[:2])
+                assert np.all(refined>=0) and np.all(refined<=rem)
+                rem=refined
             cap=None
             fb_cap=None
             while True:
