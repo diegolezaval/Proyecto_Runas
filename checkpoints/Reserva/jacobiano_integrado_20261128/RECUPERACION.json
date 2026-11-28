@@ -1,0 +1,10 @@
+{
+  "base": "531ca4318dab36218d8025d8c66e8d09bca33b2a",
+  "sha256_codigo": "36c67dfec4ed292d8564ff86a8f42b9a2af37ddb14da37a33dd10a8578bce4f5",
+  "sha256_resultado": "930c59e1879eefc99e70d27c9e84cf78b1d0b21d6cabf4187c9a273253db561e",
+  "numero_reproducciones": 2,
+  "metodo": "Dos clones remotos independientes de la misma base. Con OPENBLAS_NUM_THREADS=1 se reproduce cada fila anterior, el contraste fijo y la activación causal. cmp de los resultados devolvió 0.",
+  "prefijo": 23.125,
+  "primer_no_acreditado": 23.25,
+  "bandas_limitantes": ["60<=r<160"]
+}
