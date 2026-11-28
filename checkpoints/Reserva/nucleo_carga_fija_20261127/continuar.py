@@ -51,7 +51,7 @@ class Core:
                     no_lineal=nl,prescrita=F,dq=qdot,cinematica=row["pos"],velocidad=row["vel"])
 
 
-def solve(step,march,table,adj=None,observe=None,core_model=None,box_observer=None,radii_policy=None,limit=None,budget_observer=None,shift_refiner=None,feedback_refiner=None,point_refiner=None,core_final_refiner=None,energy_remainder_refiner=None,feedback_diagnostic=False):
+def solve(step,march,table,adj=None,observe=None,core_model=None,box_observer=None,radii_policy=None,limit=None,budget_observer=None,shift_refiner=None,feedback_refiner=None,point_refiner=None,core_final_refiner=None,energy_remainder_refiner=None,feedback_diagnostic=False,iterative_feedback_refiner=None):
     V,S,s,rate=d.floor_operator()
     shapes,rates=d.geometry()
     ext=d.loc.i40
@@ -66,6 +66,8 @@ def solve(step,march,table,adj=None,observe=None,core_model=None,box_observer=No
     state=d.Comparison("firmado",shapes,rates,s,rate)
     if feedback_diagnostic:
         state.feedback_diagnostic=True
+    if iterative_feedback_refiner is not None:
+        state.iterative_feedback_refiner=iterative_feedback_refiner
     kernel=Core() if core_model is None else core_model
     ladder=np.array(d.columnas.dense)
     entry=np.zeros(5)

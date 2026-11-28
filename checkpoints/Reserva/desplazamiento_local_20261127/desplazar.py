@@ -135,6 +135,7 @@ class Comparison:
         inverse=np.linalg.solve(np.eye(5)-M,np.eye(5))
         assert inverse.min()>=-1e-15
         x=np.maximum(inverse,0)@rhs
+        refine_fb=getattr(self,"iterative_feedback_refiner",None)
         for _ in range(4):
             shifted=np.linalg.norm(self.shift*x,axis=1)
             if shift_cap is not None:
@@ -142,6 +143,11 @@ class Comparison:
             fb=np.minimum(max(remainder)*x,np.linalg.norm(self.mask*(remainder*x),axis=1))
             if feedback_cap is not None:
                 fb=np.minimum(fb,feedback_cap)
+            if refine_fb is not None:
+                refined=refine_fb(j,remainder,self.mask,x)
+                if refined is not None:
+                    assert np.all(refined>=0) and np.all(np.isfinite(refined))
+                    fb=np.minimum(fb,refined)
             if _<3: x=rhs+self.K[0]*(shifted+fb)
         if getattr(self,"feedback_diagnostic",False):
             self.feedback_terms=dict(

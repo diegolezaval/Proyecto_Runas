@@ -1,0 +1,18 @@
+{
+  "base": "682706377ba1f8b97e3cab821b4c168228c76578",
+  "numero_reproducciones": 2,
+  "sha256": {
+    "checkpoints/Reserva/umbral_ponderado_20261128/ponderado.py": "f985974fa956bda92bf3b9e2aa2d803c324af89885c83b8fc5f3d71aa2662eba",
+    "checkpoints/Reserva/umbral_ponderado_20261128/resultado.json": "6dadf9eaec5c692e11f031fd3783b12add8ee9822eee8ddc91fc9663063f9cd5",
+    "checkpoints/Reserva/umbral_ponderado_20261128/resultado.json.gz": "8775c576fa705be1be9f40abe77e5b2f59cf27ae161d855a380a058cae5de87f",
+    "checkpoints/Reserva/umbral_ponderado_20261128/resumen.json": "c8413d69813d653f19564737b7fb882bc01271bb16555d0429a32080b0af47fe",
+    "checkpoints/Reserva/nucleo_carga_fija_20261127/continuar.py": "5f61f3605b8a0ba4f4ef006764576aa42c43c47841b214eec098df8649175085",
+    "checkpoints/Reserva/desplazamiento_local_20261127/desplazar.py": "959bd8f20dc4611c1d1a260991764092dda432932a3621b2920a495cf139e656"
+  },
+  "metodo": "Dos clones remotos limpios de la misma base con los tres mismos archivos de código; OPENBLAS_NUM_THREADS=1 python3 ponderado.py y cmp de resultado.json devuelven igualdad byte por byte; gzip -n -9 sin fecha.",
+  "prefijo": 24.25,
+  "primer_no_acreditado": 24.375,
+  "bandas_limitantes": [
+    "r>=160"
+  ]
+}
