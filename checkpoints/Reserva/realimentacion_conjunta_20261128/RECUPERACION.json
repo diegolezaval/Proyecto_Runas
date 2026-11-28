@@ -1,0 +1,17 @@
+{
+  "base": "7412033f563770e671ef0b5b9572adf9ee53b9a2",
+  "numero_reproducciones": 2,
+  "control_filas": 195,
+  "prefijo": 24.875,
+  "primer_no_acreditado": 25.0,
+  "motivo": "sólo núcleo r<10",
+  "metodo": "Dos clones independientes del mismo HEAD. Se copió sólo conjunto.py a cada clon y se ejecutó OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 conjunto.py. cmp confirmó igualdad byte por byte en los JSON. gzip -n -9 genera el archivo recuperable.",
+  "sha256": {
+    "README.md": "298ca6d9af2e33657fc52ac76dfd89e97f74cd15a9b1146cd5e9e53484db561f",
+    "PROTOCOLO.md": "7b68a7028fa00fb4510735b0f1f41f6bb3aeb2b0d00f5b3f899299d605a6e51a",
+    "conjunto.py": "4a6861831ef8ee9868a397aff5feb2dce0695833a0ae434919cd5b68845e5277",
+    "resumen.json": "7af88d907d1e1573693614486e3932fa7528dfdf2e15ab30673635758215c718",
+    "resultado.json": "9afba843cbaf3db92fc5eff8573991141e60e8b83eaca12ec4e3142333243107",
+    "resultado.json.gz": "4bec22e37e98c9ac4ab63b6c51c16a96cb98bc298625b37630b8488280c3a577"
+  }
+}
