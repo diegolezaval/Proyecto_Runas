@@ -1,0 +1,16 @@
+{
+  "base": "6f25e73b36d364d1964baf76df0ce8ca0d95f2e2",
+  "numero_reproducciones": 2,
+  "hashes": {
+    "desde_cero.py": "fd44f30e161ca6b9de1786ab542df6b2185b1d248abfe6f6da4f5f8752b46a50",
+    "resultado.json": "ba26896a113edc0335d2a0852b37576aa3d4a4686d28d4fec15e10ebdd4b1a42",
+    "resultado.json.gz": "1a10b37a0815d5418a25b34d9d2bb9f782bd6af415df5c63b8673002c729f074",
+    "resumen.json": "82f830e93ac1d6bac9f0b422493ba3d4c4a09b1ed3a5ed5e585c7656a430d455"
+  },
+  "metodo": "Mismo código en dos clones remotos limpios; OPENBLAS_NUM_THREADS=1 python3 desde_cero.py. cmp de resultado.json devuelve 0. Compresión reproducible con gzip -n -9.",
+  "prefijo": 24,
+  "primer_no_acreditado": 24.125,
+  "bandas_limitantes": [
+    "60<=r<160"
+  ]
+}
