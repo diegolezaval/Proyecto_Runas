@@ -1,0 +1,15 @@
+{
+  "base": "1ceec00711ad6f8a820e319fb435d3121a852a2b",
+  "prefijo": 24.25,
+  "primer_no_acreditado": 24.375,
+  "numero_reproducciones": 2,
+  "filas_reproducidas": 195,
+  "metodo": "Dos clones remotos limpios de la misma base. Se copió únicamente el observador nuevo a cada clon, se ejecutó OPENBLAS_NUM_THREADS=1 python3 desglosar.py y cmp confirmó igualdad byte por byte. La marcha publicada y su traza final coincidieron de forma exacta en ambos.",
+  "sha256": {
+    "checkpoints/Reserva/presupuesto_ponderado_20261128/desglosar.py": "b985ca373e5de8f80f5751720514768f743fd4c7d2f93689ba6eab03fda6907f",
+    "checkpoints/Reserva/presupuesto_ponderado_20261128/resultado.json": "b40559f5d894acde9fbd2cc6d7994fd9a0dd74ee8c7146774f64b6ac46738732",
+    "checkpoints/Reserva/presupuesto_ponderado_20261128/README.md": "958a0eb82b3f6a2eea8c0fdb1f74d2579ec497fe4b022e405f51693859bf6a70",
+    "checkpoints/Reserva/presupuesto_ponderado_20261128/PROTOCOLO.md": "c444c32abc7100c1049d11f9606f57c81d79aac3005220b3d89da33fbebf8577",
+    "checkpoints/Reserva/umbral_ponderado_20261128/resultado.json.gz": "8775c576fa705be1be9f40abe77e5b2f59cf27ae161d855a380a058cae5de87f"
+  }
+}
