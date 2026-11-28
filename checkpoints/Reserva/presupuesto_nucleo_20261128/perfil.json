@@ -1,0 +1,63 @@
+{
+  "gamma_control": 0.11464169525701416,
+  "curvatura_control": 0.009969022218456303,
+  "perfiles": [
+    {
+      "rampa": 0.1,
+      "gamma": 0.08503103794321328,
+      "margen": 9.983166136660875e-10,
+      "conmutador_relativo": 0.7417112748776348,
+      "curvatura": 0.028067409335108096,
+      "curvatura_relativa": 2.8154626120849713
+    },
+    {
+      "rampa": 0.15,
+      "gamma": 0.09003266042149884,
+      "margen": 9.981171064405343e-10,
+      "conmutador_relativo": 0.7853395766667218,
+      "curvatura": 0.02091388399412608,
+      "curvatura_relativa": 2.0978871885155237
+    },
+    {
+      "rampa": 0.2,
+      "gamma": 0.0956594271174881,
+      "margen": 9.978774819019403e-10,
+      "conmutador_relativo": 0.8344209050906837,
+      "curvatura": 0.017479683026067505,
+      "curvatura_relativa": 1.7533999466573789
+    },
+    {
+      "rampa": 0.25,
+      "gamma": 0.1020362546244794,
+      "margen": 9.975877911742757e-10,
+      "conmutador_relativo": 0.8900448863367317,
+      "curvatura": 0.01555724071545228,
+      "curvatura_relativa": 1.5605583350642096
+    },
+    {
+      "rampa": 0.3,
+      "gamma": 0.10932368007012579,
+      "margen": 9.972340557857838e-10,
+      "conmutador_relativo": 0.953611858451971,
+      "curvatura": 0.014417345129231762,
+      "curvatura_relativa": 1.4462145648085716
+    },
+    {
+      "rampa": 0.35,
+      "gamma": 0.11773131270402078,
+      "margen": 9.96795627154693e-10,
+      "conmutador_relativo": 1.0269502072529548,
+      "curvatura": 0.01375601278209615,
+      "curvatura_relativa": 1.3798758274034884
+    },
+    {
+      "rampa": 0.4,
+      "gamma": 0.12753724703608277,
+      "margen": 9.962502276655788e-10,
+      "conmutador_relativo": 1.112485703828421,
+      "curvatura": 0.013430417693598429,
+      "curvatura_relativa": 1.3472151429990615
+    }
+  ],
+  "uso": "Comparación geométrica únicamente. Cambiar W obliga a recalcular proyecciones, cargas, cajas, fuerzas y D; las trazas viejas no certifican la variante."
+}

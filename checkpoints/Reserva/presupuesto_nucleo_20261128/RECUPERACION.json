@@ -1,0 +1,21 @@
+{
+  "base": "3f9ed3b35a16014c60d37bd27c2de2a5b68fbbf6",
+  "prefijo": 24.875,
+  "n_filas": 200,
+  "numero_reproducciones": 2,
+  "metodo": "Dos clones limpios del mismo HEAD reproducen resultado.json, perfil.json y resumen.json byte por byte. Las tres partes concatenadas reproducen el gzip determinista y, al descomprimirse, el JSON original.",
+  "sha256": {
+    "README.md": "8472b68278dcf64b3ca36242ddac6cb53d8c671c2d84dba3b01f26d5600e92c2",
+    "PROTOCOLO.md": "03cba994a5b98bfa7cb80941b36bcd0274abbf4c313335765b9799a14031f682",
+    "desglosar.py": "7e4a982377b12fb5f6d030842e9c2b029eec01340692e5d7dccbb258fee06fcb",
+    "perfil.py": "0aaab6378bfc3c4bf23e598823e71e405a74cc84762299e55ba5a0cf9ba712a1",
+    "perfil.json": "b26455df83190b364765f0f6aed1bf881ba1f2999520d5d4f9430a54866d8c9f",
+    "resumir.py": "b9e8e9f94bddc2c77987bc16eed28ff1ee3f2f0ba25575e2c4782b77e768cd91",
+    "resumen.json": "2506c5866ecef82c05ba46b253e10d1fb85e784dd373bc7e88df2b8be249b8bf",
+    "resultado.json": "741546dcd0d2a955596b61bad803029a9f236225d981ba492bfb362ef1cf9931",
+    "resultado.json.gz": "d9cd036db25012aeb3de0eea9c5a60fb39f7c926331c0424e8a9479c5c7fbf78",
+    "resultado.json.gz.parte01": "10cc0d7acfe7d6c4d86dc8cb6854ea551247d07b8125bc478087aa4000e05403",
+    "resultado.json.gz.parte02": "de53258b329adab531174dab937c02bd7f4f080376d438892f5b5620c82399fb",
+    "resultado.json.gz.parte03": "356143f13f1fd98f6ea19adc2d40d0bb8286536075662bd5444212dc13fe9353"
+  }
+}

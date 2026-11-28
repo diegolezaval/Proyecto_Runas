@@ -1,0 +1,10 @@
+# Protocolo · presupuesto causal del primer rechazo del núcleo
+
+Base 3f9ed3b35a16014c60d37bd27c2de2a5b68fbbf6. Con el mismo contacto y la variante trilineal instalada, reproducir todas las filas hasta s=25, incluyendo el primer rechazo, y verificar la traza archivada sin cambiar radios, física, cortes ni marcha de referencia.
+
+- Registrar los presupuestos D, Q y fase, ramas de cada mínimo, celda del máximo puntual y contribución de cada componente. Desglosar D y fase en toda la historia, asignando los grupos de cuadrados del trabajo conjunto de manera positiva. Si un mínimo reinicia una acumulación, registrar explícitamente el nuevo origen. Las asignaciones son de un mayorante y no medidas de trabajo físico.
+- Reconstruir E de la banda 10–40 por fuerza prescrita (incluido su origen radial), realimentación, desplazamiento y defectos con el núcleo temporal y todos los saltos métricos archivados. Reconciliar cada fila. Separar retardos <1, [1,4) y ≥4 cuando s=25.
+- A entrada fija, contrastar una lectura de dos presupuestos X/E sobre la matriz del conmutador y su variante con piso local desplazado, con verificación por Cholesky residual. Contrastar también el techo armado con cajas de componentes en el soporte del conmutador. Cuantificar el recorte de caras y de fuentes de E que tendría que sostenerse en varias filas; las restas diagnósticas congelan los demás términos e incluyen también el caso de fase fija. No se cambia la marcha si ningún techo certificado cierra el cribado.
+- Repetir el análisis desde otra copia limpia. Mantener M2, las cinco pruebas, cortes de corona y la puerta del piloto (cruce atribuible conjunto por r60 y entrega útil).
+
+Calibración suplementaria, separada de la marcha: comparar siete ventanas geométricas con pendiente central constante, rampas suaves de fracción 0,10 a 0,40 y el mismo soporte de [T,W]. Se admite como insumo para un contraste posterior únicamente la desigualdad matricial para la nueva ventana, no su sustitución en las trazas antiguas ni un nuevo prefijo.
