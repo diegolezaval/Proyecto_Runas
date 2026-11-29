@@ -1,0 +1,43 @@
+{
+  "base": "37d9b26813c19ebbd8bda8a1cddf6ee48408edb6",
+  "entrada": {
+    "dos_bandas_2975_20261129/resultado.json": "a86892bc6ded2e60ef8221dcb71ab0afba797e324aa9d9f0882b2973fd9a61c3",
+    "dual_29625_20261129/resultado.json": "1f225c7383fb26c7f71013cee1dd2915fb899b2c76236d98dfcad5ca1f055544"
+  },
+  "filas_control": 238,
+  "filas_preactivacion_identicas": 163,
+  "prefijo_validado": 29.75,
+  "prefijo_radios_fijos": 29.75,
+  "primer_rechazo": 29.875,
+  "filas_causales": 239,
+  "reproducciones": 2,
+  "partes": [
+    "resultado.json.gz.parte00",
+    "resultado.json.gz.parte01",
+    "resultado.json.gz.parte02",
+    "resultado.json.gz.parte03",
+    "resultado.json.gz.parte04",
+    "resultado.json.gz.parte05"
+  ],
+  "entorno": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "sha256": {
+    "README.md": "3bab4754a47bc0d0d76aa73525c84e2a5203551c0b88aba9fae6c2dadfe83a34",
+    "PROTOCOLO.md": "68ff4d4fecdd32db511f9729dd6a2993d041e1f0f9a3b311c43291b19f52dad3",
+    "marchar_masas.py": "d72cb4776765b1cd965194ff7a535bf6587af68eeae18ad58ae9e5ed0d5542bc",
+    "motor.py": "675a912cc6c5052c0f30b1fb52f03f1cab8f42ee2b69593478ccecbacd81365f",
+    "resultado.json": "6fd321bd87a75b775183864b364dea80e55f074edc056322a33f302a7e79311c",
+    "resultado.json.gz": "056f043f5f1ce8e9d83eb2c4afd8c8cdde9bc3d1d90505c576e64712c7403567",
+    "resultado.json.gz.parte00": "dd59ac3c759f6a80d53ae82640ea12ee51865a0dd51b1695faa4e8766c5d7f6c",
+    "resultado.json.gz.parte01": "defbbef27b655a1864283e1e7f4e5b13b9754b22c36766b4b86444e21d0b1c33",
+    "resultado.json.gz.parte02": "eceb0f6dfdfb894623e5cc09b8726ef26d2aca349de923da7b3ccb94f5a0b9b4",
+    "resultado.json.gz.parte03": "08262103599a7054c1be79a0cd659748401db3d3bf93de524baaa3ad5cc52776",
+    "resultado.json.gz.parte04": "00ea4a8426f3ee31061e9d6e64d20a848547193592f33131c850e61ae402e4d3",
+    "resultado.json.gz.parte05": "80e7b9e5ee69006cabc4f4378e8da616783334a08e409f6a814b8250fcc5357b"
+  }
+}
