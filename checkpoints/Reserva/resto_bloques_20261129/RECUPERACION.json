@@ -1,0 +1,40 @@
+{
+  "base": "8274870fcbd547228011c85d7fe39e1f90f6c09c",
+  "prefijo": 28.625,
+  "primer_rechazo": 28.75,
+  "reproducciones": 2,
+  "controles_fabricados": 163840,
+  "primera_fila_modificable": 20.5,
+  "partes": {
+    "resultado": [
+      "resultado.json.gz.parte00",
+      "resultado.json.gz.parte01"
+    ],
+    "marcha": [
+      "marcha.json.gz.parte00",
+      "marcha.json.gz.parte01"
+    ]
+  },
+  "entorno": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "sha256": {
+    "README.md": "9ab59c39cd2cbc32c930bc5f037797ef40fc3703a0e9c31915f8f79980347f54",
+    "PROTOCOLO.md": "7f1187c5874799e99005753e168602d2375f3316ca85ebb11e53ffd0034827f2",
+    "cribar_bloques.py": "ea15249a5c6e7836ea36dc8b3eb4241087a8c1a31d3f923416251fc8be8dc7cf",
+    "bloques.py": "b18ebd13d2e20512a39f2abf9e874a773997c5b1d8b25ccba2dcd6ddca7af113",
+    "marchar_bloques.py": "dabe9a1f543e6a4d7e95e6418fe177d3fee308e04c03791c97be50919bacd5fb",
+    "resultado.json": "d86bced7277f6c7c52f4864dc313ac5231eb0403892726f2ee4ce5522186c6f6",
+    "resultado.json.gz": "6a7d530627014f7c09970e947be3d5fd1de5ce2d476ac2e04b49708c4d0ad207",
+    "resultado.json.gz.parte00": "b679eea3f0dcce16e1cdfacdf0d40052990cb2e090d8ea94f09722b3bf765988",
+    "resultado.json.gz.parte01": "e28d76f32f19c23adc90b98d6e4e94f95d8b4a3d68c4f3b25d5d7bdc1b53efc8",
+    "marcha.json": "9442fafd42c65dacf374364dd6e6fc66fec77f5c653e9217e7d68363f3ab7a86",
+    "marcha.json.gz": "09ba99c02032f6facf9118e5923eac5293f455889ff0be051ed77b56a0bd42fd",
+    "marcha.json.gz.parte00": "160817a40f26d202c4ab6c10a5d099406782b81ac61ff44fbe02b37d130ab56e",
+    "marcha.json.gz.parte01": "3a3c01375ffe22d4c3908467e2883a80a9d5e3d7e3c970182027c226e5450ab6"
+  }
+}
