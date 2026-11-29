@@ -1,0 +1,43 @@
+{
+  "base": "9d1e8b3f274b0b693b286bab71b9240ddedeac59",
+  "entradas": {
+    "masas_dos_bandas_causal_20261129/motor.py": "675a912cc6c5052c0f30b1fb52f03f1cab8f42ee2b69593478ccecbacd81365f",
+    "masas_dos_bandas_causal_20261129/marchar_masas.py": "d72cb4776765b1cd965194ff7a535bf6587af68eeae18ad58ae9e5ed0d5542bc",
+    "masas_dos_bandas_causal_20261129/RECUPERACION.json": "68430b08260c2fca9c1439072500103e0c24f7ed3261671d3fdc01fa7b10b88d",
+    "nucleo_29875_20261129/RECUPERACION.json": "3d1088e48d7f0f4fd39bf5311939338bf3f0be0eb77669af4e0ced7a6e681aa3"
+  },
+  "sha256_resultado_causal_archivado": "6fd321bd87a75b775183864b364dea80e55f074edc056322a33f302a7e79311c",
+  "prefijo_validado": 29.875,
+  "primer_rechazo": 30.0,
+  "filas": 240,
+  "filas_iniciales_identicas": 190,
+  "umbral_caras": 190,
+  "umbral_piso_exterior": 202,
+  "umbral_masa": 163,
+  "entorno": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "partes": [
+    "resultado.json.gz.parte00",
+    "resultado.json.gz.parte01",
+    "resultado.json.gz.parte02",
+    "resultado.json.gz.parte03"
+  ],
+  "sha256": {
+    "marchar.py": "602411bca4fa4f626914609b0457fe923a98fcad5355b1524579f4beff87356e",
+    "README.md": "df098686fb134d438ad34d4f7c33166b928553494c31e8187d4c816655bc3257",
+    "PROTOCOLO.md": "e764edbea11d2296d14aaeab39af72c08133f2226093ac6449fa284a327e99e6",
+    "resultado.json": "f87f4ea9ee0d70aefaef798809b1d87aaa247abd7b8681a1174471d8b9d74602",
+    "resultado.json.gz": "4bed3765920a0981908a3a37262fe8e25b45051f2c782837e7394e8bb5475bfc",
+    "resultado.json.gz.parte00": "a9e0f8f87ee6bad579a550c4a52a27ba1d3bec73784b13b7387c0c8af662bead",
+    "resultado.json.gz.parte01": "a08fdd7dec0b201ce32ca444ccb5a26f05d8d29fa29459cdc5516c5515baf858",
+    "resultado.json.gz.parte02": "9972fedc94c222d86bdcf1445fbd092938adb6dddcda44d8c30b402bdd2f733f",
+    "resultado.json.gz.parte03": "6ca6dd5bab25aca05dd5d03e51660efad16d1296f4a17ebe15e0d6e9b3db8044"
+  },
+  "reproducciones_limpias": 2,
+  "comparacion": "byte por byte"
+}
