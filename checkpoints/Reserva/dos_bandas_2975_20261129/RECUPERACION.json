@@ -1,0 +1,36 @@
+{
+  "base": "471eb65e86139044ef092e68c74c6a11646afd4e",
+  "entrada": {
+    "dual_29625_20261129/resultado.json": "1f225c7383fb26c7f71013cee1dd2915fb899b2c76236d98dfcad5ca1f055544"
+  },
+  "filas_reproducidas": 238,
+  "prefijo_validado": 29.625,
+  "primer_rechazo": 29.75,
+  "ventana_conjunta": 96,
+  "cotas_fijas": [
+    8.242392961741555e-05,
+    9.524492962172083e-05
+  ],
+  "cambio_instalado": false,
+  "reproducciones": 2,
+  "partes": [
+    "resultado.json.gz.parte00",
+    "resultado.json.gz.parte01"
+  ],
+  "entorno": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "sha256": {
+    "README.md": "44ad07c52a465efd84a8276b80c257caee7a4bc10be96a0ef81c77359212fec0",
+    "PROTOCOLO.md": "aab929ac38594d0764ff39cf289607a9441e10ee8f59e53f291d433e0657d0cb",
+    "diagnosticar.py": "cce80833f9ee61b49978f11153451d1d3f8dd4ab693f98946fb661aff097bd23",
+    "resultado.json": "a86892bc6ded2e60ef8221dcb71ab0afba797e324aa9d9f0882b2973fd9a61c3",
+    "resultado.json.gz": "6a8b59800f09c2df49f8f3a85fc9fdeb1e13eb56539c7370fdf8a2d8ddf77448",
+    "resultado.json.gz.parte00": "5dc70815af3e0a49b1c172a57274e76cd6cad885bc49cdc28dfcc3998d70afa7",
+    "resultado.json.gz.parte01": "b3e38952596f8f7d7b35167b8c1eb90cba576a1f150f000cbb4cd05bf666911b"
+  }
+}
