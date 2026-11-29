@@ -1,0 +1,24 @@
+{
+  "base": "292b139ca4492e8574c9f1f177bf4038fd77c18a",
+  "entrada": {
+    "gram_hombro_29/resultado.json": "bc5281944782c16bd6db99bce6a2f1b91991d52ce0d381fb82d5840ea6b5fc98"
+  },
+  "prefijo": 28.875,
+  "primer_rechazo": 29.0,
+  "filas": 232,
+  "cierra_ambos": false,
+  "reproducciones": 2,
+  "entorno": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "sha256": {
+    "README.md": "829958bdc752fc6807fba503e286a816f526a3449864a7ecc5d341cced23e0c5",
+    "PROTOCOLO.md": "a2ff669e34f16082c003da14a7c7686314baf64cad7f4ecc19b03b61d2e31a64",
+    "cribar.py": "ac90f179ef8111a6cc90066d412f77ee536fc7adba067a406151b24f90546053",
+    "resultado.json": "9c3515a145eb5b58e5a21ab9a9650c6884ecb488c532f1f8315c3c1a2146b391"
+  }
+}
