@@ -1,0 +1,23 @@
+{
+  "base": "0e3d9a49829b4295df96d71d554a6d3b701f6e7c",
+  "prefijo": 25.625,
+  "primer_rechazo": 25.75,
+  "numero_reproducciones": 2,
+  "metodo": "Dos clones limpios usados secuencialmente. Cuatro JSON coinciden byte por byte, gzip determinista comparado contra sus originales.",
+  "sha256": {
+    "PROTOCOLO.md": "b4ad4b20cf83c39fa340643a02b11052ddcde8898a1485c10a861a27e36e11ce",
+    "README.md": "70d18ca35c79b38d0ba4120762a201cccb7714ca69cd2a9b144033563eb7869b",
+    "cribar_segunda_caja.py": "2db58d0c62bac43e9fe20905df9056bde9248ba493977f085b12c8e7e6926412",
+    "anticipar_caja_fija.py": "ab16f27f0a2eb62b6ede97c1be0d12da219e371f233ccc945077bf805c6974ac",
+    "combinar_cajas.py": "9fa15fc301447f8b9c51d0b6034c5b665c5dc767b0ca402a8470301df3c21d8e",
+    "cribado.json": "8155f554cceede262db39f3a68becc153d32153ff0e90aef611b0df505ee6876",
+    "cribado.json.gz": "7d815fd9d8ba3806cf6e253038f12489a1833e4ac4525f2aa7fe4041dd50d4e4",
+    "anticipacion_fija.json": "49f4d5549aa67ad51fdd710c0a6db35003b538533a0c0f1dbb6bce90dd45a995",
+    "anticipacion_fija.json.gz": "ba8db955f0cfa5e101b22233d1ed996a98f8933ba5db8c455cd2c5b012c3d476",
+    "combinacion_fija.json": "6c0d5feb8346eb6a2a0bdd7a1c182bf59b20694b029ec46f322dfcce6ada85a1",
+    "combinacion_fija.json.gz": "346e85b3a3da0579247bb93a11410bd61113939c83f7baf39a23a0246b6c932d",
+    "causal.json": "5fdafda6a31498c99d5cabe4c0cc7fe442d0fe81ad740f3ceb3a4e92e8190c05",
+    "causal.json.gz": "3172888bee629b63c80919d53839f14abbcf8ab847ad98d110bd176e50a8e40d"
+  },
+  "comparador_sha256": "de9fb267c9bf3c4988a9781c5d1976615d98d13d0a8a86bb58c507409b23b5e7"
+}

@@ -51,7 +51,7 @@ class Core:
                     no_lineal=nl,prescrita=F,dq=qdot,cinematica=row["pos"],velocidad=row["vel"])
 
 
-def solve(step,march,table,adj=None,observe=None,core_model=None,box_observer=None,radii_policy=None,limit=None,budget_observer=None,shift_refiner=None,feedback_refiner=None,point_refiner=None,core_final_refiner=None,energy_remainder_refiner=None,feedback_diagnostic=False,iterative_feedback_refiner=None):
+def solve(step,march,table,adj=None,observe=None,core_model=None,box_observer=None,radii_policy=None,limit=None,budget_observer=None,shift_refiner=None,feedback_refiner=None,point_refiner=None,core_final_refiner=None,energy_remainder_refiner=None,feedback_diagnostic=False,iterative_feedback_refiner=None,post_feedback_refiner=None):
     V,S,s,rate=d.floor_operator()
     shapes,rates=d.geometry()
     ext=d.loc.i40
@@ -126,6 +126,17 @@ def solve(step,march,table,adj=None,observe=None,core_model=None,box_observer=No
                 cap=shift_refiner(j,radius,current,cr)
                 if cap is None:
                     break
+            if post_feedback_refiner is not None and fb_cap is not None and post_feedback_refiner(j,radius,current):
+                # Rebuild from the preceding accepted state, not the provisional history.
+                candidate=copy.copy(state)
+                candidate.extra=state.extra.copy()
+                candidate.rows=state.rows.copy()
+                candidate.advance(best,physical,row,adj,linear,rem,jump,op,shift_cap=cap,feedback_cap=fb_cap)
+                current=candidate.rows[-1]
+                if core_model is not None:
+                    kernel.prepare(signed,rad,row["t"],radius)
+                cr=kernel.trial(np.array(current["volumen"]),np.array(current["energia"]),
+                                physical,parallel,row,F)
             if core_final_refiner is not None:
                 cr=core_final_refiner(j,kernel,cr,np.array(current["volumen"]),np.array(current["energia"]),physical,parallel,row,F)
             pt=np.array(current["punto"]);pt[0]=min(pt[0],cr["punto"])
