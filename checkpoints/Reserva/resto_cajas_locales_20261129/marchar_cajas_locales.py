@@ -7,7 +7,7 @@ v,d,cont,ext = p.v,p.d,p.cont,p.ext
 BANDS=p.BANDS
 START=p.START
 
-def study(step,march,table):
+def study(step,march,table,preserve_prefix=True):
     a0,solve0,c0,s0=d.Comparison.advance,cont.solve,ext.cells,d.sources
     bank=p.banks()
     V,S,_,_=d.floor_operator()
@@ -74,7 +74,8 @@ def study(step,march,table):
         replay=v.run(step,march,table,1.)
     finally:
         d.Comparison.advance,cont.solve,ext.cells,d.sources=a0,solve0,c0,s0
-    assert replay["filas"][:START]==p.BASE["filas"][:START]
+    if preserve_prefix:
+        assert replay["filas"][:START]==p.BASE["filas"][:START]
     assert not provisional
     assert float(replay["prefijo"])>=p.BASE["prefijo"]
     return dict(prefijo=replay["prefijo"],ultima=replay["ultima"],filas=replay["filas"][START:],

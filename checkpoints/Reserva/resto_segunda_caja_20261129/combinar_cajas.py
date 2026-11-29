@@ -6,7 +6,7 @@ import cribar_segunda_caja as s
 import anticipar_caja_fija as f
 m,p,d,cont,ext=s.m,s.p,s.d,s.cont,s.ext
 
-def study(step,march,table,fixed):
+def study(step,march,table,fixed,preserve_prefix=True):
     init,j0=cont.solve,ext.joint
     bank=p.banks()
     mem={}
@@ -40,7 +40,7 @@ def study(step,march,table,fixed):
             run=f.study(step,march,table)
         else:
             m.START=ext.FIRST
-            run=m.study(step,march,table)
+            run=m.study(step,march,table,preserve_prefix=preserve_prefix)
     finally:
         m.START,cont.solve,ext.joint=start0,init,j0
     return dict(run,segunda_pasada={str(j):row for j,row in records.items()})

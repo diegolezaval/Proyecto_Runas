@@ -1,0 +1,18 @@
+{
+  "base": "59ac9131ea0cdd11f72eb9a08e30b2dbf805eadf",
+  "prefijo": 26.5,
+  "primer_rechazo": 26.625,
+  "numero_reproducciones": 2,
+  "metodo": "Dos clones limpios usados secuencialmente. Los tres JSON resultaron idénticos byte por byte. El gzip determinista se descomprimió y comparó con su original.",
+  "sha256": {
+    "PROTOCOLO.md": "8b93042c02e1eb9f15b7e7181ceeface0f9f2190384e3e5f4201c66ec43a79fd",
+    "README.md": "d1b8a9a53b9a0e2a4cb115ed93979b3d5934aae2c40d78f1c3aa20cca648dc3c",
+    "auditar_fuente_prescrita.py": "15db2523f8279dc46cdbc2d14355fb068de656222b8459b6faaeed8bc134ca5c",
+    "cribar_signo_prescrita.py": "84852ffd68ad4f64b0921246414a50bcd4b85b77a97261222a0c3a6e23bb3b1a",
+    "polinomio_expuesto.c": "82df3cd151a8ec71fdbc196112e011f82529c00749ab00ef88bf18a97ca6bf77",
+    "auditoria.json": "a7852e3607da556884f19e76f9c028e38cb057a235ab2240bd2f09c36ace4495",
+    "cribado.json": "d369fac93b6a3f18d29ccf425dbaf9aecb95cf81350950a8ef145ccbc7479c07",
+    "causal.json": "4eaab92d48cc85406ff6f546a367ce4d5274ea051467256288ff6183afb7bbb9",
+    "causal.json.gz": "754a24f68cb092ec1bcaae4aad3bd2aab3b2347d3c4d1e0726e26f3cfbb0b05b"
+  }
+}
