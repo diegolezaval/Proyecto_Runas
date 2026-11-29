@@ -1,0 +1,19 @@
+{
+  "base": "26854642d86a17eee5bea3619eb74b0528a97db0",
+  "prefijo": 25.5,
+  "primer_rechazo": 25.625,
+  "numero_reproducciones": 2,
+  "metodo": "Dos clones limpios usados secuencialmente. Tres JSON idénticos byte por byte. gzip determinista y descompresión comparada contra originales.",
+  "sha256": {
+    "PROTOCOLO.md": "c2988563ec2eb3e12b6d3dc430616119e235f68e37a310032cf930cdae2bfa49",
+    "README.md": "1d78c5fb077fdcdd1c1a13b1ae0204a54d32ba44813a5752fb36179c7407c568",
+    "medir_cajas_locales.py": "5f3f9003d1ba6a2d7ec251dbc0861f29dffafc0469f5e2503fe7b3538fb36e53",
+    "marchar_cajas_locales.py": "7e88c591c052863bdf1332c0d78404be6af87fa2335b2449f27ea38e0fb382d1",
+    "orientar_cajas_locales.py": "892b2c178e6bfda3017895c0b5ff64136150d02005a1865e3b6a9bad427b853f",
+    "resultado.json": "9a846def7e69774ea73e2872054d42582834fd7411ddf99af16ee2290a4313b3",
+    "causal.json": "28b5118e22097437d2183ce25a90a8543e4873401f55a3930dbe2d14977dc368",
+    "orientacion.json": "1a93e721fa4019a03e38507e4c7b7daa702b34bfef0834618fe5174056bf1859",
+    "resultado.json.gz": "fd511c031d418e124e105e568d09ed07b160b838734bf35c4312dc58958b308c",
+    "causal.json.gz": "b1bb7821c8efec36aef70dd64b55d50bb2d8b9b96be3f13a69103f1a3e25d0a5"
+  }
+}
