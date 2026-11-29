@@ -1,0 +1,43 @@
+{
+  "base": "b2e6f532d96a29c92bc8f8b572b79ae387cb465a",
+  "entrada": {
+    "caras_energia_local_20261129/resultado.json": "7493fd687e56b13c7f88ab3c15d088f48dfa9a992604e860dc3716420a6d6107",
+    "e1_e7_causal_20261129/resultado.json": "48c40b0d9266213d3217c46f3704626b58f7afe83a79bd4e8a5da37dee53cf28"
+  },
+  "control": 29.125,
+  "filas_reproducidas_control": 234,
+  "filas_iguales_antes_activacion": 202,
+  "prefijo_radio_fijo": 29.25,
+  "prefijo_validado": 29.5,
+  "primer_rechazo": 29.625,
+  "filas_marcha": 237,
+  "reproducciones": 2,
+  "partes": [
+    "resultado.json.gz.parte00",
+    "resultado.json.gz.parte01",
+    "resultado.json.gz.parte02",
+    "resultado.json.gz.parte03",
+    "resultado.json.gz.parte04",
+    "resultado.json.gz.parte05"
+  ],
+  "entorno": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "sha256": {
+    "README.md": "955576cb37b52f9d6a15df84880b2c6c0a6e738f3e8c4649d5d185826b04dc35",
+    "PROTOCOLO.md": "51e06047d2728869dd6c9323493ce898b98dacf23e06d6e5921de7439a678d79",
+    "marchar_conjunta.py": "62e38a802b75c088237245b26596723b45049df4f9da9f4462e24519321f3c56",
+    "resultado.json": "a5c631504b5a12ded4fe6fc2a1bf52060db017024defb1adbb2d66d34d69818f",
+    "resultado.json.gz": "4f0b81986517af3fb259e85eb7fe97c954c80c59cd4a81c451b8fb170c6140d3",
+    "resultado.json.gz.parte00": "4a2849ecc9f5e4c654b661902f0bf74189d0809ebe71f07d8bc29e8ed371d714",
+    "resultado.json.gz.parte01": "71cda4cdd8be2981ab291f4e8e2129c78825611db8679bfab10cae5d920d9704",
+    "resultado.json.gz.parte02": "458c0f57c2d8810577044050b9b70bd31467400c17b448d15c363ecd45722884",
+    "resultado.json.gz.parte03": "d5c91b49e0f933d32e447073b3bb8dd297cf142a0df774a1115ab21d6cc8efa8",
+    "resultado.json.gz.parte04": "99b3bb0313bad11649627a74545eb04e3dc10bbc23c13f4c60937c4bb960d41a",
+    "resultado.json.gz.parte05": "a4d1cf39241dbf007981f685483262eb0f818f15345c431eda43bdca6d41f73e"
+  }
+}
