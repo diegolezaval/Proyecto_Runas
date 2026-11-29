@@ -1,0 +1,12 @@
+# Protocolo: restricciones espaciales a historia congelada, s=29,25
+
+Origen: diagnóstico publicado en `5fe4848701c3a43da02a2e9eb1313786cd520f65`. Repetir la marcha sin alterarla. La reconstrucción debe reproducir el recibo anterior, el punto entrante, los cinco radios y las 234 filas, incluida la rechazada.
+
+- Núcleo: añadir cotas Sx de subdominios disjuntos al dual celular de cinco X. Separar el soporte de núcleo en cortes físicos r=5 y r=10 (frontera vigente); separar la transición a mitad de su soporte firmado. Cada subdominio usa la proyección certificada vigente con soporte de salida limitado, sin cambiar la norma de entrada D. Si el subdominio está vacío se omite. Mantener toda la caja y conservar el mínimo realmente aplicado.
+- Exterior: añadir dos restricciones de masa al dual celular ya archivado. En r≥160 usar E6 y E7 por separado y sus pesos vigentes, dividiendo su energía al cuadrado por el piso firmado 0,189. No usar la energía para las celdas interiores ni descontar energía de otras fuentes. No cambiar la envolvente: seguir tomando el mínimo original/E6/E7 por celda y luego el máximo en toda la banda.
+- Aplicar ambos contrastes sólo como cribado, conservando la entrada, radios, fuentes prescritas, las X y las E archivadas que entran en cada cota y todos los saltos. Evaluar ventanas predefinidas de 32, 55 y 96 emisiones. Aceptación para considerar una nueva marcha: máximo núcleo y exterior ≤1e−4 en una misma ventana. Si no, publicar el contraste negativo sin instalarlo ni extender por inercia.
+- No se prueba entrega útil ni se cambia M2, su Jacobiano, tolerancias, W o la corona. El piloto sigue condicionado al cruce atribuible de ambos mínimos por r60, además de entrega útil.
+
+El dual se evalúa con desigualdad por celda y redondeo hacia afuera. Probar varios órdenes de actualización para no depender de una sola esquina del dual. En el núcleo, y como control exterior en la primera y la última fila de la ventana de 32, usar además SciPy/HiGHS para proponer multiplicadores; esos multiplicadores sólo se admiten tras reconstruir y comprobar un techo independiente. Un resultado negativo descarta estas propuestas, no certifica que toda formulación posible con energía y caras falle.
+
+Cuando la fila archivada no empleó par celular en el exterior, conservar allí las tres emisiones completas. Incluirla en la propagación y documentarla como no elegible para el nuevo dual, no como ahorro cero de un dual efectivamente comparado.
