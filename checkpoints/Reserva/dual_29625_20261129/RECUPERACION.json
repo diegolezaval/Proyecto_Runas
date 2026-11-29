@@ -1,0 +1,35 @@
+{
+  "base": "5fda90976150a1d67ac1d0943a4997db27c12d05",
+  "entrada": {
+    "cotas_conjuntas_causal_20261129/resultado.json": "a5c631504b5a12ded4fe6fc2a1bf52060db017024defb1adbb2d66d34d69818f"
+  },
+  "control": 29.5,
+  "filas_reproducidas_control": 237,
+  "filas_iguales_antes_activacion": 221,
+  "prefijo_validado": 29.625,
+  "primer_rechazo": 29.75,
+  "filas_marcha": 238,
+  "reproducciones": 2,
+  "partes": [
+    "resultado.json.gz.parte00",
+    "resultado.json.gz.parte01",
+    "resultado.json.gz.parte02"
+  ],
+  "entorno": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "sha256": {
+    "README.md": "115b4c5147df5b8261fc870d1f1e8c894ea4b0d601e1d2d45364109630a515d3",
+    "PROTOCOLO.md": "b69d9e23b891d97b5534bfa6928ae985b810165c9a3922b084d93223b5db2803",
+    "cribar_lp.py": "e935e6b3cc49b2481297259484c20b81dbe9da6d42c991b8536878677d476b0f",
+    "resultado.json": "1f225c7383fb26c7f71013cee1dd2915fb899b2c76236d98dfcad5ca1f055544",
+    "resultado.json.gz": "149288baefbf1b06debdd0d3c440e05524e2a8b9722667cfca2d3094431673a1",
+    "resultado.json.gz.parte00": "922fa7d06fb9fe8309150f50878465a0d37d13c6e2557503a58c576870f4e0c0",
+    "resultado.json.gz.parte01": "e9d16498b062d08ccc27c802919c3625e27b097f18c85c66f17a0e075e16d267",
+    "resultado.json.gz.parte02": "5b8d8bba5fb18bb6ea398cfc136d68034805008efd9771afce6bc21bda2b5fe8"
+  }
+}
