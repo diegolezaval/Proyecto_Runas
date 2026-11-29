@@ -1,0 +1,29 @@
+{
+  "base": "953aca2b3ea52f56314e15d45f2c894292f64a91",
+  "entrada": {
+    "diagnostico_doble/resultado.json": "8789f595a7f6795bcb53adf051bab632efa0a62d9e12289005ec38650ed64508"
+  },
+  "filas": 232,
+  "prefijo": 28.875,
+  "primer_rechazo": 29.0,
+  "cierra_ambos": false,
+  "reproducciones": 2,
+  "partes": [
+    "resultado.json.gz.parte00"
+  ],
+  "entorno": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "sha256": {
+    "README.md": "491ed551fadc6f5a5ef1fa6c7bc64a99d5e6a7a43883fc954848eaf07a646078",
+    "PROTOCOLO.md": "a86d66cd59dd96213372a256f0266889555a54e4ce062939f139827465697718",
+    "cribar.py": "189888bf7ac38241413361d571bc82918920040067df087c91b1e1893325886a",
+    "resultado.json": "bc5281944782c16bd6db99bce6a2f1b91991d52ce0d381fb82d5840ea6b5fc98",
+    "resultado.json.gz": "1483ecbcde7a48682efec5ac7d858ebb6ab3c0f010d837a1f34bfab3464d792e",
+    "resultado.json.gz.parte00": "1483ecbcde7a48682efec5ac7d858ebb6ab3c0f010d837a1f34bfab3464d792e"
+  }
+}
