@@ -1,0 +1,26 @@
+{
+  "base": "5683c65b6a77324327a25d582c61f9778604ac90",
+  "prefijo": 27.125,
+  "primer_rechazo": 27.25,
+  "numero_reproducciones": 2,
+  "metodo": "Dos clones frescos secuenciales. Tres JSON iguales byte por byte. Gzip determinista y partes verificadas.",
+  "partes": [
+    "resultado.json.gz.parte00",
+    "resultado.json.gz.parte01",
+    "resultado.json.gz.parte02"
+  ],
+  "sha256": {
+    "README.md": "9cab55ef7b91bf2ce6c6e616feacac9b9a2ff8228f164d7d40d91a636188e427",
+    "PROTOCOLO.md": "99a4a613cea835262f92c23ed13e4d691da365f4a4bf59f9e3b40b714cd8b389",
+    "disenar_ventana.py": "6a80a4ef3120cd129eb1ba61de2bc6cb2f342aa43a26e9000db6c384328c1fd5",
+    "probar_ventana_convexa.py": "97672c29b3d1f834f397f95a9503573ab2809ef42483822228cedf283606d032",
+    "orientar_ventana.py": "8a6f5226cfc283dc90a0bef9d4053e013ca792133d9e31dd3aef185a5490d19b",
+    "perfil.json": "d232700be998a7b72c0db6dbd096adfb3d7e3db9909b16a5e32c230bac2e1863",
+    "orientacion.json": "d81197aec2ba70efabba717fa2be1f497791e8df36e87939ede5a73f36bacd9f",
+    "resultado.json": "d94f38b7b549fdcd357a3d7c4e47304c1e21808dfcc7b28207e302e574fb3246",
+    "resultado.json.gz": "d694ac467a1f5639e1e162156c8445ed95357e9992f238265d745e5babc679ce",
+    "resultado.json.gz.parte00": "4f808eae2b0b4c2868d8068827a1427f0b8faf5583bf83976758dee067902827",
+    "resultado.json.gz.parte01": "391d81cf763745ba849d0b013a3bbb3b25ad9ca11dce1a7db94ed179ef1d390e",
+    "resultado.json.gz.parte02": "6a7b6c6bce64536ef2ea977ca37248f80f9416e25c088b5ddd91b0e9e37b80ca"
+  }
+}
