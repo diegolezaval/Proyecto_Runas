@@ -1,0 +1,51 @@
+{
+  "base": "5117af8d419f3aa94cb5f9eb78cc121736938e96",
+  "prefijo": 28.5,
+  "primer_rechazo": 28.625,
+  "reproducciones": 2,
+  "controles_fabricados": 216,
+  "ratio_maximo": 0.529709554,
+  "partes": {
+    "resultado": [
+      "resultado.json.gz.parte00",
+      "resultado.json.gz.parte01",
+      "resultado.json.gz.parte02",
+      "resultado.json.gz.parte03",
+      "resultado.json.gz.parte04",
+      "resultado.json.gz.parte05",
+      "resultado.json.gz.parte06"
+    ],
+    "marcha": [
+      "marcha.json.gz.parte00",
+      "marcha.json.gz.parte01"
+    ]
+  },
+  "entorno": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "sha256": {
+    "README.md": "0a5d49bc14f51be5781a6042c55867112fe3aac38c8227d6da5aea67cf95519b",
+    "PROTOCOLO.md": "23fb9fc684c60e7d65779de6080755fe4e096dd1aceceb18e3744845fb582af7",
+    "auditar_sx.py": "46cc95db4f9b8e314260c095e06f316091919f37bbc9ec809941268176108d96",
+    "proyeccion.py": "299831d61f28ebb8451e672167b2d7a8c9d102ff23dbc6b55490f55d5ccf76dc",
+    "marchar_proyeccion.py": "5cdd0691cc95a86495d94805f2cbbe7e29bf6863d0e7fef1a39097e15c3d57d8",
+    "verificar_proyeccion.py": "d43ca9376872fc6dfbc20d12d0c85c7a1a8f902f129bd3b2251bec2d15979d59",
+    "resultado.json": "ca0d9cd01ac93a9f4195ac8b4fbc1559c045e835b815e806adeba19d583ea57f",
+    "resultado.json.gz": "b0049eb15a84e6c1948262692b5841e70a13e31833561ece43cbe4a9c8872d4e",
+    "resultado.json.gz.parte00": "16a7a6f78223cac214c037f3fa9cf198fb71c7f6b116c8ff5a63e1436b8f4d25",
+    "resultado.json.gz.parte01": "388fa1dc168353220f8dc05a93d1e9da2a1f97352d10c250b440d03318c8c59d",
+    "resultado.json.gz.parte02": "a71c0907d6b284355efb8f789c1ffa86bf282076f5d2595a4290aea426ee5b35",
+    "resultado.json.gz.parte03": "2d9a5d389852235f24686751ca1aebfbd7f078c94bdc501382d63095ab105448",
+    "resultado.json.gz.parte04": "471d13bac0f350df2d53b4bbb8ecf97d8e54956be2100a9d391e476c9e06932a",
+    "resultado.json.gz.parte05": "d60e994fe0690a0fe177ca4c39c90625ab5c4b0e6f9cf1c705c134c0b3746ea0",
+    "resultado.json.gz.parte06": "065f08c1fe8d86e4c9802d3379a8e1a3eb55592cf4002e83384f06c6678050db",
+    "marcha.json": "ca7d0fae6cbc65b100ccae7ad416276c6c40ad08397dbdca677a17c7bb7d50a8",
+    "marcha.json.gz": "79d171583ba92712e1bf89cdbca8b954f5737f3b98a9c8e05e3933d1d42025d0",
+    "marcha.json.gz.parte00": "b04bda9f4acbfbe2759a91b7e4ebdcb25a719778456a113691e2f7d5af1c8c11",
+    "marcha.json.gz.parte01": "5d33074496df799c3a79b3ee9e3540e5a6f2afc73c15ef1b50f60890cc307f8a"
+  }
+}
