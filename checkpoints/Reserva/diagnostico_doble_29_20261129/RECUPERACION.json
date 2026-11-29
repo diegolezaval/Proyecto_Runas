@@ -1,0 +1,37 @@
+{
+  "base": "d8c81d9e670d97fefe43419f1f79c18fe0f883be",
+  "prefijo": 28.875,
+  "primer_rechazo": 29,
+  "reproducciones": 2,
+  "filas": 232,
+  "partes": [
+    "resultado.json.gz.parte00",
+    "resultado.json.gz.parte01",
+    "resultado.json.gz.parte02",
+    "resultado.json.gz.parte03",
+    "resultado.json.gz.parte04",
+    "resultado.json.gz.parte05",
+    "resultado.json.gz.parte06"
+  ],
+  "entorno": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "sha256": {
+    "README.md": "e6e0a5975f4c1862dfd014abea7fc85c12b959ddb75c040f85435d952ea83a55",
+    "PROTOCOLO.md": "1124fcaba276d075c87e7e39b82f540d64a1db1ed399ce1e37df1ec57e33b179",
+    "auditar_doble.py": "2ecfb7f5a848d54ee527f33c531d533e2e4bd4898d17a648ea91665a0f756af3",
+    "resultado.json": "8789f595a7f6795bcb53adf051bab632efa0a62d9e12289005ec38650ed64508",
+    "resultado.json.gz": "7fae61acd852b4a017e6c17eb0d471cc814a009eb48891dd2e6e11c6f32865c7",
+    "resultado.json.gz.parte00": "a950f3c09fcaeaa3b72b0c1fda48d4317d9905fba31f9fd24dee6a848efd50a4",
+    "resultado.json.gz.parte01": "5184be2ac45ca1ff2efc75d0d1e0e328abb92a79f8323412c1444fea055b3bc3",
+    "resultado.json.gz.parte02": "8cdef0717d8fbe5e4a9273efee09ddf240795b7e20cacfe222bf14e413b88e91",
+    "resultado.json.gz.parte03": "be5f353e13e7cb1797ced5e3b8bb55b8a9a0344503c508325bc94b02e89267d4",
+    "resultado.json.gz.parte04": "923b3762a6fd18bb9ab088264fb8507da0f215d9428faa2138e6f9b21c5d323a",
+    "resultado.json.gz.parte05": "379bbe8cb75064f8a7937ab9c8c5598b4a8cc8a19c61b58fba05da870b51c7b1",
+    "resultado.json.gz.parte06": "b71e950f859b8ccdbf556a3f90fab4f53ca94891c390298cc9510951fab36040"
+  }
+}
