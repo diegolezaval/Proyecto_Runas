@@ -1,0 +1,48 @@
+{
+  "base": "56b18dcbf0577fac454816b3b98f05608b640d91",
+  "prefijo": 27.0,
+  "primer_rechazo": 27.125,
+  "rampa_referencia": 0.12,
+  "numero_reproducciones": 2,
+  "metodo": "Dos clones limpios secuenciales, tres JSON iguales byte por byte. Gzip determinista y partes reconstruidas.",
+  "partes": {
+    "auditoria": [
+      "auditoria.json.gz.parte00",
+      "auditoria.json.gz.parte01",
+      "auditoria.json.gz.parte02",
+      "auditoria.json.gz.parte03",
+      "auditoria.json.gz.parte04",
+      "auditoria.json.gz.parte05"
+    ],
+    "rampas": [
+      "rampas.json.gz.parte00",
+      "rampas.json.gz.parte01",
+      "rampas.json.gz.parte02",
+      "rampas.json.gz.parte03",
+      "rampas.json.gz.parte04"
+    ]
+  },
+  "sha256": {
+    "PROTOCOLO.md": "4591e7c09168e760a52f3488b8eb91c56fd63d4952ef8eb38d3abdc950187fbb",
+    "README.md": "5950f398c0d292dc86846da2aba7ad5c0b928cce58ee47745b469417a39a4e24",
+    "auditar_nucleo_actual.py": "802bac9485315136ac9555bd9c9c673ebb2fec3045f0e621594eb9795b08b7ff",
+    "comparar_rampa_corta.py": "308fbc47e4a269cb5ae6a7de9a3013194d9f3454ed0d3f01fa2b75fd85294831",
+    "orientar_siguiente.py": "b8f4d88b7cabae3fc219912691bbc87b032fc529ef1b3682a422952cd700090e",
+    "orientacion.json": "370e1d41e284e352679672d96e0dcefcfc1869ff744e63ebbae9292dd8b2a8d4",
+    "auditoria.json": "b407c2b9df77c6a46315fdf1e380931990342cd51dc5b9369235efd872df1147",
+    "auditoria.json.gz": "73fc92c3d67ad6162580b09efb98cfe439a80b551918ddcc885299fe14611420",
+    "auditoria.json.gz.parte00": "97c5844bd5af8a7673d60c3352d185691db097b5fef7b1e6b3f2c3ae4890321e",
+    "auditoria.json.gz.parte01": "844f540b1028ef6fef6795d0fc143ffaaeedfd6fe785f59990bf557ccbd8babc",
+    "auditoria.json.gz.parte02": "a970e548ea183cb90940ca4046d786f37a6f0ad233c676adff742ec77f158f4a",
+    "auditoria.json.gz.parte03": "b9973bfab85bbe3c01fe9b2279900dce5fdd4c62cf6ed6edb6a567d690c9ee9d",
+    "auditoria.json.gz.parte04": "907060d5a00f4c427a542bc3b7750aed89201f1055317ff59779d0fad8798dfb",
+    "auditoria.json.gz.parte05": "403a053154898a0287de90858ccfdedc21f4f13f38c555fa7a3c171d61e6a70b",
+    "rampas.json": "16e97c415ede2b70e21d802e043a064e148b41a3f91944d944a26621bc94d027",
+    "rampas.json.gz": "fe1cdbc67956d8682ef2511e25708a368c44114e2b6d7a1a7d5424e687aa5c01",
+    "rampas.json.gz.parte00": "973922dc8b74cbd4b72589761aab01cef5412fed91da8368055ec0160a45b114",
+    "rampas.json.gz.parte01": "ab34bc25b7dd84c6ad3beda1619de148022532e7cf55052b5a81252aa61a8290",
+    "rampas.json.gz.parte02": "7acabc74c8ca38ada2b9d0619a906fb38ccba2d8c3d25d734459e803bc091119",
+    "rampas.json.gz.parte03": "7b1d8e0a217d8964afea427302031f1be30906efe2357e22f9290782956b8b14",
+    "rampas.json.gz.parte04": "2c3e005d17ec77f93082537f09b3888867a84fb9c167b13c15716ac0c134298c"
+  }
+}

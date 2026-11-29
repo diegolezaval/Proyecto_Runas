@@ -9,8 +9,8 @@ core=old.q.core
 face=old.q.wj.face
 assert face.core is core and work.gram.core is core
 
-def change_window(ratio):
-    fraction=.20
+def change_window(ratio,fraction=.20):
+    assert 0 < fraction <= .5
     t=np.clip((d.g.r-12)/26,0.,1.)
     z=np.minimum(t,1.-t)
     x=np.minimum(z/fraction,1.)
@@ -24,17 +24,18 @@ def change_window(ratio):
         np.testing.assert_array_equal(a,b)
     return w,D,C
 
-def run(step,march,table,blend):
+def run(step,march,table,blend,fraction=.20):
     before=(core.w,core.diag,core.comm)
     init=work.Model.__init__
-    w=change_window(blend)
+    w=change_window(blend,fraction)
     core.w,core.diag,core.comm=w
     try:
         # Same scalar FV metric and positive residual-adjusted check.
         metric=face.metric()
         gamma=metric["gamma"]
         test=0.10132134229859249 if blend==.70 else 0.0956594271174881
-        assert abs(gamma-test)<3e-13
+        if fraction==.20:
+            assert abs(gamma-test)<3e-13
         def constructor(self,unused):
             return init(self,gamma)
         work.Model.__init__=constructor
