@@ -1,0 +1,8 @@
+# Protocolo · Sx con cinco normas y eventual contraste de W
+
+Base fe98b3c4eba05b7c74a4988cba783bb394530740. Conservar M2, el contacto, las cinco bandas, la corona y la puerta de r60. Referencia acreditada s=24,875; s=25 falla en el núcleo.
+
+1. Repetir la marcha publicada sin modificaciones. Cribar Sx sobre las 63 emisiones entre s=17,25 y 25 para que cada una de las últimas 32 filas tenga hasta 32 emisiones de historial. Usar exactamente la caja de componentes del techo celular publicado, el presupuesto X de la candidata previa, los cinco pesos y el mismo S. Verificar las desigualdades duales celda a celda y comparar con el mínimo que realmente se aplica. El ajuste se limita a las observaciones 0 y 1, las relevantes para Sx.
+2. Conservar todas las fuentes y todos los saltos salvo el recorte de Sx demostrado por ese techo, sin cambiar los radios. Evaluar el máximo del núcleo y mantener congeladas las otras cuatro cotas antes de decidir. Si pasa, probar causalmente desde s=17,25 con W fija. Si no pasa, no instalar el ajuste.
+3. Sólo como alternativa si falla la prueba anterior: verificar la rampa 0,20 completa y la combinación original/rampa de 30/70 previamente seleccionadas por norma de caras y curvatura. Reconstituir W, el conmutador, el modelo de proyección y todas las cotas que dependan de W; no reutilizar D, Q o fase de otro modelo. Comparar con idéntico estado físico, malla y corte. Las nuevas W deben rehacer su historial desde cero, con la misma política de radios y comparación exterior, sin cambiar el modelo físico.
+4. Las decisiones se reproducen desde otra copia limpia. No se infiere extracción, entrega ni cumplimiento del piloto de este ensayo.

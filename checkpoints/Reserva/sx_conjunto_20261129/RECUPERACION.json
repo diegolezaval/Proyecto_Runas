@@ -1,0 +1,24 @@
+{
+  "base": "fe98b3c4eba05b7c74a4988cba783bb394530740",
+  "prefijo": 25.25,
+  "primer_rechazo": 25.375,
+  "numero_reproducciones": 2,
+  "metodo": "Dos clones limpios del mismo HEAD. Se copiaron los tres scripts y se ejecutaron las tres órdenes del README; los JSON coinciden byte por byte. gzip -n -9 determinista; las cuatro partes reconstruyen y descomprimen al JSON exacto.",
+  "sha256": {
+    "PROTOCOLO.md": "e00aafc4ffb7165defa8711e2943260cf19131e5e0eda50360c836104a243140",
+    "README.md": "e362828f803000655e310ed108c3ac4a9de3ea3714bd6eb47781d53dd6a09f6e",
+    "medir_sx.py": "9b0bf7bc8636d53fec93ddc6651012f81d58a121c28d9535484fc086b1ec1810",
+    "orientacion.json": "b065dd8675b7ab9b0e007781ff91507553931155b1d8d867044c83cb134e210c",
+    "orientar.py": "532984fcb9884910c83f2d9b56a28a7069d35ee0eabfcc9ac2f61cd81bba55c6",
+    "resumen.json": "446ff13215d9c0d0cd7315765fb7a4b64a50f4dda93ff21616ac48dfa17035a1",
+    "sx.json": "07c5d63abe9c715232cc4af6e567022b0b5e03f2621c6fa0452ec06ad44d23d2",
+    "sx.json.gz": "f897f5f95f16caea8e3e7bed987e6480e416f74274c1671ba8e519e09d3b2760",
+    "ventana.py": "b5bf51f3228a6bc6d91deaf2971cb78a961f1525057ead7c90b4d7f76d2b2d95",
+    "ventanas.json": "d27d42487427e763df2ee399054b2c1f92921829c94a44a7ac4ad1c4aa29d7da",
+    "ventanas.json.gz": "2b880c2baba0c4a929a9089b881065c81f8324751c711e6166882b03d7c00a4e",
+    "ventanas.json.gz.parte01": "7d86b39ade58739f6f20c4763c235514acd5a5e1ffd299672affbfa32d9f3c40",
+    "ventanas.json.gz.parte02": "871da1493a26144a7a52efbfcd53f7512e32e92f70b3c8b0a568c9ac92f7bc42",
+    "ventanas.json.gz.parte03": "9ba4991f1d452e96a712e6561b0242558732be115a0575753414a02d813106c0",
+    "ventanas.json.gz.parte04": "fa21cdec857f1bee11a9de0ad8112e20fefa67f12108cb2ab2182a4ca610c713"
+  }
+}
