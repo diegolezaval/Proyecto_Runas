@@ -1,0 +1,7 @@
+# Protocolo: diagnóstico de la primera fila rechazada en s=29,25
+
+Reproducir exclusivamente la marcha adaptativa publicada, con E1 por bloques, E6 y E7. Exigir igualdad exacta de las 234 filas de la traza, cinco radios y punto de entrada incluidos. No cambiar retornos del comparador. Registrar las cinco contribuciones positivas de cada emisión: fuerza prescrita, resto, Sx, defectos de posición y velocidad. En E6 y E7 tomar los términos por separado antes de sumarlos. Reconciliar las cuatro energías con los núcleos causales y el producto de saltos archivados, así como D, Q y fase del núcleo.
+
+En r≥160 reconstruir la envolvente puntual de la forma original y E6/E7. Los ahorros hipotéticos no cambian X4, E3, ni las conversiones (excepto sus respectivos controles aislados, donde solo cambia la cantidad nombrada). Calcular el máximo de toda la banda en cada control, no el valor en el máximo anterior. Medir umbrales de recorte por fuente en las últimas 1, 2, 8, 16, 32, 55 y 96 filas y en todo el historial. En el núcleo repropagar los descuentos de E1 y el trabajo de caras conservando los reinicios de fase. Distinguir un objetivo hipotético de un ajuste demostrado.
+
+No modificar M2, tolerancias, ventanas ni dominio. Ningún contraste acredita transferencia ni autoriza el piloto: sigue siendo necesario el cruce simultáneo atribuible de E≥1,66414371e-6 y Q≥1,84762579e-6 por r60 más la entrega útil. Repetir en otro clon limpio y comparar bit por bit el JSON.

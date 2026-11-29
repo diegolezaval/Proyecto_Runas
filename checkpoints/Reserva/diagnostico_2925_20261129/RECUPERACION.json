@@ -1,0 +1,34 @@
+{
+  "base": "61cc331cda096da69f1dadf41a3b7bfdc7e9d148",
+  "entrada": {
+    "e1_e7_causal/resultado.json": "48c40b0d9266213d3217c46f3704626b58f7afe83a79bd4e8a5da37dee53cf28"
+  },
+  "prefijo": 29.125,
+  "primer_rechazo": 29.25,
+  "filas": 234,
+  "reproducciones": 2,
+  "partes": [
+    "resultado.json.gz.parte00",
+    "resultado.json.gz.parte01",
+    "resultado.json.gz.parte02",
+    "resultado.json.gz.parte03"
+  ],
+  "entorno": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "sha256": {
+    "README.md": "d1f0e1dba3dd56d2e6c865a7930840a9eb8a3c03a151a90e97a2593c31cfcdfd",
+    "PROTOCOLO.md": "8ddca8d25335fb6c4206c3c0b0e36fa6e5c55abe51a8c79e814232d049054b43",
+    "diagnosticar.py": "86f01888bd3497f1fa6fb0708f0396651a2067b71e5d6ca6391e638460a8a2c7",
+    "resultado.json": "357cce127ac910351bd4605ebfd0618f807a3980a4b1c82c0527a312ba2f362d",
+    "resultado.json.gz": "2424a2ba5c99f63c68ad285cc6384b3b959cd26eb6eb4aca7503e8e4093b380d",
+    "resultado.json.gz.parte00": "4d329ed3fe8729ec5bbc55b51a6230fdbc296efdeaa22921eb5cc4753d9b3f76",
+    "resultado.json.gz.parte01": "cefd74f5d30adae7f19c7dcee1e189bb9036cc3f26ccd6212cf50bdfb8a5024e",
+    "resultado.json.gz.parte02": "396f6b4a3eb8a9d6ec56ff5e3c9251bdb5232c5a78116108fa3c89f7ede9d477",
+    "resultado.json.gz.parte03": "aed5ae826510290158a73e98e1586bc88daaea0db2077041841791b90f086509"
+  }
+}
