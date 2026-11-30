@@ -460,3 +460,7 @@ Se reproducen las 249 filas; sigue validado **31 de 40**. Sólo falla el núcleo
 ## Contacto interno · el recorte certificado cierra s = 31,125 a historia fija
 
 Se reproducen 249 filas sin alterar la marcha. En 32 emisiones el dual verificado del resto recorta 92,855 % y los cortes de Sx 0,000 % de sus respectivos presupuestos ponderados. La cota nuclear conjunta es 8,656569554e-05; pasa sólo a historia fija. El tramo validado sigue **31 de 40**. Siguiente comprobación: integrar sólo el dual verificado del resto en el transporte de caras desde j=241 (ventana mínima de ocho con margen observado); preservar las 241 filas previas exactas. Dejar Sx intacto, recomputar las cotas desde el origen con el selector normal y comprobar el nuevo primer rechazo. [Cribado y datos](checkpoints/Reserva/dual_31125_20261130/README.md)
+
+## Contacto interno · dual certificado de caras valida hasta s = 31,125
+
+La marcha desde cero conserva 241 filas iniciales y sus registros sin cambio. Tramo validado **31,125 de 40**. Primer rechazo en s=31,25: núcleo 1,018716148e-04 frente a 1,000000000e-04; banda [60,160) 1,058034105e-04 frente a 1,000000000e-04. Siguiente comprobación: reproducir el rechazo de núcleo y banda [60,160) a iguales entrada y radios, determinar la celda y el mayorante que lo controlan y medir un recorte certificable antes de instalar otro cambio. No habilitar piloto sin la puerta de r60 más entrega útil. [Marcha y recibo](checkpoints/Reserva/fb_causal_31125_20261130/README.md)
