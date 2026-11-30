@@ -1,0 +1,50 @@
+{
+  "base": "d016eefdbf796262b3aab6876a5fbcd190120380",
+  "entorno": {
+    "Python": "3.12.14",
+    "NumPy": "2.3.5",
+    "SciPy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "insumos": {
+    "checkpoints/Reserva/transporte_caras_30875_20261130/cribar.py": "2cbbf05cb2bd310e3f2fbe49e7b49e25ad634ae7c87e6ff658bbf5d39a7e30cf",
+    "checkpoints/Reserva/nucleo_30875_20261130/auditar.py": "ba26edf3c7dacfd536376b1d0bb1f1b2ba99313ec45d8a589751bd526c41377c",
+    "checkpoints/Reserva/caras_energia_local_20261129/cribar_caras.py": "a2007d25f009b09e7585e4192dcfacf3d26af36674b05480b17e9e7ca8a7b5b8",
+    "checkpoints/Reserva/presupuesto_sx_20261129/proyeccion.py": "299831d61f28ebb8451e672167b2d7a8c9d102ff23dbc6b55490f55d5ccf76dc"
+  },
+  "control_sha256": "8b21ca788f42860b5afbd4d4a5258eb8b19128c19418ae67af276b0ca4128fe3",
+  "sx_sha256": "7ed2b9a184a6f10ac41b29084c049ecfcebe3a35c52f4e658eba33ce8597552e",
+  "prueba": {
+    "filas": 247,
+    "prefijo": 30.75,
+    "rechazo": 30.875,
+    "perfil": [
+      0.25,
+      0.25
+    ],
+    "ventana": 32,
+    "cota": 9.178250960154977e-05,
+    "resultado": "sólo historia congelada"
+  },
+  "reproduccion": {
+    "clones_limpios": 2,
+    "comparacion": "cmp idéntico",
+    "sha256": "3c8b35a01c04f8696df41a3a3c00fb97be722de950c11983534148956c9b7e3b"
+  },
+  "gzip_sha256": "d9f4721574d034eb42a40e660e0a288e2d15bbeba50f10003ea6b6ece3c47d7c",
+  "partes": {
+    "resultado.json.gz.parte00": {
+      "bytes": 30000,
+      "sha256": "6fa179e288a9e1d514e7390c14deddc9ee71dc8ac1523cc20b1c014df7c9da30"
+    },
+    "resultado.json.gz.parte01": {
+      "bytes": 30000,
+      "sha256": "748898f482026dc88da9c1040702411bf30b5c4be6214c4e956694c25e58e449"
+    },
+    "resultado.json.gz.parte02": {
+      "bytes": 15593,
+      "sha256": "0824d4388f29ff435879dc9e1f55c6f5a1f2c383770f836f678dc4262cf44834"
+    }
+  }
+}

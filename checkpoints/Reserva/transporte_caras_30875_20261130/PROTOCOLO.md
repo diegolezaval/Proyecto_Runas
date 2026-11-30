@@ -1,0 +1,9 @@
+# Cribado del transporte de caras en s = 30,875
+
+Mantener intacta la simulación causal y exigir reproducción de la auditoría base de las 247 filas byte por byte. Usar la misma meseta que cubre todo el soporte del operador de caras. Comparar ocho pesos exponenciales con caídas izquierda/derecha independientes. Para cada peso recalcular la tasa discreta de transporte a partir de sus diferencias en caras y áreas, y usar el núcleo de ganancia correspondiente.
+
+En cada peso, medir la fuerza con signo ya prescrita, acotar la realimentación con las restricciones de volumen y celda verificadas, y proyectar Sx con el peso de salida exacto del candidato. Conservar el resolvente completo de entrada. Antes de disponer de la proyección, emplear el cociente máximo entre pesos sólo en el soporte no nulo de S. Los defectos de posición y velocidad se mantienen. Verificar la coincidencia con la fuerza y realimentación de la forma instalada cuando ambos exponentes valen 0,5, y comparar la ventana de 96 pasos con la proyección Sx anterior como contraste independiente.
+
+Propagar desde cero cada certificado con sus propias emisiones y con todos los saltos en su orden. Sólo entonces tomar el mínimo entre certificados completos y la cara vigente. No mezclar términos de perfiles distintos. Ensayar su efecto durante las últimas 32, 64, 96 o 147 subventanas de la cota de caras, manteniendo idénticos la historia física, el punto de entrada, los radios y las bandas ajenas al núcleo; recalcular exclusivamente los descuentos en D y β. Comparar con un segundo clon limpio.
+
+Reproducción: `OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python checkpoints/Reserva/transporte_caras_30875_20261130/cribar.py`. Concatenar las partes gzip en orden y descomprimir para comprobar los datos. Un resultado congelado, incluso si cruza el umbral, no certifica una nueva marcha ni mide entrega.
