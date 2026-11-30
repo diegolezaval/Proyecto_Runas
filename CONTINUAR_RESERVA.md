@@ -452,3 +452,7 @@ La forma FV del peso E6, sin mezclar E4 o E3 y sin cambiar el collar, cubre las 
 ## Contacto interno · E6 pura y meseta extendida validan s = 31,0
 
 Se conservan 247 filas iniciales exactas. Con el selector normal y la nueva energía propagada desde cero, s=31 pasa en todas las bandas; el exterior efectivo queda en 9,714873845e-05. El tramo validado es **31,0 de 40**. Primer rechazo en s=31,125: núcleo 1,011350582e-04 frente a 1,000000000e-04. Próxima comprobación del mismo contacto: mantener las garantías intermedia y exterior. Reproducir el rechazo del núcleo a la misma entrada y radios y separar D, Q y β; identificar qué fuente domina y cuánto recorte verificable necesita antes de otra marcha. No habilitar piloto sin cruce atribuible por r60 y entrega útil. [Marcha, datos y recibo](checkpoints/Reserva/exterior_31_causal_20261130/README.md)
+
+## Contacto interno · el rechazo en s = 31,125 necesita un recorte acumulado
+
+Se reproducen las 249 filas; sigue validado **31 de 40**. Sólo falla el núcleo, 1,011350582e-04 contra 1,000000000e-04, y [60,160) conserva un margen de 3,895706485e-07. Adelantar el perfil actual o eliminar todas las emisiones de las últimas dos subventanas no basta. En 32 subventanas, la sensibilidad congelada exige 7,09 % del resto, 5,85 % de Sx o 3,21 % de ambos conjuntamente. Próximo cálculo del mismo frente: contrastar certificados de resto de 8–32 subventanas y la variante conjunta en 32, con mismo modelo, cotas y puerta de entrega. [Auditoría, datos y recibo](checkpoints/Reserva/nucleo_31125_20261130/README.md)
