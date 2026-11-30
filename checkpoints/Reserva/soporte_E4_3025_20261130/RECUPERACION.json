@@ -1,0 +1,75 @@
+{
+  "base": "d7ebaa8708f53655338e5895bf62390018c6a2c6",
+  "entradas": {
+    "masas_dos_bandas_causal_20261129/motor.py": "675a912cc6c5052c0f30b1fb52f03f1cab8f42ee2b69593478ccecbacd81365f",
+    "caras_j163_causal_20261130/RECUPERACION.json": "4a3606b9856eb5939c0ce4d202069d56f03c89989f31d861df42dbaf2753977c",
+    "doble_rechazo_3025_20261130/RECUPERACION.json": "9845b3b133e83093e8c7af5ced09c1aa605347abd378424b6193a81a1b6622c1"
+  },
+  "sha256_resultado_causal_archivado": "909491328d19c09123aa6de161a05349aa4d15d98e56cdf9be7301dc8c4fae39",
+  "sha256_diagnostico_procedencia": "71603c806f091e9c1f01ca5c5705768f455705857cbe3bfbcebfe36aa30b8812",
+  "prefijo_validado": 30.125,
+  "primer_rechazo": 30.25,
+  "filas_reproducidas": 242,
+  "candidato_nucleo_no_instalado": {
+    "j": 100,
+    "cota_congelada": 0.00009994524306929071
+  },
+  "candidato_exterior_no_instalado": {
+    "perfil": [
+      206,
+      241,
+      0.15
+    ],
+    "alpha": 32.0,
+    "tasa": 0.09194199367836665,
+    "E8": 0.023173997657180933,
+    "fuentes": [
+      0.00003173965433916828,
+      0.023142257702221676,
+      3.0061994352815525E-10,
+      8.44693591123783E-17,
+      6.219985979156686E-17
+    ],
+    "margen_FV": 0.0000020174787240894815,
+    "cota": 0.00007174463970888863,
+    "r": 160.0125,
+    "celdas_fuera": 0,
+    "cota_sola": 0.0003194578949150767
+  },
+  "entorno": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "partes": [
+    "resultado.json.gz.parte00",
+    "resultado.json.gz.parte01",
+    "resultado.json.gz.parte02",
+    "resultado.json.gz.parte03",
+    "resultado.json.gz.parte04",
+    "resultado.json.gz.parte05",
+    "resultado.json.gz.parte06",
+    "resultado.json.gz.parte07",
+    "resultado.json.gz.parte08"
+  ],
+  "sha256": {
+    "auditar.py": "b3a34c0e22961eb75f34515088fc96a0bc137b859e2f0ebe6a4ddc5bcc9f790f",
+    "README.md": "d346c72a5d9c7f3d7a3b899826f85ff647c621e3efd648d5e5257963c2a293fa",
+    "PROTOCOLO.md": "b6928729285627373f81446ccea7f5d9e5fea018d6e82faaf1451bbf9a137a71",
+    "resultado.json": "10d75f95b477ea16d38edd6bb5c174e7b59958b55e59274cdd74d4d5536aaa60",
+    "resultado.json.gz": "0d222c7903ee4a9711e92f878ec348a20d179b2fe3b8f248afda223fb13f2fb5",
+    "resultado.json.gz.parte00": "a4a5c0f29b7ee2dafce0129937291e14f978e8abd3dff33802e59ea84335d246",
+    "resultado.json.gz.parte01": "331ea3a4af36e3e22d22b33bb8f20ec283a3c7082c8deae15f8783e36bbc6cba",
+    "resultado.json.gz.parte02": "0ff2791bc20c1a363ee9edf38e9525abaa040916c1d122c7f54696d13b938c3e",
+    "resultado.json.gz.parte03": "a96fb8e66cee29d57436b451e95f2b882e68eb92c6d7e7cebb495e25fbe012fa",
+    "resultado.json.gz.parte04": "82765cd5bbf6938c0f62cb90c38e1f49c6bf81622e680c0052900982041cbc91",
+    "resultado.json.gz.parte05": "7f669b90eff32c1ff237472a73ffc896cb88b6f8de51e8c2c4e29fc506e5377b",
+    "resultado.json.gz.parte06": "8ea96d28464b61b94e4b6a2e050a9cdde74e3f92f7a6b7b5648afde5d17e5a74",
+    "resultado.json.gz.parte07": "907a4b8ae003ba6c2c8bd85fc548ead8a2802a30030e243630d7495ee805758b",
+    "resultado.json.gz.parte08": "fb4dc0db8ff1d700f993f123cf832f27bd2d001def771e50346a84ce0d107509"
+  },
+  "reproducciones_limpias": 2,
+  "comparacion": "byte por byte"
+}
