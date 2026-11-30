@@ -456,3 +456,7 @@ Se conservan 247 filas iniciales exactas. Con el selector normal y la nueva ener
 ## Contacto interno · el rechazo en s = 31,125 necesita un recorte acumulado
 
 Se reproducen las 249 filas; sigue validado **31 de 40**. Sólo falla el núcleo, 1,011350582e-04 contra 1,000000000e-04, y [60,160) conserva un margen de 3,895706485e-07. Adelantar el perfil actual o eliminar todas las emisiones de las últimas dos subventanas no basta. En 32 subventanas, la sensibilidad congelada exige 7,09 % del resto, 5,85 % de Sx o 3,21 % de ambos conjuntamente. Próximo cálculo del mismo frente: contrastar certificados de resto de 8–32 subventanas y la variante conjunta en 32, con mismo modelo, cotas y puerta de entrega. [Auditoría, datos y recibo](checkpoints/Reserva/nucleo_31125_20261130/README.md)
+
+## Contacto interno · el recorte certificado cierra s = 31,125 a historia fija
+
+Se reproducen 249 filas sin alterar la marcha. En 32 emisiones el dual verificado del resto recorta 92,855 % y los cortes de Sx 0,000 % de sus respectivos presupuestos ponderados. La cota nuclear conjunta es 8,656569554e-05; pasa sólo a historia fija. El tramo validado sigue **31 de 40**. Siguiente comprobación: integrar sólo el dual verificado del resto en el transporte de caras desde j=241 (ventana mínima de ocho con margen observado); preservar las 241 filas previas exactas. Dejar Sx intacto, recomputar las cotas desde el origen con el selector normal y comprobar el nuevo primer rechazo. [Cribado y datos](checkpoints/Reserva/dual_31125_20261130/README.md)
