@@ -1,0 +1,47 @@
+{
+  "base": "ebe1f823a316bd81ca14701af75de7b6132cec0c",
+  "entradas": {
+    "masas_dos_bandas_causal_20261129/motor.py": "675a912cc6c5052c0f30b1fb52f03f1cab8f42ee2b69593478ccecbacd81365f",
+    "masas_dos_bandas_causal_20261129/marchar_masas.py": "d72cb4776765b1cd965194ff7a535bf6587af68eeae18ad58ae9e5ed0d5542bc",
+    "caras_anticipadas_causal_20261129/RECUPERACION.json": "90ff10710de248824cdb8feb2a1d4c5c628a6cd9900c393064163d82d353723b",
+    "nucleo_s30_20261130/RECUPERACION.json": "9954fcd6351727a6ce84138b6765fbd3cc9bc351468083033b220bcd4ca8fc30"
+  },
+  "sha256_resultado_causal_archivado": "f87f4ea9ee0d70aefaef798809b1d87aaa247abd7b8681a1174471d8b9d74602",
+  "prefijo_validado": 30.125,
+  "primer_rechazo": 30.25,
+  "bandas": [
+    0,
+    4
+  ],
+  "filas": 242,
+  "filas_iniciales_identicas": 163,
+  "umbral_caras": 163,
+  "umbral_piso_exterior": 202,
+  "umbral_masa": 163,
+  "entorno": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "partes": [
+    "resultado.json.gz.parte00",
+    "resultado.json.gz.parte01",
+    "resultado.json.gz.parte02",
+    "resultado.json.gz.parte03"
+  ],
+  "sha256": {
+    "marchar.py": "b17aabe5d9e63ba4fb3fbcd9052219cf1a979dd645b152821278968dd0d8d515",
+    "README.md": "c0faf404a96b04a87ce19f96cf6451e4ea3134a5b5e62eb9454fcce2a4a501a2",
+    "PROTOCOLO.md": "6a872a836502a226b1410b05009fb57ebe7f4813ac116d0a6e96c77f9cd24686",
+    "resultado.json": "909491328d19c09123aa6de161a05349aa4d15d98e56cdf9be7301dc8c4fae39",
+    "resultado.json.gz": "5de16c0748cbc83e36b947d1719b76e943c53af98f62dac344761eccf4f11c02",
+    "resultado.json.gz.parte00": "26b03ef3bf49075504d5f825acfdbe65bdcbfb54a2d3ea8561368a1f5a091981",
+    "resultado.json.gz.parte01": "d6256d1d3b4ed97a5550ed8968c60f97b555af8dcbbfb1dced8c536b1a362c7d",
+    "resultado.json.gz.parte02": "eb4fc819ea46e281f90163dfa1e28194d2db07737a190a681ea68b51f7d62288",
+    "resultado.json.gz.parte03": "20c1099d52e31973e5310052ade1c33e1b0ece399a944a23a4ae310cc82d2a17"
+  },
+  "reproducciones_limpias": 2,
+  "comparacion": "byte por byte"
+}
