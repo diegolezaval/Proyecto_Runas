@@ -1,0 +1,51 @@
+{
+  "base": "d21c7ad949430743b2511576a4a19dd065af5f53",
+  "entorno": {
+    "Python": "3.12.14",
+    "NumPy": "2.3.5",
+    "SciPy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "insumos": {
+    "checkpoints/Reserva/energia_vecina_r60_20261130/marchar.py": "712649e4345488a629c0ef8d1391c778486e62701e1319d75a91aa9a9b96137b",
+    "checkpoints/Reserva/e8_caras_causal_20261130/marchar.py": "638648bc9ea97ec93c9fdc677d66302330de636b8867ee9db5326f2464eb568e",
+    "checkpoints/Reserva/masas_dos_bandas_causal_20261129/motor.py": "675a912cc6c5052c0f30b1fb52f03f1cab8f42ee2b69593478ccecbacd81365f",
+    "checkpoints/Reserva/cota_exterior_20261128/formas.py": "435727b63f9616274b8c84cfd5cb72d02e8f973e69d64ef729b9ada25696711f"
+  },
+  "control_E8_sha256": "101bd717831d1fb67a22cdf3193e00820137513744a64f3ae7740fa1fdbccf48",
+  "auditoria_previa_sha256": "5447148f1ae3ed1ad480203f7cba353108eb4404cae1475a97deef759d6d4e02",
+  "marcha": {
+    "filas": 247,
+    "prefijo": 30.75,
+    "rechazo": 30.875,
+    "bandas": [
+      0
+    ],
+    "incambiadas": 244
+  },
+  "reproduccion": {
+    "clones_limpios": 2,
+    "comparacion": "cmp idéntico en los dos clones limpios",
+    "sha256": "c9ec7168cfb548b10abb8695dac45b8c70592f255ad480c600f574c35d7cae87"
+  },
+  "gzip_sha256": "224fc43fa5f6473178c6d5d9db912d231cdd558e9d9361d6f86a538334c7bc4e",
+  "partes": {
+    "resultado.json.gz.parte00": {
+      "bytes": 30000,
+      "sha256": "4e20ca11dbc234597faaea7735ee74976f731ef8e56ebbba4e33f5982a25cfff"
+    },
+    "resultado.json.gz.parte01": {
+      "bytes": 30000,
+      "sha256": "5a00f6ae4146454255f2ff6dd0e1e361b98a401921c0aac2d518b20b2aa18664"
+    },
+    "resultado.json.gz.parte02": {
+      "bytes": 30000,
+      "sha256": "2d4380db210ea42be9abb66ac727d7d6083e0c9e4b4543653615190dc5926c70"
+    },
+    "resultado.json.gz.parte03": {
+      "bytes": 27327,
+      "sha256": "e4e819e53797cf5e4141a15fe19eaa31568503f64bdb169e727ebca09a7d2e5a"
+    }
+  }
+}
