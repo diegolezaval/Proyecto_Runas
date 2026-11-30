@@ -468,3 +468,7 @@ La marcha desde cero conserva 241 filas iniciales y sus registros sin cambio. Tr
 ## Contacto interno · s = 31,25 cierra a historia fija en núcleo y banda media
 
 El dual de caras adelantado a j=237 da 9,876711644e-05 en el núcleo. El mínimo puntual con E3²+8·E2² en collar de 80 celdas da 9,938539099e-05 en [60,160). Las cinco bandas pasan con la entrada y los radios archivados; sigue validado **31,125 de 40**. Siguiente verificación: marcha completa con el dual desde j=237 y la forma media añadida desde j=249. Preservar las 237 filas previas, las demás garantías y la puerta de entrega por r60. [Cribado, datos y recibo](checkpoints/Reserva/doble_3125_20261130/README.md)
+
+## Contacto interno · marcha conjunta hasta s = 31,25
+
+La combinación causal con FB desde j237 y E3²+8·E2² desde j249 conserva 237 filas anteriores. Tramo acreditado **31,25 de 40**. Primer rechazo en s=31,375: núcleo: 1,040464738e-04 frente a 1,000000000e-04; banda [60,160): 1,056485441e-04 frente a 1,000000000e-04. Siguiente verificación: reproducir el rechazo en núcleo y banda [60,160) con igual entrada y radios. Identificar las formas y celdas activas y cribar un cambio que cierre todas las bandas que fallan, preservando las que pasan. Mantener la puerta de cruce por r60 más entrega útil. [Marcha, datos y recibo](checkpoints/Reserva/doble_causal_3125_20261130/README.md)
