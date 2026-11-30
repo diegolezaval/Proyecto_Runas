@@ -1,0 +1,58 @@
+{
+  "base": "c098943d8eed183e93d559af7e21f7c28cb125b2",
+  "entradas": {
+    "masas_dos_bandas_causal_20261129/motor.py": "675a912cc6c5052c0f30b1fb52f03f1cab8f42ee2b69593478ccecbacd81365f",
+    "caras_j163_causal_20261130/RECUPERACION.json": "4a3606b9856eb5939c0ce4d202069d56f03c89989f31d861df42dbaf2753977c"
+  },
+  "sha256_resultado_causal_archivado": "909491328d19c09123aa6de161a05349aa4d15d98e56cdf9be7301dc8c4fae39",
+  "prefijo_validado": 30.125,
+  "primer_rechazo": 30.25,
+  "filas_reproducidas": 242,
+  "candidato_nucleo_no_instalado": {
+    "j": 100,
+    "cota_congelada": 0.00009994524306929071
+  },
+  "tercer_pase_exterior_96": {
+    "cota": 0.00010152367581880642,
+    "r": 226.41250000000002,
+    "celdas_fuera": 291,
+    "forma": "original",
+    "cotas": [
+      0.00010152367581880642,
+      0.00010191912745389347,
+      0.00010152455278808648
+    ]
+  },
+  "entorno": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "partes": [
+    "resultado.json.gz.parte00",
+    "resultado.json.gz.parte01",
+    "resultado.json.gz.parte02",
+    "resultado.json.gz.parte03",
+    "resultado.json.gz.parte04",
+    "resultado.json.gz.parte05",
+    "resultado.json.gz.parte06"
+  ],
+  "sha256": {
+    "auditar.py": "f96ca6fcbb782e6a8fc04b89067840487cf8db326a9c86845c9bec27ece02e1e",
+    "README.md": "bb304ac0b15005c532ea5d0717f09197cbbdc1083690aeaffa2c733d8f6df0a5",
+    "PROTOCOLO.md": "9f6783f41fc5206dfc3e2c78fda8ff80a0395d801f5806090b75c14ea3aff34b",
+    "resultado.json": "71603c806f091e9c1f01ca5c5705768f455705857cbe3bfbcebfe36aa30b8812",
+    "resultado.json.gz": "ccc56d66d63be634836f85317ac27667aa31c44252aec705697830dfcc18a1b8",
+    "resultado.json.gz.parte00": "75d812c704d06d2dc0bfe4436f96446904eef26ad26dd43a8be9edbe05de786a",
+    "resultado.json.gz.parte01": "3f4a90ba4e9b367173743ff26c609e94159b55e82e64e63f87be4884e3dd6c04",
+    "resultado.json.gz.parte02": "3b2b093cd04667671665c7ff85f66dc1fdcef5bba118832c22b72d6cd0b8c834",
+    "resultado.json.gz.parte03": "1eb113deee711444b8670cb11fba55017139606ef29a866ec20a6df845223cde",
+    "resultado.json.gz.parte04": "204096d5893ad9f1ebbaee8b4df1b19ce6a308dbc6f5d61d92652bb12928444d",
+    "resultado.json.gz.parte05": "fd045618290049a778b33ba23056f13003c260645c6520e4fe8d4b76610619c5",
+    "resultado.json.gz.parte06": "90620f558ebf5dfdde3f30ab7e37d6f16a88737c67fa56a76d07012dfc0f69ec"
+  },
+  "reproducciones_limpias": 2,
+  "comparacion": "byte por byte"
+}
