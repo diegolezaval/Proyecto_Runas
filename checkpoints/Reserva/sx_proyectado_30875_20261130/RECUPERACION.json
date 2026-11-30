@@ -1,0 +1,35 @@
+{
+  "base": "b20f95b6806ad95718a99bb9b1a3b06215298ed7",
+  "entorno": {
+    "Python": "3.12.14",
+    "NumPy": "2.3.5",
+    "SciPy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "insumos": {
+    "checkpoints/Reserva/sx_proyectado_30875_20261130/cribar.py": "293ecf4497eea5b7826650c4d8cb949686579c1a822a1e030ef3a38706716fc9",
+    "checkpoints/Reserva/nucleo_30875_20261130/auditar.py": "ba26edf3c7dacfd536376b1d0bb1f1b2ba99313ec45d8a589751bd526c41377c",
+    "checkpoints/Reserva/caras_energia_local_20261129/cribar_caras.py": "a2007d25f009b09e7585e4192dcfacf3d26af36674b05480b17e9e7ca8a7b5b8",
+    "checkpoints/Reserva/presupuesto_sx_20261129/proyeccion.py": "299831d61f28ebb8451e672167b2d7a8c9d102ff23dbc6b55490f55d5ccf76dc"
+  },
+  "control_sha256": "8b21ca788f42860b5afbd4d4a5258eb8b19128c19418ae67af276b0ca4128fe3",
+  "prueba": {
+    "filas": 247,
+    "prefijo": 30.75,
+    "rechazo": 30.875,
+    "resultado": "candidato no instalado"
+  },
+  "reproduccion": {
+    "clones_limpios": 2,
+    "comparacion": "cmp idéntico; control de entrada reproducido exactamente",
+    "sha256": "7ed2b9a184a6f10ac41b29084c049ecfcebe3a35c52f4e658eba33ce8597552e"
+  },
+  "gzip_sha256": "d0512cf3bf410ab7b521bf59d471cfef537a2a849379f7e97e0c052c0bca2588",
+  "partes": {
+    "resultado.json.gz.parte00": {
+      "bytes": 10717,
+      "sha256": "d0512cf3bf410ab7b521bf59d471cfef537a2a849379f7e97e0c052c0bca2588"
+    }
+  }
+}
