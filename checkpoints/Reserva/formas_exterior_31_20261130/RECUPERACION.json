@@ -1,0 +1,42 @@
+{
+  "base": "346fd0bd54601f9a1866cc2ee691bbc5dce590d9",
+  "entorno": {
+    "Python": "3.12.14",
+    "NumPy": "2.3.5",
+    "SciPy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "insumos": {
+    "checkpoints/Reserva/formas_exterior_31_20261130/cribar.py": "02b71a347f99a8b6f8f33d055ebc2e18c89b59eff0a91a3f05717bcbffeda785",
+    "checkpoints/Reserva/exterior_31_20261130/auditar.py": "f2150973810466449d0d195f97b7c9373e0c6dfdefee93c8a066471095ecf640",
+    "checkpoints/Reserva/e8_caras_causal_20261130/marchar.py": "638648bc9ea97ec93c9fdc677d66302330de636b8867ee9db5326f2464eb568e"
+  },
+  "control_sha256": "9910adff76ae01e2617d4581fb3797f0618019bd95e05c50bd37307cb643726c",
+  "prueba": {
+    "filas": 248,
+    "prefijo": 30.875,
+    "rechazo": 31.0,
+    "celdas_restantes": 4
+  },
+  "reproduccion": {
+    "clones_limpios": 2,
+    "comparacion": "cmp idéntico",
+    "sha256": "34c9b5287ac6b759620643cb73f6d9a03ffc60a6a69f9848f0697f2fcdd794c1"
+  },
+  "gzip_sha256": "a77dc6efebb23dae8e364d28ce7e8f110a422a0ae7c2d812d28d9b1b1db67b06",
+  "partes": {
+    "resultado.json.gz.parte00": {
+      "bytes": 30000,
+      "sha256": "5acf688502a14bc9097ac4b4d2dd51511900e4482cdc3360dbd93e34be406772"
+    },
+    "resultado.json.gz.parte01": {
+      "bytes": 30000,
+      "sha256": "c05cd353171a87c3e291c61374a7eb3e0643fb53814f9d199ef92419988dde4e"
+    },
+    "resultado.json.gz.parte02": {
+      "bytes": 1397,
+      "sha256": "2ecfcc710340d0195cb052e39f19d060c6841e1a7f1712ec515ee788cc46cd5b"
+    }
+  }
+}
