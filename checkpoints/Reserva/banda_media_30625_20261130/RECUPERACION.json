@@ -1,0 +1,45 @@
+{
+  "base": "cb2d3349c306dd2d6aa15e090e7827cff7837d32",
+  "entorno": {
+    "Python": "3.12.14",
+    "NumPy": "2.3.5",
+    "SciPy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "insumos": {
+    "checkpoints/Reserva/banda_media_30625_20261130/auditar.py": "d20a5b264e31f913468dba97da6b68e731dbc530d6792e8ea4f69e1b7bfe67bb",
+    "checkpoints/Reserva/e8_caras_causal_20261130/marchar.py": "638648bc9ea97ec93c9fdc677d66302330de636b8867ee9db5326f2464eb568e",
+    "checkpoints/Reserva/masas_dos_bandas_causal_20261129/motor.py": "675a912cc6c5052c0f30b1fb52f03f1cab8f42ee2b69593478ccecbacd81365f",
+    "checkpoints/Reserva/masas_dos_bandas_causal_20261129/marchar_masas.py": "d72cb4776765b1cd965194ff7a535bf6587af68eeae18ad58ae9e5ed0d5542bc"
+  },
+  "control_sha256": "101bd717831d1fb67a22cdf3193e00820137513744a64f3ae7740fa1fdbccf48",
+  "diagnostico": {
+    "filas": 245,
+    "prefijo": 30.5,
+    "rechazo": 30.625,
+    "banda": 3,
+    "celda": 2400,
+    "familia": [
+      80.0,
+      0.0,
+      0.0
+    ]
+  },
+  "reproduccion": {
+    "clones_limpios": 2,
+    "comparacion": "cmp idéntico; cada clon valida el control publicado completo",
+    "sha256": "5447148f1ae3ed1ad480203f7cba353108eb4404cae1475a97deef759d6d4e02"
+  },
+  "gzip_sha256": "524330474832b94e0d34243b9ad5f006d494b42c9a64146fc362606d90b012fb",
+  "partes": {
+    "resultado.json.gz.parte00": {
+      "bytes": 30000,
+      "sha256": "cb7db24428fc481f4fd9347b23b1ea40ecdff4ef3c846199ec6013e4fbd48917"
+    },
+    "resultado.json.gz.parte01": {
+      "bytes": 502,
+      "sha256": "29fe2f0fb96f84eaadd84d9a2c22044e792e8417ac4fb69f10ff1d46dea026ed"
+    }
+  }
+}
