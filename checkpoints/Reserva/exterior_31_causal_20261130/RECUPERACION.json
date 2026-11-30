@@ -1,0 +1,84 @@
+{
+  "base": "3fc2b7dd6c0ffc542e18cbcdd8ac629300c49870",
+  "entorno": {
+    "Python": "3.12.14",
+    "NumPy": "2.3.5",
+    "SciPy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "entradas_descomprimidas": {
+    "control": "40c9a1c9bab0580229256f076cc39ec94ad0865fa1356302749d4b5d37cb94dc",
+    "collar": "83290f9b6c0996a541a8764055b9ee7c9ca56d512053ee12c267dd538b32709a",
+    "meseta": "34c9b5287ac6b759620643cb73f6d9a03ffc60a6a69f9848f0697f2fcdd794c1"
+  },
+  "archivos": {
+    "marchar_py": "3ca0a843c270f379f1f5300afd3876f852ea570df671d9b81aa1d128aac0db13",
+    "readme": "13591ba2c8e9e537c4650dc9a9cdd33a51c87312c49997181a1e800945703571"
+  },
+  "marcha": {
+    "filas": 249,
+    "incambiadas": 247,
+    "prefijo": 31.0,
+    "rechazo": {
+      "j": 248,
+      "t": 31.125,
+      "bandas": [
+        0
+      ],
+      "punto": [
+        0.00010113505818017373,
+        2.926676888420992e-05,
+        2.392687976974439e-07,
+        9.961042935147721e-05,
+        7.947714765230806e-05
+      ],
+      "entrada": [
+        9.461977094643357e-05,
+        2.7404700980619376e-05,
+        2.2046527045783715e-07,
+        9.384825140758897e-05,
+        7.471738697997872e-05
+      ],
+      "radios": [
+        0.0001,
+        3e-05,
+        3e-07,
+        0.0001,
+        0.0001
+      ]
+    }
+  },
+  "reproduccion": {
+    "clones_limpios": 2,
+    "cmp": "idéntico",
+    "sha256": "3224c8b1e73ddf2a1ca8f7a1728535c429165a166080c17c907d10204c00e120"
+  },
+  "gzip_sha256": "973afc69293c8c6336b6de58bef5028b2f1b0af7abb21e20c6071d7c758f49e8",
+  "partes": {
+    "resultado.json.gz.parte00": {
+      "bytes": 30000,
+      "sha256": "4c4f7fbbe5eb43a2e469e4604637bc756f0c29d37d7d2a550e14e714f503629c"
+    },
+    "resultado.json.gz.parte01": {
+      "bytes": 30000,
+      "sha256": "e377fc2f87e30d83b91a74a79c5c482818732d97ca588885b71bbc1f6bc0d7fd"
+    },
+    "resultado.json.gz.parte02": {
+      "bytes": 30000,
+      "sha256": "2ebb8feba149202ac4cdb6a5437125227fa8b85a9aa820c9bb7044ad74e1dd9c"
+    },
+    "resultado.json.gz.parte03": {
+      "bytes": 30000,
+      "sha256": "f413d4e3f3cd03e06008c2524848c243bac24074205be4b0e0faeaf7b577cc47"
+    },
+    "resultado.json.gz.parte04": {
+      "bytes": 30000,
+      "sha256": "e888269c971c22bdc12d3712496952ff423bc5bc15e5a3be778fd3a53d2b2afb"
+    },
+    "resultado.json.gz.parte05": {
+      "bytes": 13166,
+      "sha256": "afae680b9f4c69f4577fb009617e1c70b5528518dafe4d8731826c3c7e19a3f8"
+    }
+  }
+}
