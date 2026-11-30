@@ -476,3 +476,7 @@ La combinación causal con FB desde j237 y E3²+8·E2² desde j249 conserva 237 
 ## Contacto interno · s = 31,375 cierra a historia fija en núcleo y banda media
 
 El dual de caras adelantado a j=229 da 9,882420029e-05 en el núcleo. El mínimo puntual con E3²+256·E2² en collar de 80 celdas da 9,618456828e-05 en [60,160). Las cinco bandas pasan con la entrada y los radios archivados; sigue validado **31,25 de 40**. Siguiente verificación: marcha completa con el dual desde j=229 y la forma media añadida desde j=250. Preservar las 229 filas previas, las demás garantías y la puerta de entrega por r60. [Cribado, datos y recibo](checkpoints/Reserva/doble_31375_20261130/README.md)
+
+## Contacto interno · marcha conjunta hasta s = 31,375
+
+La combinación causal con FB desde j229 y E3²+256·E2² desde j250 conserva 229 filas anteriores. Tramo acreditado **31,375 de 40**. Primer rechazo en s=31,5: núcleo: 1,035080224e-04 frente a 1,000000000e-04; banda [60,160): 1,023351663e-04 frente a 1,000000000e-04. Siguiente verificación: reproducir el rechazo en núcleo y banda [60,160) con igual entrada y radios. Identificar las formas y celdas activas y cribar un cambio que cierre todas las bandas que fallan, preservando las que pasan. Mantener la puerta de cruce por r60 más entrega útil. [Marcha, datos y recibo](checkpoints/Reserva/doble_causal_31375_20261130/README.md)
