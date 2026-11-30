@@ -1,0 +1,46 @@
+{
+  "base": "5fad3d989d4d6acc46d4e49d747b4b690cb03617",
+  "entradas": {
+    "masas_dos_bandas_causal_20261129/motor.py": "675a912cc6c5052c0f30b1fb52f03f1cab8f42ee2b69593478ccecbacd81365f",
+    "caras_anticipadas_causal_20261129/RECUPERACION.json": "90ff10710de248824cdb8feb2a1d4c5c628a6cd9900c393064163d82d353723b"
+  },
+  "sha256_resultado_causal_archivado": "f87f4ea9ee0d70aefaef798809b1d87aaa247abd7b8681a1174471d8b9d74602",
+  "prefijo_validado": 29.875,
+  "primer_rechazo": 30.0,
+  "filas_reproducidas": 240,
+  "candidato_no_instalado": {
+    "j": 163,
+    "s": 20.5,
+    "cota_congelada": 0.00009894212112102662
+  },
+  "entorno": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "partes": [
+    "resultado.json.gz.parte00",
+    "resultado.json.gz.parte01",
+    "resultado.json.gz.parte02",
+    "resultado.json.gz.parte03",
+    "resultado.json.gz.parte04",
+    "resultado.json.gz.parte05"
+  ],
+  "sha256": {
+    "auditar.py": "5df9df0cf446f628c0f70e503d0575308f7dbba0a9609f4afd48daacae3d19dd",
+    "README.md": "e1fb9059605d54c0a31f9821d2d94e6567c65ded1fbdab713e0ec7b5003fea3f",
+    "PROTOCOLO.md": "66255fc22030bddaf58fd6dac4964543bb099c9eb95b07a194756fcc47a1afdd",
+    "resultado.json": "aecba7c3f436f376a7f38f52420caa92d9f9854805dc501cad1f3e6d37f54601",
+    "resultado.json.gz": "37c5e80c9d07d4cc203bddff81c1b55b7fd7240ecd7df7cc25cd9cdba818f285",
+    "resultado.json.gz.parte00": "674d98d502d92fe1ff4a616aec1d2b6de703337b661c229355ecb3f6faace79b",
+    "resultado.json.gz.parte01": "b08a5daf7cf3e401ef60c8b6ea638ba1941f01c9adaa03527854626586a8942e",
+    "resultado.json.gz.parte02": "77f93f5c6db3f48c32a385da619b91dd3c477617677f18734dc886a16ff21450",
+    "resultado.json.gz.parte03": "e79f8055be2c03069fe1bdd81d1bc05b838ce88c4a2aeb46bdba31f5db58277c",
+    "resultado.json.gz.parte04": "e3056c4675b4e29972b4e496f5cc3fa9c91447c8a7385eddd38f1c59d8e81fe0",
+    "resultado.json.gz.parte05": "c59d78d0f2017e3681de964ae5b5954070ca868429313a82df63daaf0df8ad8b"
+  },
+  "reproducciones_limpias": 2,
+  "comparacion": "byte por byte"
+}

@@ -382,3 +382,9 @@ Las 239 filas coinciden con la marcha publicada y el rechazo (1,011772904e−4) 
 La marcha desde s=0, con igual historia en las primeras 190 filas y cambios limitados al inicio del mínimo de caras, valida **29,875 de 40**. El núcleo en s=29,875 marca 9,438406471e−5 (5,62 % de margen), con todas las bandas dentro de sus radios. En s=30 sólo falla el núcleo, con 1,007173995e−4 (exceso 0,7174 %). [Marcha y recibo](checkpoints/Reserva/caras_anticipadas_causal_20261129/README.md)
 
 **Siguiente prueba del mismo contacto.** Reconciliar el rechazo en s=30 a iguales radios y entrada. Cribar adelanto adicional de caras (j=180, j=163 y origen como extremo), sin tocar los umbrales exteriores ni dar por válida una marcha que todavía no se ejecutó. Si el ahorro no cubre el exceso, medir Sx y el resto de la energía localizada antes de proponer otra forma. Mantener M2, W, Jacobiano, tolerancias, fuerza prescrita, corona y puerta de cruce atribuible por r60 con entrega útil.
+
+## Contacto interno · s=30 cierra a historia fija con j=163
+
+Se reproducen las 240 filas. En s=30 sólo falla el núcleo en r=0,0125. Adelantar el mínimo de caras de s=23,875 (j=190) a **s=20,5 (j=163)** baja la cota de 1,007173995e−4 a **9,894212112e−5** a radios e historia fijos, sin modificar las demás bandas. Desde el origen queda en 9,853099121e−5. Sigue validado **29,875 de 40**. [Cribado y recibo](checkpoints/Reserva/nucleo_s30_20261130/README.md)
+
+**Siguiente prueba del mismo contacto.** Repetir la marcha desde s=0 con el selector normal, adelantando únicamente `candidate_face` a j=163. Mantener las 163 filas previas idénticas a la marcha publicada con j=190 y recalcular la historia posterior. Mantener j=202 para piso exterior, j=163 para masa, y los umbrales previos de LP y conversión mixta. Medir el nuevo rechazo antes de valorar otras variantes. No relajar criterios ni autorizar el piloto sin cruce E/Q atribuible por r60 y entrega útil.
