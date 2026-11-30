@@ -1,0 +1,40 @@
+{
+  "base": "408f2c213b15bf17939a6a5ce139bef762c195fc",
+  "entorno": {
+    "Python": "3.12.14",
+    "NumPy": "2.3.5",
+    "SciPy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "insumos": {
+    "checkpoints/Reserva/exterior_31_20261130/auditar.py": "f2150973810466449d0d195f97b7c9373e0c6dfdefee93c8a066471095ecf640",
+    "checkpoints/Reserva/caras_025_causal_20261130/marchar.py": "837bf0c5b77de3bf940b459a809b16bc6b073784f48b11012ad1cc381b69d370",
+    "checkpoints/Reserva/e8_caras_causal_20261130/marchar.py": "638648bc9ea97ec93c9fdc677d66302330de636b8867ee9db5326f2464eb568e",
+    "checkpoints/Reserva/masas_dos_bandas_causal_20261129/motor.py": "675a912cc6c5052c0f30b1fb52f03f1cab8f42ee2b69593478ccecbacd81365f"
+  },
+  "control_sha256": "40c9a1c9bab0580229256f076cc39ec94ad0865fa1356302749d4b5d37cb94dc",
+  "auditoria": {
+    "filas": 248,
+    "prefijo": 30.875,
+    "rechazo": 31.0,
+    "forma": "E8",
+    "r": 253.5625
+  },
+  "reproduccion": {
+    "clones_limpios": 2,
+    "comparacion": "cmp idéntico",
+    "sha256": "9910adff76ae01e2617d4581fb3797f0618019bd95e05c50bd37307cb643726c"
+  },
+  "gzip_sha256": "f697d439225bb004f59b3ad9b85e75a54214c598d11948b891c7eb1a7d603e4b",
+  "partes": {
+    "resultado.json.gz.parte00": {
+      "bytes": 30000,
+      "sha256": "2859b1fa70c14d9a30e57301724036ff9a34cad4788917fdca442614d29caf33"
+    },
+    "resultado.json.gz.parte01": {
+      "bytes": 14958,
+      "sha256": "629280a74a63c52f61124f155c81b7a1944db5b1a3ca97a4967d10d694ea81a8"
+    }
+  }
+}
