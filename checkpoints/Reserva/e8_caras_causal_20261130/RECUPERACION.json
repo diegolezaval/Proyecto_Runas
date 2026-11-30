@@ -1,0 +1,58 @@
+{
+  "base": "4ff819e87b1b7c396666403b786a708e84106fbf",
+  "entradas": {
+    "masas_dos_bandas_causal_20261129/motor.py": "675a912cc6c5052c0f30b1fb52f03f1cab8f42ee2b69593478ccecbacd81365f",
+    "masas_dos_bandas_causal_20261129/marchar_masas.py": "d72cb4776765b1cd965194ff7a535bf6587af68eeae18ad58ae9e5ed0d5542bc",
+    "caras_j163_causal_20261130/RECUPERACION.json": "4a3606b9856eb5939c0ce4d202069d56f03c89989f31d861df42dbaf2753977c",
+    "soporte_E4_3025_20261130/RECUPERACION.json": "e05991b899dec734735e91f7dde6bfe96ce2231a8b02e970630ef95e012f2381"
+  },
+  "sha256_resultado_causal_archivado": "909491328d19c09123aa6de161a05349aa4d15d98e56cdf9be7301dc8c4fae39",
+  "prefijo_validado": 30.5,
+  "primer_rechazo": 30.625,
+  "bandas": [
+    3
+  ],
+  "filas": 245,
+  "filas_iniciales_identicas": 100,
+  "umbral_caras": 100,
+  "umbral_piso_exterior": 202,
+  "umbral_masa": 163,
+  "E8": {
+    "umbral": 221,
+    "perfil": [
+      206,
+      241,
+      0.15
+    ],
+    "alpha": 32.0,
+    "tasa": 0.09194199367836665,
+    "margen_FV": 0.0000020174787240894815,
+    "confirmadas": 244
+  },
+  "entorno": {
+    "python": "3.12.14",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "partes": [
+    "resultado.json.gz.parte00",
+    "resultado.json.gz.parte01",
+    "resultado.json.gz.parte02",
+    "resultado.json.gz.parte03"
+  ],
+  "sha256": {
+    "marchar.py": "638648bc9ea97ec93c9fdc677d66302330de636b8867ee9db5326f2464eb568e",
+    "README.md": "c9a45fead3c8d9bc87664073eddd564c7245f8b368926c1b783d28c42fdd09ef",
+    "PROTOCOLO.md": "47a6626d0668346b7fdc1e55e4f5b274fcbdab05b550f5a684c979e4eab22f9a",
+    "resultado.json": "101bd717831d1fb67a22cdf3193e00820137513744a64f3ae7740fa1fdbccf48",
+    "resultado.json.gz": "40309d7ae555f92f6c99b82ad5f4d0d3bdb5933bd953a8e346df16f0f8d089db",
+    "resultado.json.gz.parte00": "f6424a1bab14a87cc4d36f5e258b3e3aa5cd775d29a82a70d9fcbf11f7c78447",
+    "resultado.json.gz.parte01": "206de98fae1eb92ca417a455e4adf10b13f06b4e033889dcb11cc9ac1aef9841",
+    "resultado.json.gz.parte02": "e0353beaa53938b9338201c9860360ad06de10d7bde2cb8841a0baab685c80bd",
+    "resultado.json.gz.parte03": "2eb3c7f209e9335a9ba3c0148f1bbb708386f6bea5063403b3bd01ea20b87a80"
+  },
+  "reproducciones_limpias": 2,
+  "comparacion": "byte por byte"
+}

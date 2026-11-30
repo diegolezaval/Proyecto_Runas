@@ -406,3 +406,9 @@ Los dos máximos archivados se recuperan en las 242 filas. j=100 baja el núcleo
 Se reproducen las 242 filas. El testigo relajado atribuye 99,78 % del resto E4 en las últimas 32 emisiones a 215≤r<240. Una meseta E8 [206,241] con colas 0,15 y forma E4²+32·E8² da **7,174463971e−5** como máximo exterior combinado y cero celdas fuera. El núcleo j=100 da **9,994524307e−5**. Siguen acreditados **30,125 de 40** hasta una marcha desde cero. [Contraste y recibo](checkpoints/Reserva/soporte_E4_3025_20261130/README.md)
 
 **Siguiente prueba del mismo contacto.** Marchar desde s=0 con el selector normal. Activar caras desde j=100 y la nueva forma E8 exterior desde j=221. Usar sólo el perfil [206,241], colas 0,15 y multiplicador 32. Construir la cota E8 de cada candidato con su propia historia y los presupuestos válidos de esa misma fila, conservar la envolvente anterior y sólo confirmar emisiones en filas aceptadas. Verificar las primeras 100 filas intactas, registrar el primer rechazo y repetir en clon limpio. No cambiar M2, W, tolerancias, Jacobiano, fuerza prescrita, corona ni los requisitos atribuibles E/Q por r60 y entrega útil.
+
+## Contacto interno · E8 y caras desde j=100 acreditan s=30,5
+
+La marcha causal reproduce 100 filas iniciales exactas y valida **30,5 de 40**. El doble rechazo anterior s=30,25 pasa en el núcleo y el exterior. El primer rechazo nuevo s=30,625 se limita a **[60,160)**: 1,036575103e−4. Núcleo 9,235785404e−5 y r≥160 8,330375368e−5 pasan. [Marcha y recibo](checkpoints/Reserva/e8_caras_causal_20261130/README.md)
+
+**Siguiente prueba del mismo contacto.** Reproducir [60,160) en s=30,625 a iguales entrada y radios. Determinar celda, forma activa y sensibilidad separada a E3, X3 y E4 provisional, con presupuesto por fuente y ventana. No retocar el núcleo ni r≥160; conservar las cotas ya verificadas. Mantener M2, W, tolerancias, Jacobiano, fuerza prescrita, corona y la puerta del piloto por r60 con entrega útil.
