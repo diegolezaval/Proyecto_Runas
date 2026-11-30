@@ -1,0 +1,56 @@
+{
+  "base": "b501ce523fb3a56ccb004c4f0f157de641a44abb",
+  "entorno": {
+    "Python": "3.12.14",
+    "NumPy": "2.3.5",
+    "SciPy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "insumos": {
+    "checkpoints/Reserva/caras_025_causal_20261130/marchar.py": "837bf0c5b77de3bf940b459a809b16bc6b073784f48b11012ad1cc381b69d370",
+    "checkpoints/Reserva/energia_vecina_r60_20261130/marchar.py": "712649e4345488a629c0ef8d1391c778486e62701e1319d75a91aa9a9b96137b",
+    "checkpoints/Reserva/e8_caras_causal_20261130/marchar.py": "638648bc9ea97ec93c9fdc677d66302330de636b8867ee9db5326f2464eb568e",
+    "checkpoints/Reserva/masas_dos_bandas_causal_20261129/motor.py": "675a912cc6c5052c0f30b1fb52f03f1cab8f42ee2b69593478ccecbacd81365f",
+    "checkpoints/Reserva/presupuesto_sx_20261129/proyeccion.py": "299831d61f28ebb8451e672167b2d7a8c9d102ff23dbc6b55490f55d5ccf76dc"
+  },
+  "marcha_base_sha256": "c9ec7168cfb548b10abb8695dac45b8c70592f255ad480c600f574c35d7cae87",
+  "cribado_sha256": "3c8b35a01c04f8696df41a3a3c00fb97be722de950c11983534148956c9b7e3b",
+  "marcha": {
+    "filas": 248,
+    "prefijo": 30.875,
+    "rechazo": 31.0,
+    "bandas": [
+      4
+    ],
+    "incambiadas": 215
+  },
+  "reproduccion": {
+    "clones_limpios": 2,
+    "comparacion": "cmp idéntico",
+    "sha256": "40c9a1c9bab0580229256f076cc39ec94ad0865fa1356302749d4b5d37cb94dc"
+  },
+  "gzip_sha256": "68b27140a6a006c0cecea534ac9176c94ad3eec69d137f73785e10d9b719509a",
+  "partes": {
+    "resultado.json.gz.parte00": {
+      "bytes": 30000,
+      "sha256": "b0dfbb46ee93c508aaa2e2d62179a04b5ea2248b73091d56b2364fcb7c626656"
+    },
+    "resultado.json.gz.parte01": {
+      "bytes": 30000,
+      "sha256": "3e0ada1d51445063e8f3e9b57bdc1e6f90a3a54ea9878b870adb902d22d34ca2"
+    },
+    "resultado.json.gz.parte02": {
+      "bytes": 30000,
+      "sha256": "3600fb910969041b56e4db57b5cb3a91f0257d4f9a085e60ebf03329744b6fb4"
+    },
+    "resultado.json.gz.parte03": {
+      "bytes": 30000,
+      "sha256": "09331e5be9c2af6a252c8b6c3196e313bd6f23d9ea0425739b6012d4e949c25e"
+    },
+    "resultado.json.gz.parte04": {
+      "bytes": 20847,
+      "sha256": "4a9a6b3ab37478f73a679b2f02ecb84cc065c846575b208133c5a7873c4ce6ef"
+    }
+  }
+}
