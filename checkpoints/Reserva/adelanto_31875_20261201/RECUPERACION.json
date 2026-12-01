@@ -1,0 +1,33 @@
+{
+  "base": "26c816c547d7ab503b5cb64bbd3590076b3d4bb0",
+  "control_sha256": "130ea57505ff99244ac924cb02433694e8b91158bdfbe8d1141515b391dfe04c",
+  "transporte_sha256": "b80692664e8f12869b14551f7262e74267b8b3fc0526bb8b7fdff16f89d6b7c3",
+  "reproduccion": {
+    "clones_limpios": 2,
+    "filas_control": 255,
+    "sha256": "dfaeb0331def4285fdc949782c2748985f8cc3c626178222e418b8776143ce46",
+    "prefijo": 31.75,
+    "rechazo": 31.875
+  },
+  "entorno": {
+    "Python": "3.12.14",
+    "NumPy": "2.3.5",
+    "SciPy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "archivos": {
+    "cribar.py": {
+      "bytes": 6746,
+      "sha256": "fdea17ef302413e386b8280312fffc042ebb35878688798d12d6a186d6e09b7b"
+    },
+    "README.md": {
+      "bytes": 3105,
+      "sha256": "20f9c983bed996a1dd3896a626421e01663b57835f76c08aa5ee7e777ee47147"
+    },
+    "resultado.json.gz": {
+      "bytes": 25126,
+      "sha256": "505efc71e7147c20f5ded69e59aa19d6b9fe003218aa17430d212e1fb4600300"
+    }
+  }
+}
