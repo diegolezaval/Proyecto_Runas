@@ -536,3 +536,7 @@ Se reproduce el control de 254 filas. Los testigos directos representan entre 99
 ## Contacto interno · recinto de Sx para el paso completo en s = 31,75
 
 Control de 254 filas reproducido. Núcleo 9.782776893e-05; banda media 7.965916659e-05. Cierre conjunto congelado: sí. Tramo causal **31,625 de 40**, sin instalar nada. Siguiente comprobación: Validar por marcha causal desde cero con la forma media y un recinto sin ciclos de Sx. La menor ventana que cerró en este barrido estático fue 64. No trasladar presupuestos de otra fila ni un resultado futuro; reutilizar únicamente el presupuesto ya obtenido con el control anterior en el subintervalo que se está procesando. Preferir primero Sx solo, si basta, para no añadir el dual de solapamiento; mantenerlo como alternativa con margen mayor. Conservar el selector y la historia que no se toca. [Cribado y recibo](checkpoints/Reserva/recinto_3175_20261201/README.md).
+
+## Contacto interno · marcha causal con recinto de Sx
+
+Tramo acreditado **31.750 de 40**; 253 filas previas intactas. Primer rechazo s=31.875, bandas núcleo, exterior ≥160. Siguiente comprobación: Auditar primero el rechazo en s=31.875 usando el mismo puente y presupuesto previo. Aislar las bandas que quedan fuera (núcleo, exterior ≥160), sin reinstalar nada sobre las que ya pasan. [Marcha y recibo](checkpoints/Reserva/recinto_causal_3175_20261201/README.md).

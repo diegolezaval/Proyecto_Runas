@@ -1,0 +1,38 @@
+{
+  "base": "5ff7b473bd03b4cbd6bf4165595848579f75dfee",
+  "control_sha256": "1f2d274f3052b58cf11c45d90621583c3c05f6169542b2d9161d946bbc900a85",
+  "fijo_sha256": "19ccc583de59db4cab568c101502c3c0b08b2c0978b391c36779fe058d8ce1d8",
+  "entorno": {
+    "Python": "3.12.14",
+    "NumPy": "2.3.5",
+    "SciPy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "reproduccion": {
+    "filas": 255,
+    "clones_limpios": 2,
+    "prefijo": 31.75,
+    "sha256": "130ea57505ff99244ac924cb02433694e8b91158bdfbe8d1141515b391dfe04c",
+    "filas_identicas": 253,
+    "pasa_3175": true,
+    "rechazo": 31.875,
+    "bandas_rechazo": [
+      0,
+      4
+    ]
+  },
+  "delta_sha256": "e0668ce33d43e58ef1f862180e6cf1c0e7ac1323d07d3936ce3f5473ff26f806",
+  "gzip_sha256": "6c297b8d8ad020698bf2bb097ecd2a4a3539eaaccaafd5842d62bb9e91c8fced",
+  "partes": {
+    "delta.json.gz.parte00": {
+      "bytes": 27667,
+      "sha256": "6c297b8d8ad020698bf2bb097ecd2a4a3539eaaccaafd5842d62bb9e91c8fced"
+    }
+  },
+  "archivos": {
+    "README.md": "6a35da10a7823a3121508087866be36ed9893b901a3cdf972910c7a2bcb221cc",
+    "marchar.py": "dd77e4c8355e11cf8f6c580c2412cc3507b7f0bb09d464c8571f03282be7a016",
+    "recuperar.py": "bf15b773c40b031325c4cf30b911825af347c7024728f7bb254cc8eaca6101aa"
+  }
+}
