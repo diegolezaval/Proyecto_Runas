@@ -576,3 +576,7 @@ Se separó el inventario de preparación del flujo: el mayor cambio inicial indi
 ## Contacto interno · pantalla tangente de χ preparado
 
 Se ejecutó la respuesta tangente recíproca de coeficientes congelados hasta s=4, con ambas esferas e inventario disjunto. Máximos absolutos del contraste integrado: 2.594979e-14 en E y 2.395357e-19 en Q. No acreditan transferencia; sigue indeterminada la entrega porque no hay error de flujo de una referencia variable. Siguiente comprobación: Registrar y acotar la variación de los coeficientes y las fuentes de residuo de la referencia conjunta, separando el defecto de base del de linealización. Si no se puede acotar su efecto sobre las superficies y la receptora, conservar este resultado de pantalla y no ampliar la ventana ni abrir piloto por convergencia numérica. [Resultados y recibo](checkpoints/Reserva/tangente_chi_preparado_20261201/README.md)
+
+## Contacto interno · balance discreto de χ preparado
+
+Se distingue la fuente debida a la referencia congelada, la diferencia esfera–caras y el residuo de integración a s≤4. Máximos absolutos de fuente en los contrastes (E, Q): 9.1320653e-06 / 1.0113054e-05; diferencia esfera–caras: 2.4202761e-14 / 2.0419714e-19. Estos términos no son entrega atribuible. Sigue sin autorizarse un piloto. Siguiente comprobación: referencia variable local corta, basada en velocidad y aceleración iniciales y con presupuesto de residuo para ambas superficies antes de extender nada. [Balance, casos y recibo](checkpoints/Reserva/balance_chi_congelado_20261201/README.md).
