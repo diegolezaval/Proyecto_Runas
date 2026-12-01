@@ -1,0 +1,29 @@
+{
+  "base": "bfeda7b082a61c96b5e10c977b8651e63316e85b",
+  "control_sha256": "bd01c3a25ed45ca5c6eaa68a4d458d87484dd1ebf69cdbd9d6987cc682953b0a",
+  "entorno": {
+    "Python": "3.12.14",
+    "NumPy": "2.3.5",
+    "SciPy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "reproduccion": {
+    "filas": 254,
+    "clones_limpios": 2,
+    "prefijo": 31.625,
+    "sha256": "280816ea78816d6863b181af5ec2f4a4db8b88a455267172bff81a91f91daca5",
+    "contraste_favorable": 0.0001020065556174933
+  },
+  "gzip_sha256": "f7b55fc063ff3bb6da77a1dbbcc4d45b4a4ac7d3a9f66c42020a74f02b0a03fb",
+  "partes": {
+    "resultado.json.gz.parte00": {
+      "bytes": 16723,
+      "sha256": "f7b55fc063ff3bb6da77a1dbbcc4d45b4a4ac7d3a9f66c42020a74f02b0a03fb"
+    }
+  },
+  "archivos": {
+    "README.md": "157977dd73076f55c352c93673cb52cc485e96937d6aeb82b50c228099cc01e1",
+    "cribar.py": "dbdf7878582b2763800d74317bcc6d3fc420c3996fe32ff6446231a4bdcbdcae"
+  }
+}

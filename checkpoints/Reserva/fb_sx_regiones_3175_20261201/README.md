@@ -1,5 +1,7 @@
 # Contacto interno · solapamiento radial FB–Sx en s = 31,75
 
+> **Corrección posterior:** la prueba regional utilizó el presupuesto final de D/Q/β, no el preliminar que acota la emisión. La mejora regional se conserva como diagnóstico histórico, no como certificado. Se mantiene la cota por soporte de 1,020941169e-4. [Ver contraste y corrección](../sx_testigo_3175_20261201/README.md).
+
 Se reproduce byte por byte el solapamiento anterior y sus 254 filas en dos clones limpios. El tramo causal acreditado sigue **31,625 de 40**. No se instala el método.
 
 ## Verificación
