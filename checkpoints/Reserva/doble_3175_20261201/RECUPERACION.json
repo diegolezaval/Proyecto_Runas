@@ -1,0 +1,61 @@
+{
+  "base": "ddf1f762fd28a56620a2a230b2e74225ff18d012",
+  "control_sha256": "1f2d274f3052b58cf11c45d90621583c3c05f6169542b2d9161d946bbc900a85",
+  "entorno": {
+    "Python": "3.12.14",
+    "NumPy": "2.3.5",
+    "SciPy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "reproduccion": {
+    "filas": 254,
+    "clones_limpios": 2,
+    "prefijo": 31.625,
+    "sha256": "c48470ffdb2c8f34ed39274585ea05ee81689d52ed17bbcd04df1a34b24f1c06",
+    "mejor": {
+      "nucleo": {
+        "ventana": 96,
+        "cota": 0.00010327229978648109,
+        "recorte": 8.325290865407817e-15,
+        "emisiones": 6,
+        "pasa": false
+      },
+      "media": {
+        "collar": 320,
+        "alpha": 262144.0,
+        "lam": 0.0,
+        "cota": 0.00010105282508689268,
+        "margen_LDL": 1.6089155071893072e-06,
+        "r": 91.5875,
+        "pasa": false
+      },
+      "puntos": [
+        0.00010327229978648109,
+        4.1128544528872374e-05,
+        3.648765987869897e-07,
+        0.00010105282508689268,
+        9.634617984689188e-05
+      ],
+      "margenes": [
+        -3.2722997864810858e-06,
+        8.871455471127628e-06,
+        1.3512340121301027e-07,
+        -1.052825086892678e-06,
+        3.6538201531081206e-06
+      ],
+      "pasa": false
+    }
+  },
+  "gzip_sha256": "e27fb40f2b700f2dfd39c1bd160c0c6c0edab4ca8e8d4e42b2c48fc4a6aa094b",
+  "partes": {
+    "resultado.json.gz.parte00": {
+      "bytes": 6347,
+      "sha256": "e27fb40f2b700f2dfd39c1bd160c0c6c0edab4ca8e8d4e42b2c48fc4a6aa094b"
+    }
+  },
+  "archivos": {
+    "README.md": "5331ba56a4c7bf37538fb20766cee503a420d8a22d97ebad0dfb11c379399d7c",
+    "cribar.py": "c6178ece3c699994d58305f9e16da0dabcf325d958a7e2404842eb6dff8d1069"
+  }
+}
