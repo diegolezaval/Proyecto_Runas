@@ -524,3 +524,7 @@ Se reproducen las 254 filas. La nueva envolvente media da 1.010502227e-04 y qued
 ## Contacto interno · realimentación FB con peso local en s = 31,75
 
 Se reproduce el control. Cota media 7.965916659e-05; 0 celdas fuera. Núcleo 1.020941169e-04. No se instala ningún cambio. Sigue acreditado **31,625 de 40**. Siguiente comprobación: La banda media ya pasa a historia fija. Contrastar el producto cruzado nuclear FB–Sx por subregiones con topes certificados de ambos, sin instalar cambios hasta cierre conjunto. [Cribado y recibo](checkpoints/Reserva/dual_local_3175_20261201/README.md).
+
+## Contacto interno · solapamiento por regiones en s = 31,75
+
+Se reproduce el control. Núcleo 1.020130617e-04 con 91 filas mejoradas; la banda media conserva 7.965916659e-05. No se instala ningún cambio y sigue acreditado **31,625 de 40**. Siguiente comprobación: No repetir cortes radiales sin ventaja medida. Comparar el requisito residual de Sx con un límite directo de la contribución de caras que combine el Gram global con el presupuesto del componente FB. Usar el margen congelado de la banda media como control; no instalar nada por separado. [Cribado y recibo](checkpoints/Reserva/fb_sx_regiones_3175_20261201/README.md).

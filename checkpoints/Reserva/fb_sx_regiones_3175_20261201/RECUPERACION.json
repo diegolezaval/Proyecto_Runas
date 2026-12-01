@@ -1,0 +1,46 @@
+{
+  "base": "5c8e3ad1c14d7521443ea280487854bd8e60982f",
+  "control_sha256": "ab58544335b9c6e2b1119c4047dbe526885fcb72491b50e5ce5cffaed8ba6f96",
+  "media_sha256": "3b04c075667b64a1bc012601593087501fd4285b31c7df84d585d9c6158494fd",
+  "entorno": {
+    "Python": "3.12.14",
+    "NumPy": "2.3.5",
+    "SciPy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "reproduccion": {
+    "filas": 254,
+    "clones_limpios": 2,
+    "prefijo": 31.625,
+    "sha256": "bd01c3a25ed45ca5c6eaa68a4d458d87484dd1ebf69cdbd9d6987cc682953b0a",
+    "resultado": {
+      "punto": [
+        0.0001020130616618229,
+        4.1128544528872374e-05,
+        3.648765987869897e-07,
+        7.96591665947788e-05,
+        9.634617984689188e-05
+      ],
+      "margen": [
+        -2.013061661822901e-06,
+        8.871455471127628e-06,
+        1.3512340121301027e-07,
+        1.4177721729426694e-06,
+        3.6538201531081206e-06
+      ],
+      "pasa": false
+    }
+  },
+  "gzip_sha256": "29719a1f508221f2fd6d7ebd6d612e9837ae67015f8567e06138091f39f32dc5",
+  "partes": {
+    "resultado.json.gz.parte00": {
+      "bytes": 20418,
+      "sha256": "29719a1f508221f2fd6d7ebd6d612e9837ae67015f8567e06138091f39f32dc5"
+    }
+  },
+  "archivos": {
+    "README.md": "69d947fb789ca9cf03d616bb3d1f1477a9dff62e8b340be27722b563ace736b1",
+    "cribar.py": "50cbb99e238ed507959cd40e6825cc10115c0926d000e5eb059c58afe94f5183"
+  }
+}
