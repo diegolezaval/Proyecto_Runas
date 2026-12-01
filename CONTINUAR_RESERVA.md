@@ -496,3 +496,7 @@ Se reproducen las 253 filas y sigue acreditado **31,5 de 40**. Mejores cotas a e
 ## Contacto interno · Gram firmado de Sx en s = 31,625
 
 Se reproduce la historia congelada completa. El mejor escenario verificado reduce la contribución Sx ponderada en 1.94169 % y la cota puntual del núcleo queda en 1.029958399e-04. El núcleo sigue fuera de cota. No se instala este método ni las formas espaciales. Sigue acreditado **31,5 de 40**. Siguiente comprobación del mismo contacto: Comprobar un mayorante acoplado para la aportación de Sx a D que use el solapamiento del modo dominante con el funcional de caras. No sustituirlo por más recortes de ventanas del mismo certificado. Mantener la puerta del piloto. Mantener la puerta de r60 más entrega útil. [Cribado, datos y recibo](checkpoints/Reserva/sx_gram_31625_20261201/README.md).
+
+## Contacto interno · caja y Gram de Sx en s = 31,625
+
+Se reproduce el control anterior. La caja o el híbrido mejoran el Gram en 0 de 96 emisiones. La mejor cota nuclear puntual es 1.029958399e-04 y la de Gram solo 1.029958399e-04. El núcleo no pasa. No se instala el cambio. Sigue acreditado **31,5 de 40**. Siguiente comprobación del mismo contacto: No prolongar las ventanas de este certificado. Separar y cuantificar en la trayectoria congelada los términos que llegan al presupuesto nuclear D, en particular el acoplamiento del trabajo de caras con la parte de transición y el residuo. Contrastar un mayorante conjunto con esa geometría antes de otra marcha. [Cribado y recibo](checkpoints/Reserva/sx_caja_31625_20261201/README.md).
