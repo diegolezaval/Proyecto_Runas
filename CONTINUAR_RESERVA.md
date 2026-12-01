@@ -512,3 +512,7 @@ Se conservan 215 filas y sus detalles. Tramo acreditado **31.625 de 40**. El obj
 ## Contacto interno · cribado conjunto en s = 31,75
 
 Se reproduce la marcha de 254 filas. Mejor cota congelada del núcleo 1.032722998e-04; de [60,160), 1.010528251e-04. Las dos bandas no pasan simultáneamente. No se instala ningún cambio. Sigue acreditado **31,625 de 40**. Siguiente verificación: Para el núcleo, certificar cuánto FB puede caer en el soporte real de Sx y comprobar el límite conjunto por producto interno, sin sumar normas como si todo FB coincidiera con Sx. Para la banda media, ensayar el mínimo por celda de las formas verificadas y una nueva forma localizada sólo si queda una región fuera. No instalar ningún ajuste parcial. [Cribado y recibo](checkpoints/Reserva/doble_3175_20261201/README.md).
+
+## Contacto interno · solapamiento FB–Sx y mínimo medio en s = 31,75
+
+Se reproduce el control. Núcleo 1.020941169e-04 y banda media 1.010502227e-04; 58 celdas medias fuera. Las cinco bandas no pasan simultáneamente. No se instala ningún cambio. Sigue acreditado **31,625 de 40**. Siguiente comprobación: Medir el solapamiento del transporte y del funcional de caras, con una restricción diferente de las ya ensayadas. Si queda una zona media fuera, contrastar nuevas formas con pesos localizados alrededor de las celdas residuales. Conservar todas las puertas físicas. [Cribado y recibo](checkpoints/Reserva/solapamiento_3175_20261201/README.md).
