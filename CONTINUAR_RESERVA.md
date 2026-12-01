@@ -540,3 +540,7 @@ Control de 254 filas reproducido. Núcleo 9.782776893e-05; banda media 7.9659166
 ## Contacto interno · marcha causal con recinto de Sx
 
 Tramo acreditado **31.750 de 40**; 253 filas previas intactas. Primer rechazo s=31.875, bandas núcleo, exterior ≥160. Siguiente comprobación: Auditar primero el rechazo en s=31.875 usando el mismo puente y presupuesto previo. Aislar las bandas que quedan fuera (núcleo, exterior ≥160), sin reinstalar nada sobre las que ya pasan. [Marcha y recibo](checkpoints/Reserva/recinto_causal_3175_20261201/README.md).
+
+## Contacto interno · auditoría de s = 31,875 a historia fija
+
+Se reproducen sin cambios las 255 filas del control. El núcleo queda en 1.011652625e-04 aun anulando sólo la cara del paso actual. La envolvente exterior de 114 formas da 9.057637299e-05 y deja 0 celdas fuera. Sigue acreditado **31,75 de 40**. No repetir un ajuste que actúe únicamente en la subventana 254. Cuantificar, con los recintos de Sx ya válidos y el soporte certificado de FB, el recorte del transporte de caras sobre historia aceptada anterior a 254. Propagar una alternativa paralela D/Q/β sin retroalimentar el selector. Conservar la nueva envolvente exterior sólo como candidata: no instalarla hasta cierre conjunto. Mantener la puerta de cruce por r60 más entrega útil. [Auditoría, datos y recibo](checkpoints/Reserva/auditoria_31875_20261201/README.md)

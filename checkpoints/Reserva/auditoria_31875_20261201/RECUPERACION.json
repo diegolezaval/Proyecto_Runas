@@ -1,0 +1,32 @@
+{
+  "base": "491bf1a251f640489a157d11d2ac0a32d03f4ed6",
+  "control_sha256": "130ea57505ff99244ac924cb02433694e8b91158bdfbe8d1141515b391dfe04c",
+  "reproduccion": {
+    "clones_limpios": 2,
+    "filas_control": 255,
+    "sha256": "193517cd0d4e0633c2d5d4e476c71c65634d3ad0b44344a4849f2e53daf790a1",
+    "prefijo": 31.75,
+    "rechazo": 31.875
+  },
+  "entorno": {
+    "Python": "3.12.14",
+    "NumPy": "2.3.5",
+    "SciPy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "archivos": {
+    "auditar.py": {
+      "bytes": 6487,
+      "sha256": "2b89110827b630076132f6191ecfcfe4c13208a7e4a23cfe52ba460c35de180f"
+    },
+    "README.md": {
+      "bytes": 3221,
+      "sha256": "b843c0b5c0cc04073d7c232cd8352e295a43e2d560f63e48d1fd1a5a16b70942"
+    },
+    "resultado.json.gz": {
+      "bytes": 3040,
+      "sha256": "f6baa2ad09f24ab380e2d18fae83a795654774a466a2a9c6b71029cd82212eff"
+    }
+  }
+}
