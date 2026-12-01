@@ -580,3 +580,7 @@ Se ejecutó la respuesta tangente recíproca de coeficientes congelados hasta s=
 ## Contacto interno · balance discreto de χ preparado
 
 Se distingue la fuente debida a la referencia congelada, la diferencia esfera–caras y el residuo de integración a s≤4. Máximos absolutos de fuente en los contrastes (E, Q): 9.1320653e-06 / 1.0113054e-05; diferencia esfera–caras: 2.4202761e-14 / 2.0419714e-19. Estos términos no son entrega atribuible. Sigue sin autorizarse un piloto. Siguiente comprobación: referencia variable local corta, basada en velocidad y aceleración iniciales y con presupuesto de residuo para ambas superficies antes de extender nada. [Balance, casos y recibo](checkpoints/Reserva/balance_chi_congelado_20261201/README.md).
+
+## Contacto interno · referencia χ variable de arranque
+
+Se cancelan los coeficientes iniciales constante y lineal del residuo de base y tangente. En la ventana s≤0,04 el contraste de flujo máximo E / Q es 6.182518e-15 / 5.786244e-17 y la proyección firmada de fuentes 1.533872e-06 / 5.726511e-07; no son medidas acreditadas de entrega. Falta propagar ambos residuos a un presupuesto de error verificable en las superficies antes de alargar la ventana; no hay piloto. [Resultados y recibo](checkpoints/Reserva/referencia_variable_chi_20261201/README.md).
