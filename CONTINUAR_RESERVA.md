@@ -516,3 +516,7 @@ Se reproduce la marcha de 254 filas. Mejor cota congelada del núcleo 1.03272299
 ## Contacto interno · solapamiento FB–Sx y mínimo medio en s = 31,75
 
 Se reproduce el control. Núcleo 1.020941169e-04 y banda media 1.010502227e-04; 58 celdas medias fuera. Las cinco bandas no pasan simultáneamente. No se instala ningún cambio. Sigue acreditado **31,625 de 40**. Siguiente comprobación: Medir el solapamiento del transporte y del funcional de caras, con una restricción diferente de las ya ensayadas. Si queda una zona media fuera, contrastar nuevas formas con pesos localizados alrededor de las celdas residuales. Conservar todas las puertas físicas. [Cribado y recibo](checkpoints/Reserva/solapamiento_3175_20261201/README.md).
+
+## Contacto interno · energía localizada en la banda media de s = 31,75
+
+Se reproducen las 254 filas. La nueva envolvente media da 1.010502227e-04 y quedan 58 celdas fuera. El núcleo conserva 1.020941169e-04. No se instala ningún cambio; sigue acreditado **31,625 de 40**. Siguiente comprobación: No ampliar otra vez la cuadrícula de pesos a ciegas. Separar en el mismo contacto el solapamiento FB–Sx por subregiones y cuantificar el techo del ahorro antes de una marcha; en la banda media, identificar qué fuentes agotan el presupuesto localizado antes de introducir otra forma. [Cribado y recibo](checkpoints/Reserva/energia_local_3175_20261201/README.md).
