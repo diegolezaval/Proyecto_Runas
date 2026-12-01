@@ -1,0 +1,60 @@
+{
+  "base": "19e5d2d539320760794ad5840e8afe073f06d329",
+  "control_sha256": "ad4c1010ce136005059d020d82033e98afacb375b312caf2aabfbcc3c997d3d8",
+  "cribado_sha256": "ee1b7d80905bea05ce43809e904d3480e7a25b4d5d1db7dc3c2fe89871f16f30",
+  "entorno": {
+    "Python": "3.12.14",
+    "NumPy": "2.3.5",
+    "SciPy": "1.17.0",
+    "OPENBLAS_NUM_THREADS": 1,
+    "OMP_NUM_THREADS": 1
+  },
+  "reproduccion": {
+    "clones_limpios": 2,
+    "prefijo": 31.625,
+    "filas": 254,
+    "sha256": "1f2d274f3052b58cf11c45d90621583c3c05f6169542b2d9161d946bbc900a85",
+    "filas_iguales": 215,
+    "pasa_31625": true,
+    "rechazo": 31.75,
+    "bandas_rechazo": [
+      0,
+      3
+    ]
+  },
+  "gzip_sha256": "1e34c46d2f585782390d8b2fe90f63bda647021f628ffc3cfc959104d94ed44f",
+  "partes": {
+    "resultado.json.gz.parte00": {
+      "bytes": 30000,
+      "sha256": "c59f45c75a5d7c6b0c05603e44346553ba29a52f74ad84bf44defb0db54c1c28"
+    },
+    "resultado.json.gz.parte01": {
+      "bytes": 30000,
+      "sha256": "c59ad18a35a4bea849f765e9fda98d1ab842ac31120682959cb988d55b946e0b"
+    },
+    "resultado.json.gz.parte02": {
+      "bytes": 30000,
+      "sha256": "c739489abbf304c2e909784b4ef3f2ad1eb53203e61d7b25b336cb8f9e60bf6d"
+    },
+    "resultado.json.gz.parte03": {
+      "bytes": 30000,
+      "sha256": "d46378aec91675a0df96568cf3c219b2539cb81ac78f12e8d4bb41e053dfd754"
+    },
+    "resultado.json.gz.parte04": {
+      "bytes": 30000,
+      "sha256": "63706ec4a5000fdd417b05f0d734f95575b89c0c88b0f2c8657f59bf2c99c6a5"
+    },
+    "resultado.json.gz.parte05": {
+      "bytes": 30000,
+      "sha256": "cb8dac1477a0ad92b0d2d572efbeb5ded68aeae41849935763b594e935e7c53a"
+    },
+    "resultado.json.gz.parte06": {
+      "bytes": 15538,
+      "sha256": "f586c7ece14e47d9eaf35160b518fed57e8a2d76d3dd574ea77e7c155efa41d5"
+    }
+  },
+  "archivos": {
+    "marchar.py": "336787bf667480f9d1df49698f49c495de730a90aa751444284c3b2fceb9cccc",
+    "README.md": "7b9cfc553382ba2e71d4ac8f8d5ffff52d70d43c0e4d79304775742751ea620b"
+  }
+}
