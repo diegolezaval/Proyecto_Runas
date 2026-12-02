@@ -1,0 +1,16 @@
+{
+  "revision_fuente": "c406dd0a8ff9cdc579e0f247dc96c35ac935ed18",
+  "origin": "Dos clones Git independientes del mismo HEAD, el segundo limpio antes de incorporar protocolo y código, ejecuciones secuenciales",
+  "command": "OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python -B checkpoints/Reserva/retorno_radial_20261202/puerta.py",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "casos_verificados": 6,
+  "evoluciones": 0,
+  "resultado_identico_byte_a_byte": true,
+  "SHA256": {
+    "PROTOCOLO.md": "a5f3a7892f3b8ac2b7bbd4131a44a8e7639a9a9553f601e3836db612785b3cac",
+    "puerta.py": "5006de4fd1f7e14bb3038083b723252ebfff5636030d89a3df430150fdc54fe0",
+    "RESULTADO.json": "d1b38931319cd64a2ef53aaa5388f7ed6da0e9553140b40d8e23ee465c9d0bc7"
+  },
+  "SHA256_replica": "d1b38931319cd64a2ef53aaa5388f7ed6da0e9553140b40d8e23ee465c9d0bc7"
+}

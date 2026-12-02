@@ -620,3 +620,7 @@ Acreditado hasta s=0.400; último bloque calculado s=0.400, motivo: máximo auto
 ## Contacto interno · residuo cuadrático signado (prueba puntual cerrada)
 
 Control exacto del primer bloque 9.19967292e-11; candidato 8.11253954e-12, descenso 91.182 %. Los cuatro casos llegan hasta s=0,4; peor cargada 1.22454433e-04, objetivo cumplido, mismos flujos firmados y controles en ambas superficies. No se extiende la trayectoria. La automatización y el piloto siguen en pausa. [Método, datos y recibo](checkpoints/Reserva/residuo_cuadratico_signado_20261202/README.md).
+
+## Paso 3 · retorno radial de la onda de carga (detenido antes de integrar)
+
+El contacto con χ preparado queda cerrado en s=0,4. Para la prueba radial distinta, las cajas R512/R576 confirman el origen de la onda dominante a τ=300; su copia invierte la corriente inicial y conserva carga positiva. Variar solo la rampa interior altera los inventarios de entrada en 8,11×10⁻⁷ E y 6,18×10⁻⁷ Q en vacío; el archivo no acredita una cota de su efecto en el contraste de descarga. La puerta previa no pasa: cero evoluciones, dictamen físico indeterminado. Conservar los umbrales y la pausa de automatización y piloto. No captura ni recarga. [Protocolo, resultado y reproducción](checkpoints/Reserva/retorno_radial_20261202/README.md).
