@@ -584,3 +584,7 @@ Se distingue la fuente debida a la referencia congelada, la diferencia esfera–
 ## Contacto interno · referencia χ variable de arranque
 
 Se cancelan los coeficientes iniciales constante y lineal del residuo de base y tangente. En la ventana s≤0,04 el contraste de flujo máximo E / Q es 6.182518e-15 / 5.786244e-17 y la proyección firmada de fuentes 1.533872e-06 / 5.726511e-07; no son medidas acreditadas de entrega. Falta propagar ambos residuos a un presupuesto de error verificable en las superficies antes de alargar la ventana; no hay piloto. [Resultados y recibo](checkpoints/Reserva/referencia_variable_chi_20261201/README.md).
+
+## Contacto interno · propagación a la traza de χ
+
+En s≤0,04 se separan los errores de base y tangente y se obtiene el mayorante conjunto E / Q de 3.568341e-08 / 2.291971e-09 en donante r60 y 5.364146e-10 / 1.182726e-11 en receptora r40, para la traza numérica semidiscreta y no para M2 completo. Falta el error de preparación finita y de traza espacial; no se extiende la ventana ni se habilita piloto. [Mayorante, control y recibo](checkpoints/Reserva/propagacion_local_chi_20261202/README.md).
