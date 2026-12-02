@@ -1,0 +1,50 @@
+{
+  "primera": {
+    "casos": {
+      "gota_a010_1": {
+        "integracion": 51.45379665486689,
+        "verificacion": 291.6476445740918
+      },
+      "gota_a010_-1": {
+        "integracion": 50.511866195076436,
+        "verificacion": 291.47925500899873
+      },
+      "gemelo_1": {
+        "integracion": 51.06088270697364,
+        "verificacion": 291.4101861739764
+      },
+      "gemelo_-1": {
+        "integracion": 50.0009746620708,
+        "verificacion": 289.7150377041253
+      }
+    },
+    "totales": {
+      "integracion": 203.02752021898777,
+      "verificacion": 1164.2521234611922
+    }
+  },
+  "replica": {
+    "casos": {
+      "gota_a010_1": {
+        "integracion": 53.87456525002199,
+        "verificacion": 302.42089035495155
+      },
+      "gota_a010_-1": {
+        "integracion": 53.53414260208956,
+        "verificacion": 303.7771845519237
+      },
+      "gemelo_1": {
+        "integracion": 53.01895048008737,
+        "verificacion": 299.8706006918728
+      },
+      "gemelo_-1": {
+        "integracion": 53.56069026696787,
+        "verificacion": 302.0112024739501
+      }
+    },
+    "totales": {
+      "integracion": 213.98834859916678,
+      "verificacion": 1208.0798780726982
+    }
+  }
+}

@@ -612,3 +612,7 @@ La ventana de evaluación para una descarga del contacto es 0≤s≤40; no confu
 ## Contacto interno · última atribución por origen, detenido en s=0,04
 
 La prueba única del revisor conserva error heredado y acoplamiento en los cuatro casos. Origen de mayor cota E / Q en donante r60: resto / resto; en receptora r40: resto / resto. La cota conjunta incluye cruces y coincide con la directa sin máscaras a 2.1483e-16 relativo. Estas cotas no identifican el error real. No existe envolvente verificable para s>0,04; se detiene aquí, sin extender, reiniciar ni lanzar piloto. [Prueba única, datos y recibo](checkpoints/Reserva/origenes_error_chi_20261202/README.md).
+
+## Contacto interno · prueba única RK4 + Hermite, detenida
+
+Acreditado hasta s=0.400; último bloque calculado s=0.400, motivo: máximo autorizado. Prefijo 0–0,04 contra el archivo: aprobado. Se conservan el flujo firmado, la envolvente temporal con errores heredados, todos los grados del residuo, costes y recibo reproducible. Se reservan 25 % y 25 % para preparación finita y espacio. No se ejecuta otro bloque ni se reactiva la programación. Piloto en espera. [Prueba, datos y recibo](checkpoints/Reserva/rk4_hermite_chi_20261202/README.md).
