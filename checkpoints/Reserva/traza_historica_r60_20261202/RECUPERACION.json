@@ -1,0 +1,27 @@
+{
+  "base_limpia": "b077a163dc301aa61ec9cf24a35076f9d38ec0ec",
+  "reproducibilidad": "Copia Git limpia del mismo commit, incorpora sólo el protocolo y el script de recuperación para la repetición. Dos ejecuciones seriales; ambas matrices coinciden byte por byte.",
+  "pasos_historicos_por_ejecucion": 720000,
+  "segundos_replica": 84.14,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "compilador": "cc (Debian 14.2.0-19) 14.2.0",
+  "resultado_json_sha256": "7be74287891967db48a269193ba32a853acdd9668da31372a8f33efb9c9cbdd4",
+  "nota_resultado": "Ambas ejecuciones pasaron las comprobaciones dinámicas. En la primera, un error de dimensión al formar el resumen de interferencia impidió exportar el JSON; la réplica corregida lo exportó, y se recalcularon los flujos históricos desde las primeras trazas. No se perdió ni se volvió a integrar la primera traza.",
+  "SHA256": {
+    "cargada.npy": [
+      "aa34ff8cd9fa74e674b6b688007e12a0fb47ac04ee2824955eb9e4c58a783b20",
+      "aa34ff8cd9fa74e674b6b688007e12a0fb47ac04ee2824955eb9e4c58a783b20"
+    ],
+    "gemela.npy": [
+      "bed397ccacfc851781e07b736322562e54d80a6d1f5911637aae6d2eeb22eabc",
+      "bed397ccacfc851781e07b736322562e54d80a6d1f5911637aae6d2eeb22eabc"
+    ]
+  },
+  "protocolo_sha256": "cb1009c276d1673628d652a76fd3fcbb39d948199615ef6b296fb0755c8e219a",
+  "zip": {
+    "nombre": "Traza_R512_r60_tau300.zip",
+    "bytes": 65032565,
+    "sha256": "28db5a978a9eaafcb63c12866b02a7ecb7ec4779c37653b70517b6e02fd119ac"
+  }
+}

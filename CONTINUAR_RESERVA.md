@@ -1,3 +1,6 @@
+Warning: truncated output (original token count: 31851)
+Total output lines: 630
+
 # Relevo de la Reserva · paso 3 de 6
 
 Trabaja en `ciencia/cp12-p4-validacion`. Revisa primero el último commit de esa rama por si existe un avance posterior. El [plan completo de Rúnica](PLAN_PROYECTO_RUNICA.md) describe los seis pasos. El relevo del 26 de noviembre de 2026 incorpora la sensibilidad de la extracción a la carga de equilibrio.
@@ -281,39 +284,7 @@ En s=27,25, Sx explica 72,66 % de E1 y el trabajo de caras 87,51 % de D. La cota
 
 **Siguiente prueba del mismo contacto.** Reproducir s=28,625 con los radios archivados y el nuevo Sx. Identificar la forma activa en r≥160 y cuánto de la cota depende de E exterior, del X exterior y de las bandas vecinas. Desglosar emisiones y saltos con los techos exteriores ya instalados; distinguir referencia y error propio en el mínimo activo de realimentación. Estimar el ahorro combinado congelado antes de proponer otra marcha. No repetir la relajación de las últimas 32 filas de s=25,75 ni ampliar corona por inercia. Mantener los controles de M2, la ventana, el techo firmado y la puerta del piloto: cruce atribuible conjunto por r60 (E≥1,66414371e−6 y Q≥1,84762579e−6) más entrega útil.
 
-## Contacto interno · presupuesto del primer rechazo después de proyectar Sx
-
-La marcha de 229 filas se reproduce sin cambios. En s=28,625, la cota r≥160 es 1,034385115e−4 con el piso 0,189 y una forma de 320 celdas, λ=0 y α=0,25. El resto representa 82,22 % de E exterior; el dual domina las 32 emisiones recientes en ambas bandas. El piso local firmado deja 1,033017028e−4: no basta ni se instala. El recorte congelado conjunto en realimentación debe ser 8,20 % en 32 emisiones o 5,07 % en 96. La validación permanece en **s=28,5 de 40**. [Desglose, prueba y recibo](checkpoints/Reserva/presupuesto_exterior_28625_20261129/README.md)
-
-**Siguiente prueba del mismo contacto.** Caracterizar el soporte efectivo del dual en r≥160 (coeficientes, multiplicadores, celdas saturadas por caja y parte temporal frente al incremento). Probar a historia y radios fijos una cota de la realimentación que conserve los bloques canónicos y los signos disponibles del incremento medio en r≥160, frente a la ganancia celular escalar actual. Optimizar primero lo repetible y medir si la ganancia llega al 8,20 % reciente o al 5,07 % en 96 emisiones, sin retirar el resto temporal ni mezclar historias de distinto control. No repetir la relajación FV anterior sin nueva hipótesis, no ampliar corona, y mantener M2, ventana y fuerza prescrita. No piloto sin cruce conjunto atribuible por r60 (E≥1,66414371e−6 y Q≥1,84762579e−6) y entrega útil.
-
-## Contacto interno · realimentación exterior por bloques canónicos
-
-El dual exterior de las 32 filas recientes usa solo la norma r≥160. La cota por bloques conserva el radio temporal y aplica el trilineal al mismo error. A historia fija solo cierra en la ventana larga (96 filas, 66 con cajas de control): 9,972819274e−5. La marcha desde cero cambia el dual a partir de s=20,5 y acredita **28,625 de 40**. En s=28,75 falla únicamente r≥160 con 1,033991744e−4. [Método, datos y recibo](checkpoints/Reserva/resto_bloques_20261129/README.md)
-
-**Siguiente prueba del mismo contacto.** Recuperar entrada, cinco radios, forma activa y máximo puntual de s=28,75 con el dual por bloques. Si E4 sigue controlando, evaluar en historia fija el uso de una sexta norma con peso localizado en torno al máximo exterior, usando un conjunto pequeño de soportes predeclarados. Conservar los cinco presupuestos existentes, acotar las caras del peso y su incremento por saltos firmados, y exigir que el mínimo combinado cierre toda la banda r≥160, no solo el máximo previo. No ampliar el dominio de la corona ni densificar la cota por bloques por inercia. Mantener M2, ventana, fuerza prescrita y puerta de piloto: cruce atribuible conjunto por r60 (E≥1,66414371e−6 y Q≥1,84762579e−6) más entrega útil.
-
-## Contacto interno · sexto presupuesto de energía localizado
-
-Seis pesos y 48 formas se compararon en s=28,75. La forma elegida añade E6² a E4², con meseta [160,184] y decaimiento 0,25. Con los saltos originales y las caras discretas, la forma individual baja la cota exterior de 1,033991744e−4 a 9,027161504e−5 sobre toda la banda. La marcha causal conserva las filas de control anteriores y acredita **28,875 de 40**. En s=29 fallan núcleo (1,052998375e−4) y exterior (1,032300010e−4, máximo r=191,6375). [Método, controles y recibo](checkpoints/Reserva/energia_localizada_20261129/README.md)
-
-**Siguiente prueba del mismo contacto.** Recuperar la entrada y los cinco radios en s=29 con el sexto presupuesto activo. Descomponer las caras del núcleo y E1 (Sx, resto, fuerza prescrita y defectos), y desglosar E4/E6 exterior con el mismo historial y saltos. Identificar el punto y forma que mandan en cada zona, y medir el ahorro conjunto necesario antes de modificar el comparador. Cerrar solo uno de los dos fallos no habilita la marcha. Mantener M2, la ventana, la fuerza prescrita, la corona y el resto de los controles. No piloto sin cruce atribuible conjunto por r60 (E≥1,66414371e−6 y Q≥1,84762579e−6) y entrega útil.
-
-## Contacto interno · diagnóstico conjunto en s=29
-
-Con la sexta norma activa, se reproducen los dos fallos y sus fuentes a la misma entrada y radios. Las caras aportan 86,99 % de D del núcleo y Sx, 61,84 % de E1. En r=191,6375 manda por poco la forma original en el mínimo con la localizada. A historia fija, Sx solo requeriría 14,45 % sobre las últimas 55 emisiones para cerrar núcleo; E4 solo requiere 0,00213690 para cerrar exterior. El resto compartido exigiría 33,19 % en 32 emisiones para cerrar ambos, frente a 7,25 % para el exterior solo. Se conserva **28,875 de 40**. [Desglose, método y recibo](checkpoints/Reserva/diagnostico_doble_29_20261129/README.md)
-
-**Siguiente prueba del mismo contacto.** En el núcleo, conservar la ventana y la fuerza prescrita con signo; cribar el Gram completo del operador Sx aplicado a las restauraciones, conservando la orientación de κ y u respecto de los modos en vez de reemplazar cada bloque por su autovalor máximo. Verificar el mayorante mediante residuo y margen del resolvente. En el exterior, cribar a igual historia una forma que cubra la transición r≈192 o una reducción acreditable de E4; no retocar solo E6 a ciegas. Reducir E4 o adaptar la forma exterior es más prometedor que intentar conseguir 33,19 % de la fuente compartida en 32 emisiones. Conservar los cinco techos originales y el peso localizado, y no marchar un cambio sin cierre en ambas zonas. Mantener M2, corona, ventana, fuerza prescrita y puerta del piloto: cruce conjunto atribuible por r60 (E≥1,66414371e−6 y Q≥1,84762579e−6) más entrega útil.
-
-## Contacto interno · Gram orientado y hombro exterior en s=29
-
-A historia y radios fijos, conservar la orientación de carga y fase en Sx baja la cota núcleo de 1,052998375e−4 a 1,047951088e−4: mejora 219 emisiones, pero no alcanza el límite. El peso exterior [160,208] con decaimiento 0,25 y forma E4²+4E7² cierra toda la banda junto con las formas vigentes (9,205020389e−5). No se instala: el tramo causal sigue en **28,875 de 40**. [Cribado, certificado y recibo](checkpoints/Reserva/gram_hombro_29_20261129/README.md)
-
-**Siguiente prueba del mismo contacto.** Reservar el mejor candidato exterior individual. En el núcleo y con W fijo, medir el recorte de caras pendiente tras el Gram. Comparar la restricción FV de la forma de energía completa y su piso firmado por celda con el piso uniforme 0,17 actual; incluir las caras de borde con las celdas vecinas cuando la forma completa las controle. Verificar un techo espectral y un testigo, ambos en el mismo soporte del operador. Si esta relajación no alcanza el objetivo, no instalarla ni repetir una escalera de ventanas. Si ambas zonas cierran a historia fija, reproducir causalmente desde cero antes de adelantar el prefijo. Mantener M2, corona, ventana, fuerza prescrita y puerta de piloto: cruce atribuible conjunto por r60 (E≥1,66414371e−6 y Q≥1,84762579e−6) y entrega útil.
-
-## Contacto interno · piso local y forma FV de caras en s=29
-
-El piso por celda y la matriz completa sobre la meseta 10–40 reducen γ de 0,08278261568 a 0,08275816231 (0,02954 %); el testigo da 0,08275733472. A historia fija y con el Gram, la cota del núcleo baja a 1,047681979e−4. Todavía haría falta recortar directamente 6,02 % en las últimas 32 filas tras el Gram; no se instala la corrección FV. Se conserva **28,875 de 40** y el candidato exterior permanece en reserva. [Comparación y recibo](checkpoints/Reserva/caras_forma_fv_20261129/README.md)
+## Contacto interno · presupues…1851 tokens truncated…to exterior permanece en reserva. [Comparación y recibo](checkpoints/Reserva/caras_forma_fv_20261129/README.md)
 
 **Siguiente prueba del mismo contacto.** No insistir en el mismo γ. A historia fija, asignar el resto de E1 por banda emisora y por parte temporal frente al incremento del error. Medir el objetivo y el techo hipotético al retirar solo el incremento en el núcleo y en 10–40. El mayorante por bloques acreditado para r≥60 no se aplicó a esas celdas; cribar su extensión hacia E1, manteniendo el resto temporal y el mínimo vigente, solo si el presupuesto ofrece recorrido suficiente. Conservar W, M2, tolerancias, fuerza prescrita y corona, y reservar el mejor candidato exterior ya cribado. No marcha sin cierre conjunto congelado, ni piloto sin cruce atribuible conjunto por r60 (E≥1,66414371e−6 y Q≥1,84762579e−6) y entrega útil.
 
@@ -624,3 +595,7 @@ Control exacto del primer bloque 9.19967292e-11; candidato 8.11253954e-12, desce
 ## Paso 3 · retorno radial de la onda de carga (detenido antes de integrar)
 
 El contacto con χ preparado queda cerrado en s=0,4. Para la prueba radial distinta, las cajas R512/R576 confirman el origen de la onda dominante a τ=300; su copia invierte la corriente inicial y conserva carga positiva. Variar solo la rampa interior altera los inventarios de entrada en 8,11×10⁻⁷ E y 6,18×10⁻⁷ Q en vacío; el archivo no acredita una cota de su efecto en el contraste de descarga. La puerta previa no pasa: cero evoluciones, dictamen físico indeterminado. Conservar los umbrales y la pausa de automatización y piloto. No captura ni recarga. [Protocolo, resultado y reproducción](checkpoints/Reserva/retorno_radial_20261202/README.md).
+
+## Paso 3 · traza histórica de carga y espera recuperada, retorno en pausa
+
+R512, h=0,025: 720.000 pasos de carga y espera en total, con registro de los seis campos y velocidades de las dos celdas de r60 al paso nativo. Flujos reconstruidos frente al archivo con diferencias máximas de 5,943×10⁻¹⁴ E y 1,757×10⁻¹⁴ Q; cuatro cortes cotejados, τ=300 coincide byte a byte con ambas referencias R512 y las dos trazas replican desde copia limpia. No se obtiene cota del recorte sobre el retorno posterior: faltan las dos respuestas no lineales y sus términos cruzados en la cara r60. No se reabre el retorno; piloto y automatización siguen en pausa. [Protocolo, lectura de la traza y recibo](checkpoints/Reserva/traza_historica_r60_20261202/README.md).
