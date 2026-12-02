@@ -600,3 +600,7 @@ En la referencia s≤0,04, contraste del cambio de malla 0,5→0,25, con máximo
 ## Contacto interno · un reinicio local de referencia
 
 Misma lectura y paneles, errores heredados hasta s=0,04. Donante r60, cotas E / Q de tramo único 5.2048338e-09 / 6.2043552e-10 y con empalme 1.6758261e-09 / 1.9510772e-10; receptor, 8.0658456e-13 / 4.5481868e-14 y 1.9462348e-13 / 1.3609931e-14. El control RK4 coincide dentro de ambas cotas. No se amplía la ventana ni se acredita preparación finita o descarga. Antes de encadenar de nuevo, determinar si la ganancia de margen y el costo permiten acercarse a una ventana relevante; no repetir por inercia. [Comparación y recibo](checkpoints/Reserva/reinicio_local_chi_20261202/README.md).
+
+## Contacto interno · masas con signo en el empalme de χ
+
+Mismo empalme y horizonte s=0,04. En el segundo tramo, donante E / Q: 1.1821255e-09 / 1.3939252e-10 con el estimador anterior y 6.6797187e-10 / 1.1352338e-10 con masas signadas, sin borrar errores heredados. No se amplía la ventana. Siguiente decisión: examinar estabilidad del operador de vacío espacial signado antes de encadenar; no extender el método por inercia, no piloto. [Cotas y recibo](checkpoints/Reserva/oscilador_signado_chi_20261202/README.md).
