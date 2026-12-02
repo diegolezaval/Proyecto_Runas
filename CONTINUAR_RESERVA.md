@@ -592,3 +592,7 @@ En s≤0,04 se separan los errores de base y tangente y se obtiene el mayorante 
 ## Contacto interno · resto de preparación finita de χ
 
 Se separa el resto dinámico de la contribución cuadrática al flujo. En s≤0,04 el techo conjunto de la traza numérica en donante r60 es 3.568750e-08 / 2.292011e-09 para E / Q; no se interpreta como entrega. La comparación a 256/512/1024 nodos no acredita error espacial de malla. Siguiente comprobación: traza espacial independiente más malla adicional antes de encadenar tramos. Sin piloto. [Resultados y recibo](checkpoints/Reserva/preparacion_finita_chi_20261202/README.md).
+
+## Contacto interno · sensibilidad espacial de χ preparado
+
+En la referencia s≤0,04, contraste del cambio de malla 0,5→0,25, con máximo E / Q en donante 2.652612e-16 / 3.567251e-19 y en receptora 5.536856e-19 / 4.227979e-20. Se separa cambio de interpolante y cuadratura; no hay cota al continuo. Siguiente comprobación: un solo reinicio corto de referencia, propagando error de posición/velocidad y contrastando con una marcha reducida independiente, antes de decidir si se justifica encadenar. Sin piloto. [Sensibilidad y recibo](checkpoints/Reserva/sensibilidad_espacial_chi_20261202/README.md).
