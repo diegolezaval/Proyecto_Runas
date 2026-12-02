@@ -588,3 +588,7 @@ Se cancelan los coeficientes iniciales constante y lineal del residuo de base y 
 ## Contacto interno · propagación a la traza de χ
 
 En s≤0,04 se separan los errores de base y tangente y se obtiene el mayorante conjunto E / Q de 3.568341e-08 / 2.291971e-09 en donante r60 y 5.364146e-10 / 1.182726e-11 en receptora r40, para la traza numérica semidiscreta y no para M2 completo. Falta el error de preparación finita y de traza espacial; no se extiende la ventana ni se habilita piloto. [Mayorante, control y recibo](checkpoints/Reserva/propagacion_local_chi_20261202/README.md).
+
+## Contacto interno · resto de preparación finita de χ
+
+Se separa el resto dinámico de la contribución cuadrática al flujo. En s≤0,04 el techo conjunto de la traza numérica en donante r60 es 3.568750e-08 / 2.292011e-09 para E / Q; no se interpreta como entrega. La comparación a 256/512/1024 nodos no acredita error espacial de malla. Siguiente comprobación: traza espacial independiente más malla adicional antes de encadenar tramos. Sin piloto. [Resultados y recibo](checkpoints/Reserva/preparacion_finita_chi_20261202/README.md).
