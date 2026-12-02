@@ -616,3 +616,7 @@ La prueba única del revisor conserva error heredado y acoplamiento en los cuatr
 ## Contacto interno · prueba única RK4 + Hermite, detenida
 
 Acreditado hasta s=0.400; último bloque calculado s=0.400, motivo: máximo autorizado. Prefijo 0–0,04 contra el archivo: aprobado. Se conservan el flujo firmado, la envolvente temporal con errores heredados, todos los grados del residuo, costes y recibo reproducible. Se reservan 25 % y 25 % para preparación finita y espacio. No se ejecuta otro bloque ni se reactiva la programación. Piloto en espera. [Prueba, datos y recibo](checkpoints/Reserva/rk4_hermite_chi_20261202/README.md).
+
+## Contacto interno · residuo cuadrático signado (prueba puntual cerrada)
+
+Control exacto del primer bloque 9.19967292e-11; candidato 8.11253954e-12, descenso 91.182 %. Los cuatro casos llegan hasta s=0,4; peor cargada 1.22454433e-04, objetivo cumplido, mismos flujos firmados y controles en ambas superficies. No se extiende la trayectoria. La automatización y el piloto siguen en pausa. [Método, datos y recibo](checkpoints/Reserva/residuo_cuadratico_signado_20261202/README.md).
