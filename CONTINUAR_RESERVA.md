@@ -1,6 +1,10 @@
 # Relevo de la Reserva · paso 3 de 6
 
-**Último estado (5 de diciembre):** revisión archivada del retorno radial terminada. No se autorizan nuevas corridas ni se reabre el retorno. Piloto, captura, recarga y automatización siguen en pausa. [Informe, script y huellas](checkpoints/Reserva/revision_archivada_retorno_20261205/README.md).
+**Último estado (5 de diciembre):** diagnóstico de r≈18 cerrado en τ=497. Revisión de diseño 0,010/0,005 cerrada sin nuevas corridas; acredita depósito, no una ventaja de lectura verificable. [Balance de diseño y controles](checkpoints/Reserva/balance_diseno_par_0010_0005_20261205/README.md) · [Cierre de r≈18](checkpoints/Reserva/espera_radial_r18_extension_20261205/INFORME.md).
+
+**Puerta vigente del paso 3.** Sigue pendiente una preparación emparejada, verificada tras la misma espera, y una sola lectura con predicción diferencial comprobable en **ambos** canales. En la misma ventana de r60, tras descontar el control propio sin lectura y contabilizar una sola vez los aportes auxiliares, el límite inferior con margen 3U debe superar **1,66414371×10⁻⁶ E y 1,84762579×10⁻⁶ Q**, tanto para la salida atribuible de la cargada como para su ventaja frente a la comparadora. El flujo por r40, la pérdida de núcleo y el inventario de la corona deben respaldar el origen nuclear. No se autoriza ninguna corrida nueva. Piloto, captura, recarga y automatización siguen en pausa.
+
+**Antecedente archivado:** revisión del retorno radial terminada, sin reapertura. [Informe, script y huellas](checkpoints/Reserva/revision_archivada_retorno_20261205/README.md).
 
 Trabaja en `ciencia/cp12-p4-validacion`. Revisa primero el último commit de esa rama por si existe un avance posterior. El [plan completo de Rúnica](PLAN_PROYECTO_RUNICA.md) describe los seis pasos. El relevo del 26 de noviembre de 2026 incorpora la sensibilidad de la extracción a la carga de equilibrio.
 
