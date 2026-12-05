@@ -1,0 +1,290 @@
+{
+  "adquisicion": {
+    "cadencia": 0.05,
+    "caja": 512,
+    "dt": 0.0005,
+    "entradas_previas": {
+      "checkpoints/Reserva/paso2_20261117/datos/preparacion.npz": "511d4603761427aac4ad03f0320fefa10706fa2b37963926594c637b0a2bb9d2",
+      "checkpoints/Reserva/paso2_20261117/ensayo.py": "e3d8d663d72e22945206b9fcc8328adbb3d04d5161d64c2940dc53e783e54677",
+      "checkpoints/Reserva/paso2_20261117/radial.c": "0a630a386891a6a43adc545596128e82b5c98042054aca38108e9720cbfdda72",
+      "checkpoints/Reserva/paso3_20261118/calibracion/CALIBRACION.json": "fca5c3f4687a8e16701080de33ad83e9f78ca5036be8bd2413e64a5daa0afb83",
+      "checkpoints/Reserva/paso3_20261118/calibracion/ensayo2.npz": "23741963f264cc01578092924983fad80757d62410ad33d29436879348f204bb",
+      "checkpoints/Reserva/paso3_20261118/datos/dt0005/gemelo/tau300.npz": "0cd7c997e03ed7d1be478f834e8f49dcd55a2855ff9898d701a84e547076863d",
+      "checkpoints/Reserva/paso3_20261118/datos/dt0005/gota_a010/tau300.npz": "f939a8531299376118e682228273f6f8ba41e9120ab8f1dd275698b3b5f7f62a",
+      "datos/theta_comun.json": "ccba93368f572cae3ba1727ecb454a08491c508ee93d207528b8c5527c0e0cc3",
+      "herramientas/modelo_m2.py": "87562e977135cc5092ef3567b5980f58e726187e4df5c418de4660291702374f",
+      "validacion/P06/rama/perfil_w0.90000.csv": "9037fb7f1fa691fe5d8712efee3092d26cc2303b95853694cb7a2539ec1f5574"
+    },
+    "filas": 3941,
+    "forma_sha": "9e8b59b8a06192e4f061300f695798f065bb8cf64e403ccae33428ab75f58493",
+    "h": 0.025,
+    "operador_sha": "72e7a8ad660a777d08b66f6cc66f09daf6eae00c995871085a5e033cac56b18d",
+    "ramas": {
+      "cargada": {
+        "archivo": "cargada.npy",
+        "bytes": 454192496,
+        "columnas_inventario_flujo": [
+          "E40",
+          "Q40",
+          "E60",
+          "Q60",
+          "FE40",
+          "FQ40",
+          "FE60",
+          "FQ60"
+        ],
+        "cotejo_sin_onda": {
+          "cierre_max_E40_Q40_E60_Q60": [
+            3.199795549109463e-11,
+            5.507751680931529e-12,
+            3.153514825590269e-11,
+            5.202664689223823e-12
+          ],
+          "filas_flujo": 198,
+          "filas_sondas": 789,
+          "final_a": [
+            2525.633475139384,
+            2745.746390058536,
+            2525.6334753969863,
+            2745.746390313905,
+            1.0458014920129112e-06,
+            1.0266182114826662e-06,
+            6.224386457043543e-06,
+            5.973588080539901e-06
+          ],
+          "final_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_abs": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_sondas_Phi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "serie_sha": "e42c595e499b5da26299617b8ce8265eda13b9a7085f3e29b97183b4b33a45e5",
+          "sondas_sha": "af4c05f9bcdde060cda93e05e390f25c300a6c59a4434a97673bd02313d5033f"
+        },
+        "empalme": {
+          "abs_delta_proy_phi_chi_y_derivadas": [
+            [
+              1.0255952449844624e-14,
+              2.4497522527429045e-20
+            ],
+            [
+              1.2238189078472109e-14,
+              2.362244093573471e-18
+            ]
+          ],
+          "delta_fase_circular": 2.942091015256665e-15,
+          "delta_fase_punto": 6.661338147750939e-16,
+          "fuente_sha": "32089f455e06c03784b2cf47ad35302abf1f4a0ae79d19f41c087d5d5908558e",
+          "max_campo_vel_R256": [
+            [
+              9.426903702092204e-13,
+              2.4334145809490337e-12,
+              1.76816894459364e-13
+            ],
+            [
+              1.1090015017423127e-10,
+              1.2415302119705984e-10,
+              1.8201914217805346e-11
+            ]
+          ],
+          "max_campo_vel_r60_R512": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "pasos": 394000,
+        "segundos": 66.46874178399958,
+        "sha256_traza": "4f2f2f86c1a15d0e6a2206fdcd09da1d3a17d5f37c57ebe3a9c33bda1850d2a3"
+      },
+      "gemela": {
+        "archivo": "gemela.npy",
+        "bytes": 454192496,
+        "columnas_inventario_flujo": [
+          "E40",
+          "Q40",
+          "E60",
+          "Q60",
+          "FE40",
+          "FQ40",
+          "FE60",
+          "FQ60"
+        ],
+        "cotejo_sin_onda": {
+          "cierre_max_E40_Q40_E60_Q60": [
+            1.4007224543322475e-11,
+            6.621525971103228e-12,
+            1.4142393752021075e-11,
+            6.8198106488150534e-12
+          ],
+          "filas_flujo": 198,
+          "filas_sondas": 789,
+          "final_a": [
+            2525.6333097707966,
+            2745.7462063225535,
+            2525.6333097720512,
+            2745.7462063236712,
+            4.8428949890892127e-11,
+            4.453668220170864e-11,
+            1.0202937882675476e-11,
+            7.79957377305948e-12
+          ],
+          "final_delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_abs": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "max_sondas_Phi": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "serie_sha": "51796995c30da0b473f31d05495583ef4700ba2b1728e9863c36b9bba654c708",
+          "sondas_sha": "f1aaa45d0748c8796655c8386cddc7a5485b5bb36537e0b6914899c0a2c23549"
+        },
+        "empalme": {
+          "abs_delta_proy_phi_chi_y_derivadas": [
+            [
+              7.217680972869375e-15,
+              7.01403886654508e-20
+            ],
+            [
+              1.7774985766039738e-14,
+              3.897391636015871e-19
+            ]
+          ],
+          "delta_fase_circular": -8.326672684688674e-16,
+          "delta_fase_punto": -5.551115123125783e-16,
+          "fuente_sha": "b18d685e89b47bcd49da3f6066c67b0116e17cc16d75632e91b47c37caa1fbb9",
+          "max_campo_vel_R256": [
+            [
+              6.182832024137497e-13,
+              1.0403899963762342e-12,
+              8.361644709964366e-13
+            ],
+            [
+              6.25820645305808e-11,
+              2.0140822343250875e-10,
+              3.2906598335172557e-11
+            ]
+          ],
+          "max_campo_vel_r60_R512": [
+            [
+              0.0,
+              0.0,
+              0.0
+            ],
+            [
+              0.0,
+              0.0,
+              0.0
+            ]
+          ]
+        },
+        "pasos": 394000,
+        "segundos": 76.06369416199959,
+        "sha256_traza": "2c302b678c7dfca5c05d088bf1760d706aac857cf9ebacbb3716c4db4d9460cc"
+      }
+    },
+    "traza_historica_sha": "28db5a978a9eaafcb63c12866b02a7ecb7ec4779c37653b70517b6e02fd119ac"
+  },
+  "anterior": "4d10aa629bda0e90e3de632baf72a2aa43eb47f5",
+  "base_git": "8cd233ce15d61e11960c6c5ae02f3fde73c891cb",
+  "compilador": "cc (Debian 14.2.0-19) 14.2.0",
+  "criterio": "Verificación de forma y relectura byte a byte en copia limpia; no hubo segunda evolución.",
+  "numpy": "2.3.5",
+  "prerregistro": "53b5ee58906dd3502f6d1d2d59d9f878f3f5d3d1",
+  "python": "3.12.16",
+  "scipy": "1.17.0",
+  "segundos_lectura": 15.05,
+  "segundos_verificacion": 16.96,
+  "sha256_codigo": {
+    "base.py": "97ee1f070e7110f90221c61fddc4472288f5035ac98205e9d2a0cba6b553288e",
+    "extender.py": "a117d9b2ad82992390a22a4660237041d0b7670287f5e9f587222a89b057d91b",
+    "leer_extension.py": "6ff992208ebff009344b43def082eedf505861afcb42da8dc3efc42c4d29c954"
+  },
+  "sha256_lectura": {
+    "RESULTADO.json": "3c2ed8b78fd51b2792c6b4d1335da81cf3b4bb4286223a7228ad122d43f78246",
+    "proyeccion_c_cada_1.csv": "39acb316738913f136590c0c78bffc9a6ea64e17f8c311e3dda45f5dfe8f18bb",
+    "proyeccion_g_cada_1.csv": "73276adbab5c035f4769dc4ca55f52d0d9a56662228c531d602e2fd7cd53f27d",
+    "sonda_c_r14.0125.csv": "a3ca48c01002f38170907af19853d36982c58cd73c9013af4fd08bb92a657552",
+    "sonda_c_r16.0125.csv": "22ecb4641baf94496d7d0964e0b4b12e0b84919e2dad1b9d5cf85de9d9797c09",
+    "sonda_c_r18.0125.csv": "fcab57f055f1d45d8472a9ad97f9a477ad6d0a955f2e8a9fee7095615c367ee6",
+    "sonda_c_r20.0125.csv": "9cbf5807fdd3c188bf13993e66ed013347fe829186f7d8775cb5f775216380f2",
+    "sonda_c_r22.0125.csv": "71f4f48ecbdae18d8c0299ef14637a79f7c02170d9c1e4c07ea7f74a7455699f",
+    "sonda_c_r26.0125.csv": "06ccbedbb45f0796ee193464d7a6487d30935c5358d463e78fc351bb4cac456b",
+    "sonda_c_r32.0125.csv": "3abdcec8ba19895c2be775908b137d376181c5760a695431885eb6feb5033caa",
+    "sonda_c_r40.0125.csv": "01c128bc803675864054fe7d86efe2ee56da2a85df99888017aa1c329227f24e",
+    "sonda_c_r59.9875.csv": "b3fc6b2eda54e31913d709fcaccbc18460918291e5446a9b437c404db6e929f5",
+    "sonda_c_r60.0125.csv": "139652d1ebc97e08bd4d2417fc113fa5492f905862c5e5809a26f7745855e5d5",
+    "sonda_g_r14.0125.csv": "58308fcb7dac6286d2de7662cbc24538f3f337e5a87b4761748c23a716da4686",
+    "sonda_g_r16.0125.csv": "22819a576cf2b9bd17cad8f9ed828f82aefcafa33b728d7b91c8dca7a67acd1a",
+    "sonda_g_r18.0125.csv": "c948f1f3a2704923cdfe43f7e7c57fdbf11575a51a0e9b17899cc1a8365bd224",
+    "sonda_g_r20.0125.csv": "031b02060965f61a219ca86f2755b6f0657a9182818e0baf52f1838a9ee66ccf",
+    "sonda_g_r22.0125.csv": "75508901552dea55b2bd2f0172e19dbda6212b2b980bfd3811169358edfcacd9",
+    "sonda_g_r26.0125.csv": "b14aa55fe0cc88dcdfaad070cb8570a4fc437475ecec860cb4865f626ec3407f",
+    "sonda_g_r32.0125.csv": "790b31bce84f206b09ebeb379d98b2abe08c732915e6409996619ac9c2ceed2f",
+    "sonda_g_r40.0125.csv": "b61aabd4885a406dade2ca1bcf1d6a10bcfe5d1a8b9470580bf35952df694c90",
+    "sonda_g_r59.9875.csv": "7bf25914280071ddfe879fc9ec49e0c0ebb0284ec0bc18a2405df42acbae88b5",
+    "sonda_g_r60.0125.csv": "ea4daa74bf2d5878078f2103d0cd69d5a489c086ee00908e1657a2ff48a7c16f"
+  },
+  "sha256_saldos": {
+    "cargada_balance.csv": "f573a1edfc72c616d9014b213fe8f1cfc7825adbbb8519285c4357f544e8e849",
+    "gemela_balance.csv": "be3552d428573586cdc07ad5d46e79d59bfabd7b1aa68c3853fd733ee74a4825"
+  },
+  "sha256_traza_previa": {
+    "gemelo.npy": "69c95820e1b5043c9b16cf7b6f704d0c2325025df73867dbaacdae81bc992888",
+    "gota_a010.npy": "1e18fb76ad4c89cc5d211739a6b0306aa980933eb8c2652a7ab3d76a83e9098e"
+  }
+}
