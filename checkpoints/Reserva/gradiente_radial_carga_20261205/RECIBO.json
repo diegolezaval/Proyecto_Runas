@@ -1,0 +1,35 @@
+{
+  "adquisicion": {
+    "base": "3c98f9bc8ed76dca3b3310ddd9fd1d159e7de854e9085651fa6696c50e19dd42",
+    "covectores": "23403a8454b82e0e0ec7db0d2b5461be2e640f51f82809c87c614914652ce06c",
+    "fases": {
+      "carga_adjunto_replay": 375.3785139479987,
+      "carga_nominal": 47.623765781001566,
+      "espera_adjunto_replay": 167.97644391200083,
+      "espera_nominal": 19.286636109998653,
+      "off_adjunto_replay": 322.5904290879989,
+      "off_nominal": 45.84310263000225,
+      "on_adjunto_replay": 340.5802472860014,
+      "on_nominal": 43.22276198399777,
+      "vacio_adjunto_replay": 72.40723428000274,
+      "vacio_nominal": 12.37335341400103
+    },
+    "modo": "un trabajador en serie R512; R256 vac\u00edo",
+    "total": 1448.3404737960009
+  },
+  "alcance": "Postprocesado desde copia limpia, sin repetir integraci\u00f3n; la adquisici\u00f3n original verific\u00f3 cada bloque y sus checkpoints.",
+  "base_git_insumos": "8cd233ce15d61e11960c6c5ae02f3fde73c891cb",
+  "copia_limpia_segundos": 0.616,
+  "cotejo_byte_a_byte": {
+    "GRADIENTE.csv": "c404a2d64343c2546f8b00edcb9e7c0d07a9f2265e12a77333a6dc5bf4c837d1",
+    "RESULTADO.json": "f5d0645a5ecde1be63668a941da1e4f73f16f3439e0fce97d05f13180ed8fd7b"
+  },
+  "fuentes": {
+    "adjunto_pulso.c": "04681d1a199fedd9f64b9468eba0caff17694a4a6dbb0dc7ed0533123674e351",
+    "analizar.py": "423297d556641ca7683b1ac0795e5e2deb9b058c6141c3736df09bda748e03cf",
+    "computar.py": "7d563e9d28b415ad53cd4b39ab8c65c3183563c2ebc2aaca8b95367ec6505dc4",
+    "recibo.py": "73ff921c1b350d55c7e30e4887d19b0633aa5faf85b3e1913523a98444b3c3f2"
+  },
+  "insumo_local": "23403a8454b82e0e0ec7db0d2b5461be2e640f51f82809c87c614914652ce06c",
+  "prerregistro": "045cfdc22fe0bbc4844114b44afc94608531d650"
+}
