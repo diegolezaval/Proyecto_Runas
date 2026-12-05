@@ -1,0 +1,26 @@
+{
+  "estado": "verificado",
+  "base_limpia": "8cd233ce15d61e11960c6c5ae02f3fde73c891cb",
+  "campos_y_tasas_identicos": true,
+  "exclusiones": [
+    "segundos",
+    "referencia[*].seg"
+  ],
+  "sin_evolucion_2D": true,
+  "segundos_original_y_reproduccion": [
+    2.206388368000262,
+    1.9368340020000687
+  ],
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "sha_calculo": "35a09390b17602f97701350d32947594e3371d5803118b52dd52b4ef6f12478a",
+  "sha_prerregistro": "39e630d31668a7ff7f871e38e04d79fcef505bd8359c93eb5cc1b8b03ca22200",
+  "sha_resultado_publicado": "02bbcc5d4e35cee96ca42704809caf1149007a8087511ec65941a02f8489b9db",
+  "sha_canonico_en_ambas_lecturas": "3105a48af930d34bb878e921dc11f735038dd3546531c2cef6b663e44a6c5040",
+  "sha_perfil": "9037fb7f1fa691fe5d8712efee3092d26cc2303b95853694cb7a2539ec1f5574",
+  "insumos_estados": {
+    "cargada": "32089f455e06c03784b2cf47ad35302abf1f4a0ae79d19f41c087d5d5908558e",
+    "gemela": "b18d685e89b47bcd49da3f6066c67b0116e17cc16d75632e91b47c37caa1fbb9"
+  }
+}
