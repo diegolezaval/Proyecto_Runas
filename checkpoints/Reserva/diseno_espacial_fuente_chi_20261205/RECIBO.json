@@ -1,0 +1,156 @@
+{
+  "adjuntos": 2,
+  "adquisicion": {
+    "cargada": {
+      "archivo_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "archivo_media_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cotejo_adjunto": true,
+      "delta_contraccion": [
+        8.470329472543003e-21,
+        3.2695471764015993e-19,
+        1.0672615135404184e-19,
+        9.825582188149884e-20,
+        6.115577879176048e-19
+      ],
+      "gradiente_contraido": [
+        1.42274422893307e-05,
+        1.0913178933926922e-05,
+        1.4239461246665252e-05,
+        1.0925635175316033e-05,
+        4.405242691945634e-06
+      ],
+      "media_tangente": [
+        1.4227442289330709e-05,
+        1.0913178933926595e-05,
+        1.4239461246665145e-05,
+        1.0925635175315935e-05,
+        4.4052426919450225e-06
+      ],
+      "original_sha": "43b6f9c3a3b2f651c007f1fe6107973c3a67805c5121c91785e5d0b3aa416e64",
+      "segundos_nominal_tangente": 116.22180318600113,
+      "segundos_relectura_adjunto": 366.860625583,
+      "sha_apagada": "a60ab2fc22380c4972a61321aa55ae9f4c74e8db54b04e8734e472ae93f77821",
+      "sha_estado": "32089f455e06c03784b2cf47ad35302abf1f4a0ae79d19f41c087d5d5908558e",
+      "sha_gradiente": "244678f5cd50082d1588c5f6cdc5b9026c80b99c6e94c11b8f8fc4a90f6adadd",
+      "sha_nominal": "4647ac1abd13f802f4f6f3dde719e8b7a8fe8825f1328a229a3709b2328d4c31",
+      "sha_tangente": "f30c0b53d57ed88cd0a46c25d16899f819852cfec8532dab8e3960030454d96e",
+      "umbral_contraccion": [
+        1.422744228933071e-09,
+        1.0913178933926596e-09,
+        1.4239461246665145e-09,
+        1.0925635175315935e-09,
+        4.4052426919450226e-10
+      ]
+    },
+    "gemela": {
+      "archivo_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "archivo_media_max_abs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cotejo_adjunto": true,
+      "delta_contraccion": [
+        4.37069000783219e-19,
+        1.6601845766184287e-19,
+        2.1345230270808369e-19,
+        2.710505431213761e-20,
+        5.5573831669354645e-18
+      ],
+      "gradiente_contraido": [
+        1.4225664053349352e-05,
+        1.0911508011517026e-05,
+        1.4204552357704695e-05,
+        1.089122124830603e-05,
+        4.4054291405175986e-06
+      ],
+      "media_tangente": [
+        1.4225664053348915e-05,
+        1.0911508011517192e-05,
+        1.4204552357704482e-05,
+        1.0891221248306058e-05,
+        4.405429140512041e-06
+      ],
+      "original_sha": "7adfe84362df07f56f4ed675e258a07f158e53cca9b45c21d9ea0cdd9397ddce",
+      "segundos_nominal_tangente": 121.11216606100061,
+      "segundos_relectura_adjunto": 398.19016944800023,
+      "sha_apagada": "58d889970859dc348955ee0cccbd9cd793be6b49d972685da3f418620db9b692",
+      "sha_estado": "b18d685e89b47bcd49da3f6066c67b0116e17cc16d75632e91b47c37caa1fbb9",
+      "sha_gradiente": "ca7654c741d2c17ed7cff40acb5e71b6b139943dd0250c313803378943ea8568",
+      "sha_nominal": "da8429552478a4da24361fdce7dcec8c0cf5c094d475a09b70e6ca7fc98af8b4",
+      "sha_tangente": "f716225e01ab3003107583de5209d0835edd3f29ab941391cd167014a8090b45",
+      "umbral_contraccion": [
+        1.4225664053348915e-09,
+        1.0911508011517193e-09,
+        1.4204552357704483e-09,
+        1.0891221248306057e-09,
+        4.4054291405120416e-10
+      ]
+    }
+  },
+  "compilador": "cc (Debian 14.2.0-19) 14.2.0",
+  "control_temporal": "993aa4c59a193d7c454743f9ea9165e035b2f15c",
+  "copia_git": "8cd233ce15d61e11960c6c5ae02f3fde73c891cb",
+  "nominales": 2,
+  "numpy": "2.3.5",
+  "perfiles_nuevos_finitos": 0,
+  "prerregistro": "457cd343962266239760c95802ffddc71d6fe1bc",
+  "python": "3.12.16",
+  "scipy": "1.17.0",
+  "segundos_adquisicion": 1002.384764278002,
+  "segundos_verificacion": 0.61,
+  "sha256_codigo": {
+    "adjunto.c": "0ca453c77652a1fcae5b59f1beefc2da3960cc169f5e9991c7b34af2710aadbd",
+    "analizar.py": "39bee788e11644d9adbd844f39cd40edeeb9760a8a52482f7655755cd6b8dee4",
+    "medir.py": "30cbe35538e0cda38bf3a7ea283daad9b41ee61b010417331ebf8a94fd630dbe"
+  },
+  "sha256_lectura": {
+    "RESULTADO.json": "45410918f45d8fea2a50c8821752f6ffc2e4f8f50ffb6a1d55b6ca42dd1f0524",
+    "SENSIBILIDAD_POR_RADIO.csv": "23927382472379f7e6c6b8de1ea22ec6a94040633e65391ee89b7e8a6de6038f"
+  },
+  "tangentes": 2
+}
