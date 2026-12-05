@@ -1,0 +1,528 @@
+{
+  "adquisicion": {
+    "d0m": {
+      "cargada": {
+        "delta_inicial": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dt": 0.001,
+        "pasos": 240000,
+        "rama": "cargada",
+        "segundos": 42.723431804999564,
+        "sha_apagada": "a60ab2fc22380c4972a61321aa55ae9f4c74e8db54b04e8734e472ae93f77821",
+        "sha_caras": "b8b5d09b069ea4185945538974ba64f2d0d57b13266a74eac6459b2fbf9e8296",
+        "sha_estado": "32089f455e06c03784b2cf47ad35302abf1f4a0ae79d19f41c087d5d5908558e",
+        "sha_serie": "7a7aa0e89d34b7abcd1ab38ae6d15a36a63db4b4c5268c07906afb1f6dc24255",
+        "trabajo": [
+          1.0406617353959615e-06,
+          1.040906079824467e-06,
+          1.0423578032989845e-06
+        ],
+        "x": [
+          -0.25,
+          -0.0
+        ]
+      },
+      "gemela": {
+        "delta_inicial": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dt": 0.001,
+        "pasos": 240000,
+        "rama": "gemela",
+        "segundos": 44.17338610999832,
+        "sha_apagada": "58d889970859dc348955ee0cccbd9cd793be6b49d972685da3f418620db9b692",
+        "sha_caras": "ce2b59da2ce4b7727b5a1e408d0f140400558801b87027b562598b870fb1fdec",
+        "sha_estado": "b18d685e89b47bcd49da3f6066c67b0116e17cc16d75632e91b47c37caa1fbb9",
+        "sha_serie": "a286519ac5d5fb5028f6be72e0c615e80adabc9031ed5fc7a76dbff21642ffff",
+        "trabajo": [
+          1.0410136353413211e-06,
+          1.0412539630566844e-06,
+          1.042707797759125e-06
+        ],
+        "x": [
+          -0.25,
+          -0.0
+        ]
+      }
+    },
+    "d0p": {
+      "cargada": {
+        "delta_inicial": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dt": 0.001,
+        "pasos": 240000,
+        "rama": "cargada",
+        "segundos": 44.49343828400015,
+        "sha_apagada": "a60ab2fc22380c4972a61321aa55ae9f4c74e8db54b04e8734e472ae93f77821",
+        "sha_caras": "5f1d18addda4e1eb77207031a6e06709c386947f9a427f7269948f80230fa161",
+        "sha_estado": "32089f455e06c03784b2cf47ad35302abf1f4a0ae79d19f41c087d5d5908558e",
+        "sha_serie": "df07be8e067ff4857611969356d5276d1c74ba0268491ce21291ad4e7482f8ea",
+        "trabajo": [
+          1.0396567964733398e-06,
+          1.039887020926242e-06,
+          1.0413245628747562e-06
+        ],
+        "x": [
+          0.25,
+          0.0
+        ]
+      },
+      "gemela": {
+        "delta_inicial": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dt": 0.001,
+        "pasos": 240000,
+        "rama": "gemela",
+        "segundos": 43.730074232000334,
+        "sha_apagada": "58d889970859dc348955ee0cccbd9cd793be6b49d972685da3f418620db9b692",
+        "sha_caras": "262fc803560ee748d01dbf819805cfbbf9c40d6e834b59058ba30dd72af3f4f2",
+        "sha_estado": "b18d685e89b47bcd49da3f6066c67b0116e17cc16d75632e91b47c37caa1fbb9",
+        "sha_serie": "a42822b2a7928a1dc8ddf2a31233921c062827412fd5d0e2c44d06b4b3ae64f5",
+        "trabajo": [
+          1.0393060148428022e-06,
+          1.0395401372635424e-06,
+          1.0409759292984153e-06
+        ],
+        "x": [
+          0.25,
+          0.0
+        ]
+      }
+    },
+    "d1m": {
+      "cargada": {
+        "delta_inicial": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dt": 0.001,
+        "pasos": 240000,
+        "rama": "cargada",
+        "segundos": 40.71546999600105,
+        "sha_apagada": "a60ab2fc22380c4972a61321aa55ae9f4c74e8db54b04e8734e472ae93f77821",
+        "sha_caras": "63f01d5435344e2f9d0a0e21b83c185084d57c936c806179ddd0174ac8861a9d",
+        "sha_estado": "32089f455e06c03784b2cf47ad35302abf1f4a0ae79d19f41c087d5d5908558e",
+        "sha_serie": "b2a42bb8ee7eeeadf8519d5430e24026dbf7d3a02d353f8de3fa6abdd4f5babc",
+        "trabajo": [
+          5.511442787790892e-07,
+          5.626879785836322e-07,
+          5.798349330268474e-07
+        ],
+        "x": [
+          -0.0,
+          -0.25
+        ]
+      },
+      "gemela": {
+        "delta_inicial": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dt": 0.001,
+        "pasos": 240000,
+        "rama": "gemela",
+        "segundos": 44.36210545999893,
+        "sha_apagada": "58d889970859dc348955ee0cccbd9cd793be6b49d972685da3f418620db9b692",
+        "sha_caras": "71228984c777603cee8ddbe6a996f046b8902b83ef7f320d36161a38793c8f9e",
+        "sha_estado": "b18d685e89b47bcd49da3f6066c67b0116e17cc16d75632e91b47c37caa1fbb9",
+        "sha_serie": "ca30f3efd465653fb9a010f1e7039a2b666d76138e831b7525fadfa25e9fdbcc",
+        "trabajo": [
+          5.510501929333788e-07,
+          5.62651073993028e-07,
+          5.797929832605607e-07
+        ],
+        "x": [
+          -0.0,
+          -0.25
+        ]
+      }
+    },
+    "d1p": {
+      "cargada": {
+        "delta_inicial": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dt": 0.001,
+        "pasos": 240000,
+        "rama": "cargada",
+        "segundos": 42.881396890999895,
+        "sha_apagada": "a60ab2fc22380c4972a61321aa55ae9f4c74e8db54b04e8734e472ae93f77821",
+        "sha_caras": "5b20f22cd576d62b0d8da54b69d3eb094255bdec4b08cd8573660dbb6c9703f3",
+        "sha_estado": "32089f455e06c03784b2cf47ad35302abf1f4a0ae79d19f41c087d5d5908558e",
+        "sha_serie": "3e999b0d23c5274261634ac4c282258eddf60f7d98230b643e9f8e630f27b37f",
+        "trabajo": [
+          5.503777323311267e-07,
+          5.617111174898128e-07,
+          5.789497344524053e-07
+        ],
+        "x": [
+          0.0,
+          0.25
+        ]
+      },
+      "gemela": {
+        "delta_inicial": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dt": 0.001,
+        "pasos": 240000,
+        "rama": "gemela",
+        "segundos": 43.813640905000284,
+        "sha_apagada": "58d889970859dc348955ee0cccbd9cd793be6b49d972685da3f418620db9b692",
+        "sha_caras": "504fd37577e4dbee1fc1f8a31f8183927c5d1fef94905a296ab31b173bbda01f",
+        "sha_estado": "b18d685e89b47bcd49da3f6066c67b0116e17cc16d75632e91b47c37caa1fbb9",
+        "sha_serie": "3ecb61256c21a165acfcbefa082dbd39d9bc2dbe9f0d4a0bdd2cb49e349feca0",
+        "trabajo": [
+          5.504714734897339e-07,
+          5.617465264219776e-07,
+          5.789873700700537e-07
+        ],
+        "x": [
+          0.0,
+          0.25
+        ]
+      }
+    },
+    "d2m": {
+      "cargada": {
+        "delta_inicial": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dt": 0.001,
+        "pasos": 240000,
+        "rama": "cargada",
+        "segundos": 41.65874275799979,
+        "sha_apagada": "a60ab2fc22380c4972a61321aa55ae9f4c74e8db54b04e8734e472ae93f77821",
+        "sha_caras": "254df1e6db48463c3b54d6d6138743c7714ae0850e575c88d118a86462f95436",
+        "sha_estado": "32089f455e06c03784b2cf47ad35302abf1f4a0ae79d19f41c087d5d5908558e",
+        "sha_serie": "49781cde675fe734e923e655ec01fd75476e8d2461cecac58fe4636dfd8e0c52",
+        "trabajo": [
+          7.967117931258288e-07,
+          1.36708605080013e-06,
+          1.4122839612044909e-06
+        ],
+        "x": [
+          -0.1767766952966369,
+          -0.1767766952966369
+        ]
+      },
+      "gemela": {
+        "delta_inicial": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dt": 0.001,
+        "pasos": 240000,
+        "rama": "gemela",
+        "segundos": 41.78703556599976,
+        "sha_apagada": "58d889970859dc348955ee0cccbd9cd793be6b49d972685da3f418620db9b692",
+        "sha_caras": "9ca395fbab1ce78794818ff0ce13ac34ee15dffcb788cc81a0d663dd6fe4dc31",
+        "sha_estado": "b18d685e89b47bcd49da3f6066c67b0116e17cc16d75632e91b47c37caa1fbb9",
+        "sha_serie": "7464441e21b972603669d3b9049a17e874f3dd8b0c663874d18ed4f082b73210",
+        "trabajo": [
+          7.968940172773846e-07,
+          1.367491945150647e-06,
+          1.4126724615123431e-06
+        ],
+        "x": [
+          -0.1767766952966369,
+          -0.1767766952966369
+        ]
+      }
+    },
+    "d2p": {
+      "cargada": {
+        "delta_inicial": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dt": 0.001,
+        "pasos": 240000,
+        "rama": "cargada",
+        "segundos": 46.007588045999,
+        "sha_apagada": "a60ab2fc22380c4972a61321aa55ae9f4c74e8db54b04e8734e472ae93f77821",
+        "sha_caras": "9927b51039cc6b2156a31cd6a2ce643e519ae79affe71934281ec2dfd764eb88",
+        "sha_estado": "32089f455e06c03784b2cf47ad35302abf1f4a0ae79d19f41c087d5d5908558e",
+        "sha_serie": "b86ce01c7610cd5bb9f9cb635434080e6bd06a9d2111730c6e1880669521bb54",
+        "trabajo": [
+          7.954609579191287e-07,
+          1.3662759736533704e-06,
+          1.4114420974521941e-06
+        ],
+        "x": [
+          0.1767766952966369,
+          0.1767766952966369
+        ]
+      },
+      "gemela": {
+        "delta_inicial": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dt": 0.001,
+        "pasos": 240000,
+        "rama": "gemela",
+        "segundos": 44.921343125999556,
+        "sha_apagada": "58d889970859dc348955ee0cccbd9cd793be6b49d972685da3f418620db9b692",
+        "sha_caras": "a403b1d6460f6e6ad30e5c6ab296502ba77e9514401f17fc531a837f701eec60",
+        "sha_estado": "b18d685e89b47bcd49da3f6066c67b0116e17cc16d75632e91b47c37caa1fbb9",
+        "sha_serie": "5a377a5b2eac6382f0f05fdf7043f4e02f70b53729a6a2b04e03809767f67e95",
+        "trabajo": [
+          7.952791248985665e-07,
+          1.3658708983696829e-06,
+          1.4110548621691922e-06
+        ],
+        "x": [
+          0.1767766952966369,
+          0.1767766952966369
+        ]
+      }
+    },
+    "d3m": {
+      "cargada": {
+        "delta_inicial": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dt": 0.001,
+        "pasos": 240000,
+        "rama": "cargada",
+        "segundos": 44.531631735999326,
+        "sha_apagada": "a60ab2fc22380c4972a61321aa55ae9f4c74e8db54b04e8734e472ae93f77821",
+        "sha_caras": "da9b0ac16b4a92ac6e313860764757960d087990dddfa8d15ab0630d0c0decdb",
+        "sha_estado": "32089f455e06c03784b2cf47ad35302abf1f4a0ae79d19f41c087d5d5908558e",
+        "sha_serie": "af0162e34afebc1ac6135a5e2af2da006b394080192c15ac826bc05c13ad841b",
+        "trabajo": [
+          7.949194242164982e-07,
+          1.3384812919947354e-06,
+          1.3842785648986318e-06
+        ],
+        "x": [
+          -0.1767766952966369,
+          0.1767766952966369
+        ]
+      },
+      "gemela": {
+        "delta_inicial": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dt": 0.001,
+        "pasos": 240000,
+        "rama": "gemela",
+        "segundos": 47.42807660899962,
+        "sha_apagada": "58d889970859dc348955ee0cccbd9cd793be6b49d972685da3f418620db9b692",
+        "sha_caras": "66326037c8ff15296cd299abd49ef92960a9e2d81e92d97afe3ece0a514abe3d",
+        "sha_estado": "b18d685e89b47bcd49da3f6066c67b0116e17cc16d75632e91b47c37caa1fbb9",
+        "sha_serie": "d76bce164e57e810d6e9ac5519454c1eccb7c12b750b2c65c2b3ca600bf37290",
+        "trabajo": [
+          7.952344577846738e-07,
+          1.3390357120188028e-06,
+          1.384813082592498e-06
+        ],
+        "x": [
+          -0.1767766952966369,
+          0.1767766952966369
+        ]
+      }
+    },
+    "d3p": {
+      "cargada": {
+        "delta_inicial": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dt": 0.001,
+        "pasos": 240000,
+        "rama": "cargada",
+        "segundos": 39.63576484300029,
+        "sha_apagada": "a60ab2fc22380c4972a61321aa55ae9f4c74e8db54b04e8734e472ae93f77821",
+        "sha_caras": "549cffd911c3c371a33898889ba0512270a9191b8cb7dc7bb129aafedffe96d6",
+        "sha_estado": "32089f455e06c03784b2cf47ad35302abf1f4a0ae79d19f41c087d5d5908558e",
+        "sha_serie": "14f19ce158b877f514e2bef1d00e563cf9ffadcb383813f3e883fbce49f8d867",
+        "trabajo": [
+          7.947483679402552e-07,
+          1.338476936922517e-06,
+          1.3842428528816815e-06
+        ],
+        "x": [
+          0.1767766952966369,
+          -0.1767766952966369
+        ]
+      },
+      "gemela": {
+        "delta_inicial": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dt": 0.001,
+        "pasos": 240000,
+        "rama": "gemela",
+        "segundos": 37.40461769600006,
+        "sha_apagada": "58d889970859dc348955ee0cccbd9cd793be6b49d972685da3f418620db9b692",
+        "sha_caras": "9d3dc7bfa216fe18ff7321fc28b447f5cc2bc8f8462cff6e3d1b4673bce37f90",
+        "sha_estado": "b18d685e89b47bcd49da3f6066c67b0116e17cc16d75632e91b47c37caa1fbb9",
+        "sha_serie": "cb5b25b000d5ec1597a220ae3bde945c34f9dcc3ad93ffeeb54e2e03f5e7a8aa",
+        "trabajo": [
+          7.944337168688894e-07,
+          1.3379235008003462e-06,
+          1.3837097717921494e-06
+        ],
+        "x": [
+          0.1767766952966369,
+          -0.1767766952966369
+        ]
+      }
+    },
+    "finita": {
+      "cargada": {
+        "delta_inicial": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dt": 0.001,
+        "pasos": 240000,
+        "rama": "cargada",
+        "segundos": 40.91483799999878,
+        "sha_apagada": "a60ab2fc22380c4972a61321aa55ae9f4c74e8db54b04e8734e472ae93f77821",
+        "sha_caras": "4eced015083db52ed080ce081e7e94477e006facc1fc2f03fbee5f68fbb1cc3f",
+        "sha_estado": "32089f455e06c03784b2cf47ad35302abf1f4a0ae79d19f41c087d5d5908558e",
+        "sha_serie": "43b6f9c3a3b2f651c007f1fe6107973c3a67805c5121c91785e5d0b3aa416e64",
+        "trabajo": [
+          2.202255979647816e-06,
+          2.2477968431732415e-06,
+          2.316637610556639e-06
+        ],
+        "x": [
+          0.0,
+          0.5
+        ]
+      },
+      "gemela": {
+        "delta_inicial": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "dt": 0.001,
+        "pasos": 240000,
+        "rama": "gemela",
+        "segundos": 39.37336457600031,
+        "sha_apagada": "58d889970859dc348955ee0cccbd9cd793be6b49d972685da3f418620db9b692",
+        "sha_caras": "76a9d2b18ed09b8ff7482811d9760347f88d6c27715e714f13971afe13c38a69",
+        "sha_estado": "b18d685e89b47bcd49da3f6066c67b0116e17cc16d75632e91b47c37caa1fbb9",
+        "sha_serie": "7adfe84362df07f56f4ed675e258a07f158e53cca9b45c21d9ea0cdd9397ddce",
+        "trabajo": [
+          2.2024431173840218e-06,
+          2.247867974058595e-06,
+          2.3167147813331e-06
+        ],
+        "x": [
+          0.0,
+          0.5
+        ]
+      }
+    }
+  },
+  "compilador": "cc (Debian 14.2.0-19) 14.2.0",
+  "fuente_archivada_checkout": "8cd233ce15d61e11960c6c5ae02f3fde73c891cb",
+  "lectura_copia_limpia": "Los dos JSON se reprodujeron byte a byte sin repetir ninguna trayectoria.",
+  "numpy": "2.3.5",
+  "pasos": 4320000,
+  "preregistro": "dcd2a79965c860fdf9b37331e46af84dc4fed1db",
+  "python": "3.12.16",
+  "ramas": 18,
+  "segundos_adquisicion": 770.555946638995,
+  "segundos_verificar": 0.38,
+  "sha256_codigo": {
+    "analizar.py": "e50478b3682c13969040b07b79bdcd8732d37e2e643df48854ac971e52399df3",
+    "fases.sh": "ee65ddc5298f33ce251e8feb4dc260e7629bcb95fc5023919d8f64cc7e0bedf9",
+    "medir.py": "ca4485f64f5652ed2b87235400e7078c1cee8d6c997d7450897707f0c03b150f",
+    "pulso.c": "0f46ea09b07de68b57ca29cca4340a607739cec16408ebdebd2fe734f6209539"
+  },
+  "sha256_lectura": {
+    "RESULTADO.json": "28362bed4bfc7b5b07437601ed715a624955a45d27e419fe34ab311d88afc247",
+    "SELECCION.json": "77d2a0b53efa63982a3a29425a82d45a69481eb2435de04384f05c4e9d85b7c0"
+  }
+}
