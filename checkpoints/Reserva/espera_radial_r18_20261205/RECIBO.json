@@ -1,0 +1,157 @@
+{
+  "adquisicion": {
+    "cadencia": 0.05,
+    "caja": 256.0,
+    "dt": 0.0005,
+    "dx": 0.025,
+    "filas": 1201,
+    "insumos": {
+      "checkpoints/Reserva/paso2_20261117/ESTADO.json": "bcb96317f5936a483c66e15a3f0f8e90659f6ceb3572ea44dfa96567dab1e710",
+      "checkpoints/Reserva/paso2_20261117/MANIFIESTO.json": "ad524e037f4e19141bf92c0238b028f3ff4e6a4a3522c58c156c4eab7dd2706e",
+      "checkpoints/Reserva/paso2_20261117/RECUPERACION_GITHUB.json": "c8ea7c7f4df26fbfda4e78e4308f955829bc47d423326fb64eafe379118f088c",
+      "checkpoints/Reserva/paso2_20261117/REPRODUCCION_INDEPENDIENTE.json": "2f69d88b4c6efcdab3435af09524579674aaa5c3379535ce1077b0c3580a00d2",
+      "checkpoints/Reserva/paso2_20261117/datos/fina_series.zip": "1d2fa764bcae86484e24bdb2e0e2b7de82a30b12a0e7428a956b6550df66beec",
+      "checkpoints/Reserva/paso2_20261117/datos/gemelo.npz": "56f9e56a668b6c7fe4b0124570bd711c8b8f7faa87804343552760b852515b59",
+      "checkpoints/Reserva/paso2_20261117/datos/gota_a010.npz": "92649e8afa9b96e56f80f65284524245cc9006d4299a3a04e1bb339720422e6e",
+      "checkpoints/Reserva/paso2_20261117/ensayo.py": "e3d8d663d72e22945206b9fcc8328adbb3d04d5161d64c2940dc53e783e54677",
+      "checkpoints/Reserva/paso2_20261117/radial.c": "0a630a386891a6a43adc545596128e82b5c98042054aca38108e9720cbfdda72",
+      "checkpoints/Reserva/paso3_20261118/PRERREGISTRO.md": "ee4b87ce79ecf47d2b8d822f1d54e15e981cfa8a6fa07b7a6fc0782a9b501733",
+      "datos/theta_comun.json": "ccba93368f572cae3ba1727ecb454a08491c508ee93d207528b8c5527c0e0cc3",
+      "herramientas/modelo_m2.py": "87562e977135cc5092ef3567b5980f58e726187e4df5c418de4660291702374f",
+      "validacion/P06/rama/perfil_w0.90000.csv": "9037fb7f1fa691fe5d8712efee3092d26cc2303b95853694cb7a2539ec1f5574"
+    },
+    "ramas": {
+      "gemelo": {
+        "archivo": "gemelo.npy",
+        "bytes": 138412976,
+        "cortes": [
+          {
+            "max_integrales": 0.0,
+            "max_q_v": [
+              0.0,
+              0.0
+            ],
+            "sha": "56f9e56a668b6c7fe4b0124570bd711c8b8f7faa87804343552760b852515b59",
+            "tau": 240
+          },
+          {
+            "max_integrales": 0.0,
+            "max_q_v": [
+              0.0,
+              0.0
+            ],
+            "sha": "980cae0374099e10cd0dd8c2ab6af67c2d0adc196cf7eb06ee2a504b673be1e2",
+            "tau": 260
+          },
+          {
+            "max_integrales": 0.0,
+            "max_q_v": [
+              0.0,
+              0.0
+            ],
+            "sha": "f2c5432a9347c121b8053284b8fc8a1e37d7eeb5e600bd33fd408d58702f9796",
+            "tau": 280
+          },
+          {
+            "max_integrales": 0.0,
+            "max_q_v": [
+              0.0,
+              0.0
+            ],
+            "sha": "0cd7c997e03ed7d1be478f834e8f49dcd55a2855ff9898d701a84e547076863d",
+            "tau": 300
+          }
+        ],
+        "flujo_max_abs_121": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pasos": 120000,
+        "segundos": 10.85585002300104,
+        "serie_archivada_sha": "8251ccd0f95e9bb0b58004e165b96e32d43538ac4583920e62d729b1a27b89bf",
+        "sha256": "69c95820e1b5043c9b16cf7b6f704d0c2325025df73867dbaacdae81bc992888"
+      },
+      "gota_a010": {
+        "archivo": "gota_a010.npy",
+        "bytes": 138412976,
+        "cortes": [
+          {
+            "max_integrales": 0.0,
+            "max_q_v": [
+              0.0,
+              0.0
+            ],
+            "sha": "92649e8afa9b96e56f80f65284524245cc9006d4299a3a04e1bb339720422e6e",
+            "tau": 240
+          },
+          {
+            "max_integrales": 0.0,
+            "max_q_v": [
+              0.0,
+              0.0
+            ],
+            "sha": "d02d93d8eb1b5da0c0c356e56354f71dbb042a46e9d07b2761a2a1afe83a1f0a",
+            "tau": 260
+          },
+          {
+            "max_integrales": 0.0,
+            "max_q_v": [
+              0.0,
+              0.0
+            ],
+            "sha": "85c9a975e351cf07d9432409795f5f7c2f44de30c79038d8f21e5625843e9d1d",
+            "tau": 280
+          },
+          {
+            "max_integrales": 0.0,
+            "max_q_v": [
+              0.0,
+              0.0
+            ],
+            "sha": "f939a8531299376118e682228273f6f8ba41e9120ab8f1dd275698b3b5f7f62a",
+            "tau": 300
+          }
+        ],
+        "flujo_max_abs_121": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "pasos": 120000,
+        "segundos": 11.148995407000257,
+        "serie_archivada_sha": "b36be2c34542ff92f6a57132ef97dcf8e77e26a467bff20d8be37a3e58e19fd6",
+        "sha256": "1e18fb76ad4c89cc5d211739a6b0306aa980933eb8c2652a7ab3d76a83e9098e"
+      }
+    }
+  },
+  "codigo_huellas_sha256": {
+    "fijar.py": "57ef8afc02015fff97f3832413d713677a5d777cba6eaf12c8636615dd47bcf9",
+    "leer.py": "493cda0783ac5a8485209008f6f1c454c3212a4a2f257ff9ebfd9160e3992650",
+    "medir.py": "1f5bf4277611add3f26c6faa1c16c9cfaca4ac173cdceed6db14ac3e93e0b4c4"
+  },
+  "compilador": "cc (Debian 14.2.0-19) 14.2.0",
+  "forma_fijada_commit": "ac644a6a6605688021f5ac9669eef74cca1634bb",
+  "forma_sha256": "9e8b59b8a06192e4f061300f695798f065bb8cf64e403ccae33428ab75f58493",
+  "lecturas_sha256": {
+    "RESULTADO.json": "f1b6b74c91663dbbe5eb0e51b884992dea3c6dd4e8fb93d76cd30f486c193a17",
+    "proyeccion_c_cada_1.csv": "a8ecbea7fd367de06fbfe4734f7da19ec0a643175ea03962b75b9ccada0b184b",
+    "proyeccion_g_cada_1.csv": "fb49e1cf4107b0f7183907e95c0f8652947a73e1450b3e098968acfbf6e49b29",
+    "traza_c.csv": "3718715cf8c37607a3f59fdc18133dd6454433030bcf756f223f354beed791d0",
+    "traza_g.csv": "ae84ce49df136faa96f7052fc9f471134832950247e7beef3d0b14638f796fff"
+  },
+  "numpy": "2.3.5",
+  "preregistro": "4c223db9762f91797762abc32d61c4145a7f25af",
+  "python": "3.12.16",
+  "raiz_git_copia_limpia": "8cd233ce15d61e11960c6c5ae02f3fde73c891cb",
+  "scipy": "1.17.0",
+  "segundos_lectura": 8.18,
+  "segundos_verificacion": 10.15,
+  "verificacion": "Regeneración de la forma y relectura byte a byte de los cinco archivos, crudos verificados por SHA. Sin segunda evolución."
+}
