@@ -1,0 +1,107 @@
+{
+  "anterior_commit": "a4e0a52d0a6ffe32ddf863a09a3c0ae4dcf6093d",
+  "anterior_nueve_contrastes_por_ventana_y_estimando_sha256": "1423b6cdc32d7bd0df027edda5c5504f18a727ed611c95167ae2cfdd738d456a",
+  "comun": {
+    "(624000, 0)": [
+      1.706633856457529e-08,
+      3.913375457020862e-09,
+      -2.135534860170145e-05,
+      -7.2184717574704e-06
+    ],
+    "(640000, 0)": [
+      2.0663495914341468e-09,
+      2.706393123497186e-09,
+      -1.4527119343238132e-06,
+      -4.910413685993076e-07
+    ],
+    "(640000, 1)": [
+      2.1595659149831192e-09,
+      2.780737515251097e-09,
+      -1.3197833535708396e-06,
+      -4.4610924510119574e-07
+    ],
+    "(672000, 0)": [
+      1.9834510145422257e-09,
+      2.6535991043408202e-09,
+      -1.0902813602309684e-06,
+      -3.6853366349194475e-07
+    ]
+  },
+  "control_finito": {
+    "centroide": 178.27795440111484,
+    "sesgos": {
+      "(640000, 0)": {
+        "E_Q_momento": [
+          9.796871266089568e-06,
+          2.9460968145164107e-06,
+          0.001328048267332432
+        ],
+        "centroide": 20.444519186039997
+      },
+      "(640000, 1)": {
+        "E_Q_momento": [
+          1.2477996377537962e-05,
+          3.354082683405205e-06,
+          0.0017773007891685392
+        ],
+        "centroide": 27.318686485375395
+      }
+    },
+    "verdad_E_Q_momento": [
+      2.160668229385648e-08,
+      2.1015748091555285e-08,
+      2.4862549730901318e-06
+    ]
+  },
+  "corte_tau": 240,
+  "dictamen": "indeterminado",
+  "nuevas_evoluciones_M2": 0,
+  "orden_del_contraste": [
+    "E",
+    "Q",
+    "centroide",
+    "momento_centrado"
+  ],
+  "reloj_solo_con_retorno": [
+    4.884981308350689e-15,
+    3.816391647148976e-15,
+    -5.711100886135605e-12,
+    -1.9304493285507654e-12
+  ],
+  "reloj_solo_sin_retorno": [
+    -1.1102230246251565e-16,
+    2.7755575615628914e-17,
+    -8.65962184883392e-15,
+    -2.927099611245116e-15
+  ],
+  "segundos_control_finito": 16.4259288760004,
+  "segundos_lecturas": {
+    "adelantada_0_0": 38.99630089099992,
+    "adelantada_0_1": 34.07397425700037,
+    "original_0_0": 24.886801824999566,
+    "original_0_1": 20.86113726700023,
+    "original_384000_0": 34.62826554399908,
+    "original_384000_1": 33.910138162000294
+  },
+  "segundos_solo_ciclico_referencia": [
+    34.9460648259992,
+    16.302482069999314
+  ],
+  "sha256": {
+    "ciclico.sh": "4b0c0b05683e928a44d3eb4ea770f37e535f0083673dd6d7f0bf85993ef79b4d",
+    "control_finito.py": "31b641cfe6021bc92e7b7a8f65b14083e41294c47e3ef0a43f30082eac6f9381",
+    "escribir_auditoria.py": "8242e246eb8965edae1de0d4c43d0a7e4d95afa398d01cdc479a263715280620",
+    "lector_reloj.py": "cb5df805743737015f704fc5b41429824b7968147ea550c63938651be8553837",
+    "reloj.sh": "a58b267c08dc78baf917d34588fc22d2daaffd759eec2181c03396918f701123",
+    "resumir_reloj.py": "23e7ef0ad0dbe02e8d8f969d6411a585e84b2848c128b635f9a5faf8c81e2f80",
+    "verificar_reloj.sh": "b7fcd1be72cf4c634a65cb11e3d3b0c7d00f4b174351bb8701a4a064c583f6f6"
+  },
+  "sha256_informe": "c10d8a311a1db841c52883dec2e64913c79d206125f31d6440c2bcceebe70a24",
+  "trabajadores_calculo": 1,
+  "verificacion_limpia": {
+    "cotejo_sha256": "573f3313d20c856f6bca74e2eec4373a3f9a88039243702bcd5264f0a3b883c0",
+    "relectura_del_resumen_byte_a_byte": true,
+    "repite_lecturas_espectrales": false,
+    "segundos": 0.124
+  }
+}
