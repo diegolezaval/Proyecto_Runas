@@ -5,7 +5,8 @@ import numpy as np
 from scipy.fft import fft,ifft,next_fast_len
 from scipy.linalg import solve_banded
 from controles import H,DT,FACE,M0,x,dx,left,right,port,flux
-from adquirir import RADS,NVAR,NPROBE,OFF
+from adquirir import RADS,NVAR,NPROBE,OFF,initial
+from compactar import compact
 PR=np.array([RADS.index(59.9875),RADS.index(60.0125)])
 IP=np.array([int(round((r-x[0])/H)) for r in RADS])
 P0=RADS.index(55.9875); P1=P0+1
@@ -24,7 +25,7 @@ def wave(W):
     return u
 def fit(u,Q,sel):
     # Columns are u and conjugate(u). Inputs represent the same complex field.
-    c=u[:,sel]*x[sel];y=Q[:,sel]*x[sel]
+    c=u[:,sel]*x[sel];y=Q*x[sel]
     a=np.sum(abs(c)**2,axis=1);b=np.sum(c*c,axis=1);d=a*a-abs(b)**2
     g=np.sum(c.conj()*y,axis=1); v=np.sum(c*y,axis=1)
     return (a*g-b.conj()*v)/d, (a*v-b*g)/d
@@ -34,7 +35,9 @@ def particular(W,S,T,idx):
     qidx=(port-idx[0]).tolist()
     for j,w in enumerate(W):
         diag=(L+R-w).astype(complex)
-        a=np.exp(-1j*2*np.arcsin(H/2*np.sqrt(w))) if w>0 else np.exp(-2*np.arcsinh(H/2*np.sqrt(-w)))
+        if w>4/H**2:a=-np.exp(-2*np.arccosh(H/2*np.sqrt(w)))
+        elif w>0:a=np.exp(-1j*2*np.arcsin(H/2*np.sqrt(w)))
+        else:a=np.exp(-2*np.arcsinh(H/2*np.sqrt(-w)))
         diag[0]-=L[0]*a*xx[0]/(xx[0]-H);diag[-1]-=R[-1]*a*xx[-1]/(xx[-1]+H)
         B=np.zeros((3,len(idx)),complex);B[1]=diag;B[0,1:]=-R[:-1];B[2,:-1]=-L[1:]
         source=S[j,idx]
@@ -61,9 +64,11 @@ def do(folder,name,b):
     inp=np.load(folder/(name+'_fuerza.npy'),mmap_mode='r')
     cp=np.load(folder/(name+'_retoma.npz')); fin=int(cp['t'])
     M=(fin-t0)*1000;rec=rec[:M];inp=inp[:M]
+    tr_force=compact(folder,name,M) if M>400000 else None
     t=t0+DT*(np.arange(M)+1)
     Q,V,Z,W=unpack(rec,0 if b==0 else 2)
     qlast,qnext=endpoint(cp,b)
+    qi,vi=initial(name); qfirst,qfirstnext=endpoint({"q":qi,"v":vi},0)
     full=flux(Q[:,PR],V[:,PR],Z[:,PR],W[:,PR])
     fft_cache={}
     def select_one(N,inner):
@@ -89,14 +94,19 @@ def do(folder,name,b):
                 X=np.zeros((len(omega),len(x)),complex); T=X.copy()
                 ep=np.exp(-2j*np.pi*uidx*(M-1)/N)
                 en=np.exp(-2j*np.pi*uidx*M/N)
-                assert np.max(abs(measured[k][0]))<1e-30, ('start field',name,b)
+                ef=np.exp(2j*np.pi*uidx/N)
                 for j0 in range(0,len(x),8):
                     j=slice(j0,j0+8)
-                    r=inp[:,b,j,2] if k else inp[:,b,j,0]+1j*inp[:,b,j,1]
-                    A=fft(np.ascontiguousarray(r.T),n=N,workers=1,axis=1)[:,uidx].T
+                    if tr_force is None:
+                        r=(inp[:,b,j,2] if k else inp[:,b,j,0]+1j*inp[:,b,j,1]).T
+                    else:
+                        r=tr_force[b,2,j] if k else tr_force[b,0,j]+1j*tr_force[b,1,j]
+                    A=fft(np.ascontiguousarray(r),n=N,workers=1,axis=1)[:,uidx].T
                     s0,s1=qlast[:,j],qnext[:,j]
                     a,c=(s0[2],s1[2]) if k else (s0[0]+1j*s0[1],s1[0]+1j*s1[1])
-                    corr=(a-c*ep[:,None])/DT**2 if N==M else (a*en[:,None]-c*ep[:,None])/DT**2
+                    u,v=qfirst[:,j],qfirstnext[:,j]
+                    z,l=(u[2],v[2]) if k else (u[0]+1j*u[1],v[0]+1j*v[1])
+                    corr=(a-z+(l-c)*ep[:,None])/DT**2 if N==M else (a*en[:,None]-c*ep[:,None]-z+l*ef[:,None])/DT**2
                     T[:,j]=np.where(sign[:,None]<0,np.conj(corr),corr)
                     A+=corr
                     X[:,j]=np.where(sign[:,None]<0,np.conj(A),A)
@@ -104,14 +114,14 @@ def do(folder,name,b):
             else:X,T=fft_cache[(N,k)]
             ix=np.arange(0 if inner==0 else 40,len(x) if inner==0 else len(x)-40)
             idsobs=np.flatnonzero((IP>=ix[0])&(IP<=ix[-1]))
-            Train=np.array([RADS.index(p) for p in (58.0125,59.5125,60.0125,61.5125)])
+            Train=np.array([RADS.index(p) for p in (58.0125,59.5125,60.0125,60.5875,61.5125)])
             Held=np.array([i for i in idsobs if i not in Train and i not in PR])
             obs=fft(measured[k],n=N,axis=0,workers=1)[uidx]
             obs=np.where(sign[:,None]<0,np.conj(obs),obs)
             P,PE,PT=particular(nu,X,T,ix);U=wave(nu[propag])
             mesh=np.zeros((len(omega),len(x)),complex)
             mesh[:,ix]=P
-            A,B=fit(U,obs[propag]-mesh[propag][:,IP],IP[Train])
+            A,B=fit(U,obs[propag][:,Train]-mesh[propag][:,IP[Train]],IP[Train])
             hi=U[:,port]*A[:,None];ho=U[:,port].conj()*B[:,None]
             residual=obs[propag][:,Held]-(U[:,IP[Held]]*A[:,None]+U[:,IP[Held]].conj()*B[:,None]+mesh[propag][:,IP[Held]])
             # Report both signed extraction conventions. A source outside port but inside
