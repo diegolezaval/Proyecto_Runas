@@ -1,0 +1,133 @@
+{
+  "nota": "Puerta para el estimando causal de prefijo y un control de extensión en vacío, no cierre de cola o de respuesta donante.",
+  "ramas": [
+    {
+      "U_EQ_momento": [
+        3.337576808153419e-09,
+        4.350486031577052e-09,
+        1.6929799204844454e-06
+      ],
+      "U_centroide": 5.0085641090014916e-06,
+      "acepta_prefijo_causal": true,
+      "centroide": -8.702460414757402e-08,
+      "comprobaciones": [
+        {
+          "Phi": {
+            "r62_desde_cara_menos_desde_r60_qmax": 2.414163131101193e-11,
+            "r62_desde_cara_menos_desde_r60_vmax": 7.635386953159914e-11,
+            "velocidad_guardada_menos_centrada_ambas_caras_max": 1.4570750474357272e-17
+          },
+          "chi": {
+            "r62_desde_cara_menos_desde_r60_qmax": 9.729538409270712e-20,
+            "r62_desde_cara_menos_desde_r60_vmax": 1.275630108011327e-17,
+            "velocidad_guardada_menos_centrada_ambas_caras_max": 4.120393426279769e-22
+          }
+        },
+        {
+          "Phi": {
+            "r62_desde_cara_menos_desde_r60_qmax": 1.3488210473970717e-13,
+            "r62_desde_cara_menos_desde_r60_vmax": 2.2190308290504743e-13,
+            "velocidad_guardada_menos_centrada_ambas_caras_max": 1.4244885874404905e-17
+          },
+          "chi": {
+            "r62_desde_cara_menos_desde_r60_qmax": 3.5072769730078117e-22,
+            "r62_desde_cara_menos_desde_r60_vmax": 2.0529339074437863e-20,
+            "velocidad_guardada_menos_centrada_ambas_caras_max": 4.106564000413648e-22
+          }
+        }
+      ],
+      "contraste": [
+        3.0655872285123564e-10,
+        1.0228718150262495e-09,
+        -2.9415797785165325e-08
+      ],
+      "cotas_componentes": {
+        "chi_entera_L1": [
+          4.351027530322616e-11,
+          0.0,
+          2.842360688448881e-09
+        ],
+        "contorno": [
+          1.354472090042691e-14,
+          5.134781488891349e-16,
+          8.364491205168863e-13
+        ],
+        "reconstruccion_y_modelo_collar": [
+          1.905298812929256e-11,
+          5.0485518098903087e-11,
+          1.3672334687609982e-10
+        ]
+      },
+      "estimando": "entrada causal firmada del puerto FV–Verlet y sus cotas finitas",
+      "reserva_control": [
+        3.275e-09,
+        4.3e-09,
+        1.69e-06
+      ]
+    },
+    {
+      "U_EQ_momento": [
+        3.3159250051091177e-09,
+        4.350467903200144e-09,
+        1.6902426042554682e-06
+      ],
+      "U_centroide": 5.000465947761904e-06,
+      "acepta_prefijo_causal": true,
+      "centroide": -8.70246927713758e-08,
+      "comprobaciones": [
+        {
+          "Phi": {
+            "r62_desde_cara_menos_desde_r60_qmax": 2.4141604543758532e-11,
+            "r62_desde_cara_menos_desde_r60_vmax": 7.638863373376196e-11,
+            "velocidad_guardada_menos_centrada_ambas_caras_max": 1.4280428475798776e-17
+          },
+          "chi": {
+            "r62_desde_cara_menos_desde_r60_qmax": 8.392713211959788e-20,
+            "r62_desde_cara_menos_desde_r60_vmax": 1.2942489939690842e-17,
+            "velocidad_guardada_menos_centrada_ambas_caras_max": 4.107210235267205e-22
+          }
+        },
+        {
+          "Phi": {
+            "r62_desde_cara_menos_desde_r60_qmax": 1.3484387353891172e-13,
+            "r62_desde_cara_menos_desde_r60_vmax": 2.2181567782380247e-13,
+            "velocidad_guardada_menos_centrada_ambas_caras_max": 1.4194459146681748e-17
+          },
+          "chi": {
+            "r62_desde_cara_menos_desde_r60_qmax": 3.6910931873583376e-22,
+            "r62_desde_cara_menos_desde_r60_vmax": 2.460611909967956e-20,
+            "velocidad_guardada_menos_centrada_ambas_caras_max": 4.1028158382630173e-22
+          }
+        }
+      ],
+      "contraste": [
+        3.0657670846423457e-10,
+        1.0228658892108555e-09,
+        -2.9415827741471808e-08
+      ],
+      "cotas_componentes": {
+        "chi_entera_L1": [
+          2.1892919721650858e-11,
+          0.0,
+          1.0834260753465971e-10
+        ],
+        "contorno": [
+          5.662137425588298e-15,
+          4.621303340002214e-15,
+          8.143281472533992e-13
+        ],
+        "reconstruccion_y_modelo_collar": [
+          1.9026423250041178e-11,
+          5.0463281896803804e-11,
+          1.3344731978640774e-10
+        ]
+      },
+      "estimando": "entrada causal firmada del puerto FV–Verlet y sus cotas finitas",
+      "reserva_control": [
+        3.275e-09,
+        4.3e-09,
+        1.69e-06
+      ]
+    }
+  ]
+}
