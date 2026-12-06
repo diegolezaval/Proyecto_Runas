@@ -1,0 +1,46 @@
+{
+  "coste_segundos": {
+    "fuerza": 0.514,
+    "lectura_flujo_archivo": 37.178,
+    "polos_y_resolventes_lectura_aprox": 16.2,
+    "reproduccion_limpia": 44.157
+  },
+  "dictamen": "indeterminado; no se certifica el término de los polos y el continuo después de tau900",
+  "entradas_locales": {
+    "adelantada.npy": {
+      "bytes": 986112128,
+      "sha256": "f4e78096ad7f990593ae2d3407779850f0dd8380afea5c96a462b2666f8614b0"
+    },
+    "adelantada_s900.npz": {
+      "bytes": 1966908,
+      "sha256": "f76f83766884ac68caab75fe58d262dc9c43bcb638e56a2adc2e65112199d1ac"
+    },
+    "original.npy": {
+      "bytes": 691200128,
+      "sha256": "22085f834a7aa6d0f5f5ccee2ea4eee35a9bb741d700828ac6be4c4d2b7870f2"
+    },
+    "original_s900.npz": {
+      "bytes": 1966908,
+      "sha256": "e2ff8881722d55e17d07f46f1efc1e764dc2b147295412be0ef4e5165a4e2d52"
+    }
+  },
+  "fuente_commit": "4a4af68dc3c2056441fa28668fb0e1a5a9fbb2f9",
+  "nuevos_pasos_M2": 0,
+  "nuevos_pasos_donantes": 0,
+  "nuevos_pasos_lineales": 0,
+  "reproduccion_limpia": "cmp exacto de POLOS.json, FLUJO.json y FUERZA.json; sin evolución",
+  "sha256_publicacion": {
+    "CONTINUAR_RESERVA.md": "10f0024b3f213a8dabbe28cfb6bf6cc9e2a1195581516ea8d916346ccd4a0990",
+    "FLUJO.json": "a78060e61fb2b2a5794effb6d6c410ec08110e0eeeace35cc12c992bc3da8d6b",
+    "FUERZA.json": "bb544a47e3d8dc035378b213192ad0c566d370863ad25ad4324f68029c56c3fa",
+    "INFORME.md": "8c7ac7b8747f2d48a34ff5b0c40b02575cedfd14465e29e58564191f338f2ef6",
+    "METODO.md": "a6d5aa55c8a3519112257d9a829dee186596cea7c38183efb81003c4c6d4336f",
+    "POLOS.json": "405d9d0de2f1b5c56f86ab21dadcbbe0a1b46e8d762fe6868ea50b73e84e502f",
+    "PROTOCOLO.md": "4204bc0df36b4270bc61ab8df9e24b35bd506d43106594e76294d67340fef9de",
+    "comparar_flujo.py": "a29dfd7cb170ce85e73ded241f3827a7e755b8091a48db8c4db9ae29fbb368f6",
+    "fuente_modal.py": "43026073319dce3e6d427006c9ccd96f83298927d9431c860404bd8546141513",
+    "polos.py": "a5e5dea198e8ee3ddbf81d93c9a0899d9987e83616fc52c2aefdfd91f707830d",
+    "verificar.sh": "dece50174e970b22215fed336bf81b7a31faf53c1a2962b831e68d08251012a7"
+  },
+  "trabajadores_calculo": 1
+}
