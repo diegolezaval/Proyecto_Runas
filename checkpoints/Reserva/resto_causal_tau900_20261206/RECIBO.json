@@ -1,0 +1,61 @@
+{
+  "coste_continuacion_lineal_R1024_segundos": {
+    "adelantada": 42.36732083100287,
+    "original": 41.35431319100098
+  },
+  "coste_lectura_segundos": 65.451,
+  "coste_reproduccion_limpia_segundos": 65.982,
+  "dictamen": "indeterminado; no se acredita el resto del primer momento ni el presupuesto completo",
+  "entradas_locales": {
+    "adelantada.npy": {
+      "bytes": 986112128,
+      "sha256": "f4e78096ad7f990593ae2d3407779850f0dd8380afea5c96a462b2666f8614b0"
+    },
+    "adelantada_libre.npy": {
+      "bytes": 28800128,
+      "sha256": "865648162eb7008130076cbb32637c6096c9186ba325eb6826048139ad30a3d8"
+    },
+    "adelantada_s600.npz": {
+      "bytes": 1966908,
+      "sha256": "171991a8447c6c595dfd1f8ea6c6fb60fd43264d7fd600eb94f747412155b700"
+    },
+    "adelantada_s900.npz": {
+      "bytes": 1966908,
+      "sha256": "f76f83766884ac68caab75fe58d262dc9c43bcb638e56a2adc2e65112199d1ac"
+    },
+    "original.npy": {
+      "bytes": 691200128,
+      "sha256": "22085f834a7aa6d0f5f5ccee2ea4eee35a9bb741d700828ac6be4c4d2b7870f2"
+    },
+    "original_libre.npy": {
+      "bytes": 28800128,
+      "sha256": "16130f38fd2ed575502c0b05719564a65be91df66197a9af9b87dc85702fdecf"
+    },
+    "original_s600.npz": {
+      "bytes": 1966908,
+      "sha256": "243879fddc80a05a7aad38dbd185cd3e76b035859fe69cef71d775a520dd5f08"
+    },
+    "original_s900.npz": {
+      "bytes": 1966908,
+      "sha256": "e2ff8881722d55e17d07f46f1efc1e764dc2b147295412be0ef4e5165a4e2d52"
+    }
+  },
+  "fuente_commit": "6f936052d49218818541a791beab2e41b0fe3459",
+  "nuevos_pasos_M2": 0,
+  "nuevos_pasos_donantes": 0,
+  "pasos_lineales_seriales": 600000,
+  "resultado_reproduccion_limpia": "CONTRASTE.json y UMBRALES.json idénticos byte a byte; verificación sin reintegración",
+  "sha256_publicacion": {
+    "CONTINUAR_RESERVA.md": "8058814c26cb60edd056ad5f32e6844dedd69093499c2a7c7d8a327fa83f393c",
+    "CONTRASTE.json": "38064e3ec634c94e73a5dbadfd40e416908167c765376d3b4f0139ab4fd0f9a0",
+    "INFORME.md": "2cde4b6a65436ae9e615e86e5ded7c9ee6ee31dd17f6ed77fcd053eb5d39a518",
+    "METODO.md": "fd5466222e10f78219680773359ad643d26b8f24db18ce286304f1783e67d7e3",
+    "PROTOCOLO.md": "736e86485c5f10da85179c6392c699123dbc10e0bf376ac8b9e7f1f926c57ebd",
+    "UMBRALES.json": "ed51316ee81a716baec0a8434e5bca8f1370ab4e4a54e14d3f324619ffa3626a",
+    "cotejar.py": "6258f31513347214e5106c8721b0989d17db2fe94fd0d82c55b25b7b078a51a6",
+    "libre.c": "1d395675721209417ebbc185510f6248ffe177c50992bd41d7b1594f3a855804",
+    "libre.py": "60e46097dc508824dfd5872a0abfd5a4769b8ad0c0c02c4b9e16c66c788366d2",
+    "umbrales.py": "1c5af35091dfb10acbef8bb57da9bf8d5d0b9590fca7ccd63b0f6d27ee73cb80",
+    "verificar.sh": "347ac39f33243702bb73c6b39081d3d06c0a5694fc90d23a44491c5f7efef897"
+  }
+}

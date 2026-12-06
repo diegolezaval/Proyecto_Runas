@@ -1,0 +1,462 @@
+{
+  "nota": "Los momentos de estado y las normas instant\u00e1neas de fuente no son cotas del espectro causal ni de las fuentes futuras.",
+  "retomas": {
+    "adelantada": {
+      "600": {
+        "Phi": {
+          "campo_ext_normas_max_L1_L2": [
+            2.185821773705099e-05,
+            86.10137272963942,
+            0.036234952711655465
+          ],
+          "fuente_ext_normas_max_L1_L2": [
+            1.3012198687989688e-13,
+            6.706512733111366e-08,
+            4.982970710587522e-11
+          ],
+          "momentos_fv_estado_no_direccionales": {
+            "-1": {
+              "cota_abs_proyeccion_regular_en_banda": 3.0538280720873456,
+              "cota_cambio_proyeccion_regular_para_k_hasta_1_sobre_1024": 3.0538268562041044,
+              "momento_absoluto": 93.43826622218864,
+              "momento_absoluto_r2": 18904643.83486884,
+              "momento_con_signo": [
+                1.206271985970992e-06,
+                -1.5257769075992037e-07
+              ]
+            },
+            "1": {
+              "cota_abs_proyeccion_regular_en_banda": 5.824607249180216,
+              "cota_cambio_proyeccion_regular_para_k_hasta_1_sobre_1024": 5.824588008050806,
+              "momento_absoluto": 179.44191700103218,
+              "momento_absoluto_r2": 36058555.23829856,
+              "momento_con_signo": [
+                5.969910098578954e-06,
+                -1.8291561836747175e-05
+              ]
+            }
+          },
+          "normas_cola_r960": [
+            1.583207796265694e-13,
+            5.263077333157267e-06,
+            7.189690812927202e-10
+          ],
+          "normas_ultima_celda": [
+            3.653736859856371e-15,
+            9.577818116641312e-11,
+            5.915642576235695e-13
+          ],
+          "velocidad_ext_normas_max_L1_L2": [
+            6.994217949486e-05,
+            272.8559715085428,
+            0.11597098846584429
+          ]
+        },
+        "chi": {
+          "campo_ext_normas_max_L1_L2": [
+            2.79210470777696e-10,
+            0.00022852833254932356,
+            1.3077325572650482e-07
+          ],
+          "fuente_ext_normas_max_L1_L2": [
+            6.756853354401651e-07,
+            1.856822523761184,
+            0.0009440542037005866
+          ],
+          "momentos_fv_estado_no_direccionales": {
+            "-1": {
+              "cota_abs_proyeccion_regular_en_banda": 0.00014629118796257942,
+              "cota_cambio_proyeccion_regular_para_k_hasta_1_sobre_1024": 3.2453285992869703e-06,
+              "momento_absoluto": 0.0001871177790952462,
+              "momento_absoluto_r2": 20.111793874029047,
+              "momento_con_signo": [
+                -0.0001102231426406097,
+                -9.117552691051833e-05
+              ]
+            },
+            "1": {
+              "cota_abs_proyeccion_regular_en_banda": 0.00014629118796257942,
+              "cota_cambio_proyeccion_regular_para_k_hasta_1_sobre_1024": 3.2453285992869703e-06,
+              "momento_absoluto": 0.0001871177790952462,
+              "momento_absoluto_r2": 20.111793874029047,
+              "momento_con_signo": [
+                -0.0001102231426406097,
+                9.117552691051833e-05
+              ]
+            }
+          },
+          "normas_cola_r960": [
+            3.545449872083178e-27,
+            7.310290434237486e-20,
+            1.136531357665639e-23
+          ],
+          "normas_ultima_celda": [
+            3.330500997844898e-30,
+            8.730495385457175e-26,
+            5.3923022534855555e-28
+          ],
+          "velocidad_ext_normas_max_L1_L2": [
+            9.350158721990797e-08,
+            0.01825552488267926,
+            3.503302673945311e-05
+          ]
+        },
+        "energia_cuadratica_tras_radios": {
+          "1000": 6.005796345611575e-17,
+          "1012": 1.790944623723151e-17,
+          "900": 4.2292178868885534e-16,
+          "950": 1.4898985537607362e-16,
+          "960": 1.318709870471817e-16
+        }
+      },
+      "900": {
+        "Phi": {
+          "campo_ext_normas_max_L1_L2": [
+            1.3088823829568643e-05,
+            146.83420951009802,
+            0.03623495323431173
+          ],
+          "fuente_ext_normas_max_L1_L2": [
+            1.2196730521769741e-14,
+            3.019509977978902e-08,
+            1.0397973885659187e-11
+          ],
+          "momentos_fv_estado_no_direccionales": {
+            "-1": {
+              "cota_abs_proyeccion_regular_en_banda": 14.214363043588863,
+              "cota_cambio_proyeccion_regular_para_k_hasta_1_sobre_1024": 14.214362417788257,
+              "momento_absoluto": 158.80764371630687,
+              "momento_absoluto_r2": 85645536.1159434,
+              "momento_con_signo": [
+                3.229343557361587e-07,
+                5.360408561911007e-07
+              ]
+            },
+            "1": {
+              "cota_abs_proyeccion_regular_en_banda": 27.134033609036113,
+              "cota_cambio_proyeccion_regular_para_k_hasta_1_sobre_1024": 27.134014614474836,
+              "momento_absoluto": 305.50007934970284,
+              "momento_absoluto_r2": 163502894.50009808,
+              "momento_con_signo": [
+                -1.8351783344786024e-05,
+                -4.899531212586162e-06
+              ]
+            }
+          },
+          "normas_cola_r960": [
+            7.516126087364601e-10,
+            0.01823913990854615,
+            3.26686674872645e-06
+          ],
+          "normas_ultima_celda": [
+            1.0676497659012915e-15,
+            2.7987114732940077e-11,
+            1.7285958606012008e-13
+          ],
+          "velocidad_ext_normas_max_L1_L2": [
+            4.188671061600893e-05,
+            464.2757088640026,
+            0.11597098865636946
+          ]
+        },
+        "chi": {
+          "campo_ext_normas_max_L1_L2": [
+            9.065973431806068e-10,
+            0.0003502794559968205,
+            3.3343777910843694e-07
+          ],
+          "fuente_ext_normas_max_L1_L2": [
+            2.422792621981571e-07,
+            1.8568225773312044,
+            0.000562263128783251
+          ],
+          "momentos_fv_estado_no_direccionales": {
+            "-1": {
+              "cota_abs_proyeccion_regular_en_banda": 5.472067896325582e-05,
+              "cota_cambio_proyeccion_regular_para_k_hasta_1_sobre_1024": 8.522703237809452e-06,
+              "momento_absoluto": 0.00018874003073828194,
+              "momento_absoluto_r2": 51.41245559832022,
+              "momento_con_signo": [
+                -1.1517616650003926e-05,
+                4.473921621835237e-05
+              ]
+            },
+            "1": {
+              "cota_abs_proyeccion_regular_en_banda": 5.472067896325582e-05,
+              "cota_cambio_proyeccion_regular_para_k_hasta_1_sobre_1024": 8.522703237809452e-06,
+              "momento_absoluto": 0.00018874003073828194,
+              "momento_absoluto_r2": 51.41245559832022,
+              "momento_con_signo": [
+                -1.1517616650003926e-05,
+                -4.473921621835237e-05
+              ]
+            }
+          },
+          "normas_cola_r960": [
+            7.989198585664886e-20,
+            1.509307795249332e-12,
+            2.9851689039349943e-16
+          ],
+          "normas_ultima_celda": [
+            3.409950522011163e-31,
+            8.938762461359322e-27,
+            5.520936308385201e-29
+          ],
+          "velocidad_ext_normas_max_L1_L2": [
+            3.3400270498239015e-08,
+            0.008982885100202025,
+            1.5214969742659304e-05
+          ]
+        },
+        "energia_cuadratica_tras_radios": {
+          "1000": 7.648758145487613e-13,
+          "1012": 3.9829610944915e-15,
+          "900": 2.8903250698651626e-09,
+          "950": 2.8853853988390846e-09,
+          "960": 2.770685033932325e-09
+        }
+      }
+    },
+    "original": {
+      "600": {
+        "Phi": {
+          "campo_ext_normas_max_L1_L2": [
+            2.186080215166978e-05,
+            84.79129364062936,
+            0.03623155039144675
+          ],
+          "fuente_ext_normas_max_L1_L2": [
+            2.0893636134717577e-14,
+            4.700065838821626e-08,
+            2.641166152226181e-11
+          ],
+          "momentos_fv_estado_no_direccionales": {
+            "-1": {
+              "cota_abs_proyeccion_regular_en_banda": 3.053454190517196,
+              "cota_cambio_proyeccion_regular_para_k_hasta_1_sobre_1024": 3.05345325834037,
+              "momento_absoluto": 93.37846877747818,
+              "momento_absoluto_r2": 18902314.963625714,
+              "momento_con_signo": [
+                9.157199280652838e-07,
+                -1.7438649136211642e-07
+              ]
+            },
+            "1": {
+              "cota_abs_proyeccion_regular_en_banda": 5.818254784881546,
+              "cota_cambio_proyeccion_regular_para_k_hasta_1_sobre_1024": 5.818253012022825,
+              "momento_absoluto": 178.0709273979732,
+              "momento_absoluto_r2": 36018800.53469364,
+              "momento_con_signo": [
+                1.7133423908256483e-06,
+                -4.5550619948598617e-07
+              ]
+            }
+          },
+          "normas_cola_r960": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "normas_ultima_celda": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "velocidad_ext_normas_max_L1_L2": [
+            6.994367371557767e-05,
+            271.4273666577311,
+            0.1159709885795194
+          ]
+        },
+        "chi": {
+          "campo_ext_normas_max_L1_L2": [
+            2.79161199060725e-10,
+            0.00022844385114485235,
+            1.3080183197122805e-07
+          ],
+          "fuente_ext_normas_max_L1_L2": [
+            6.758451247069698e-07,
+            1.8564738433998538,
+            0.0009442777993694979
+          ],
+          "momentos_fv_estado_no_direccionales": {
+            "-1": {
+              "cota_abs_proyeccion_regular_en_banda": 0.00014625549419678438,
+              "cota_cambio_proyeccion_regular_para_k_hasta_1_sobre_1024": 3.245590764478645e-06,
+              "momento_absoluto": 0.00018707498019933375,
+              "momento_absoluto_r2": 20.11338785645907,
+              "momento_con_signo": [
+                -0.00011018092889494277,
+                -9.117014526458198e-05
+              ]
+            },
+            "1": {
+              "cota_abs_proyeccion_regular_en_banda": 0.00014625549419678438,
+              "cota_cambio_proyeccion_regular_para_k_hasta_1_sobre_1024": 3.245590764478645e-06,
+              "momento_absoluto": 0.00018707498019933375,
+              "momento_absoluto_r2": 20.11338785645907,
+              "momento_con_signo": [
+                -0.00011018092889494277,
+                9.117014526458198e-05
+              ]
+            }
+          },
+          "normas_cola_r960": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "normas_ultima_celda": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "velocidad_ext_normas_max_L1_L2": [
+            9.352752202523423e-08,
+            0.018252434135129204,
+            3.504228784518182e-05
+          ]
+        },
+        "energia_cuadratica_tras_radios": {
+          "1000": 0.0,
+          "1012": 0.0,
+          "900": 0.0,
+          "950": 0.0,
+          "960": 0.0
+        }
+      },
+      "900": {
+        "Phi": {
+          "campo_ext_normas_max_L1_L2": [
+            1.3090219809451143e-05,
+            144.19513156857306,
+            0.03623155039107256
+          ],
+          "fuente_ext_normas_max_L1_L2": [
+            4.48597775548486e-15,
+            2.7946512221621196e-08,
+            9.400857851308363e-12
+          ],
+          "momentos_fv_estado_no_direccionales": {
+            "-1": {
+              "cota_abs_proyeccion_regular_en_banda": 14.212571568845636,
+              "cota_cambio_proyeccion_regular_para_k_hasta_1_sobre_1024": 14.212570743062019,
+              "momento_absoluto": 158.69156217802043,
+              "momento_absoluto_r2": 85634441.89249142,
+              "momento_con_signo": [
+                1.9689473818472263e-07,
+                8.019669852385946e-07
+              ]
+            },
+            "1": {
+              "cota_abs_proyeccion_regular_en_banda": 27.098585819575995,
+              "cota_cambio_proyeccion_regular_para_k_hasta_1_sobre_1024": 27.098584112562776,
+              "momento_absoluto": 302.7453073133581,
+              "momento_absoluto_r2": 163281372.23476014,
+              "momento_con_signo": [
+                -5.242469118455854e-07,
+                -1.6245181757738974e-06
+              ]
+            }
+          },
+          "normas_cola_r960": [
+            7.510657302068021e-10,
+            0.018222011966638554,
+            3.2659448301500664e-06
+          ],
+          "normas_ultima_celda": [
+            1.1649246367032592e-14,
+            3.05370548506793e-10,
+            1.88609033526804e-12
+          ],
+          "velocidad_ext_normas_max_L1_L2": [
+            4.188710221465937e-05,
+            461.40548577602976,
+            0.11597098858014014
+          ]
+        },
+        "chi": {
+          "campo_ext_normas_max_L1_L2": [
+            9.068611070009554e-10,
+            0.00035019957972631506,
+            3.335255302813742e-07
+          ],
+          "fuente_ext_normas_max_L1_L2": [
+            2.423309452243073e-07,
+            1.856473843365574,
+            0.0005623885155192471
+          ],
+          "momentos_fv_estado_no_direccionales": {
+            "-1": {
+              "cota_abs_proyeccion_regular_en_banda": 5.47376563035951e-05,
+              "cota_cambio_proyeccion_regular_para_k_hasta_1_sobre_1024": 8.523893118296703e-06,
+              "momento_absoluto": 0.0001886902615806553,
+              "momento_absoluto_r2": 51.41950706829083,
+              "momento_con_signo": [
+                -1.1520122887000741e-05,
+                4.475487321415673e-05
+              ]
+            },
+            "1": {
+              "cota_abs_proyeccion_regular_en_banda": 5.47376563035951e-05,
+              "cota_cambio_proyeccion_regular_para_k_hasta_1_sobre_1024": 8.523893118296703e-06,
+              "momento_absoluto": 0.0001886902615806553,
+              "momento_absoluto_r2": 51.41950706829083,
+              "momento_con_signo": [
+                -1.1520122887000741e-05,
+                -4.475487321415673e-05
+              ]
+            }
+          },
+          "normas_cola_r960": [
+            7.977573251291967e-20,
+            1.5084561000891713e-12,
+            2.983594141316458e-16
+          ],
+          "normas_ultima_celda": [
+            3.3763717470566886e-29,
+            8.850739866566815e-25,
+            5.4665700421767654e-27
+          ],
+          "velocidad_ext_normas_max_L1_L2": [
+            3.3409528946528244e-08,
+            0.008980536222655766,
+            1.5218986256207917e-05
+          ]
+        },
+        "energia_cuadratica_tras_radios": {
+          "1000": 7.585302066934486e-13,
+          "1012": 2.6745390150635736e-15,
+          "900": 2.888683117742727e-09,
+          "950": 2.8837223794299583e-09,
+          "960": 2.7686113276346526e-09
+        }
+      }
+    }
+  },
+  "sturm_R1024_umbral_superior_desplazamiento": {
+    "0.001": {
+      "eigenvalores_por_encima": 2,
+      "pivote_min_abs": 1.2259326377895832
+    },
+    "0.1": {
+      "eigenvalores_por_encima": 1,
+      "pivote_min_abs": 12.660105818809825
+    },
+    "1e-05": {
+      "eigenvalores_por_encima": 2,
+      "pivote_min_abs": 0.07982028060177981
+    },
+    "1e-07": {
+      "eigenvalores_por_encima": 3,
+      "pivote_min_abs": 0.10889509158528199
+    }
+  },
+  "theta": [
+    1.0,
+    10000.0,
+    99.0,
+    1414.213562373095,
+    100.0
+  ]
+}
