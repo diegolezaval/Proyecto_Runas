@@ -1,0 +1,595 @@
+{
+  "acumulados": {
+    "105": {
+      "diferencia_EQ_momento": [
+        -3.9752061364861646e-08,
+        -3.516063927511137e-08,
+        -2.0687813755999156e-06
+      ],
+      "diferencia_centroide": -6.120347404220644e-06,
+      "efecto_doble_radio_complejo": [
+        5.229150445984487e-14,
+        1.634803403760543e-14,
+        1.9333722092767158e-13
+      ]
+    },
+    "125": {
+      "diferencia_EQ_momento": [
+        -3.923076308254281e-09,
+        -2.784181676873665e-09,
+        -3.344750664894956e-07
+      ],
+      "diferencia_centroide": -9.895213733629675e-07,
+      "efecto_doble_radio_complejo": [
+        5.240252676230739e-14,
+        1.6361911825413245e-14,
+        1.9322353089494169e-13
+      ]
+    },
+    "156": {
+      "diferencia_EQ_momento": [
+        6.91335877434085e-11,
+        7.976856952751632e-10,
+        -5.594870877660773e-08
+      ],
+      "diferencia_centroide": -1.6552038713524653e-07,
+      "efecto_doble_radio_complejo": [
+        5.234701561107613e-14,
+        1.637578961322106e-14,
+        1.9341282273426475e-13
+      ]
+    },
+    "240": {
+      "diferencia_EQ_momento": [
+        3.0647256954452473e-10,
+        1.0228282526503207e-09,
+        -2.9415695395407433e-08
+      ],
+      "diferencia_centroide": -8.702430123456021e-08,
+      "efecto_doble_radio_complejo": [
+        5.2235993308613615e-14,
+        1.6361911825413245e-14,
+        1.935092471385654e-13
+      ]
+    },
+    "300": {
+      "diferencia_EQ_momento": [
+        3.336475540294259e-10,
+        1.0492961222130504e-09,
+        -2.391359583423396e-08
+      ],
+      "diferencia_centroide": -7.074672005320474e-08,
+      "efecto_doble_radio_complejo": [
+        5.229150445984487e-14,
+        1.6361911825413245e-14,
+        1.9337743469365393e-13
+      ]
+    },
+    "540": {
+      "diferencia_EQ_momento": [
+        3.497557798937123e-10,
+        1.064939941786136e-09,
+        -1.9231895260206506e-08
+      ],
+      "diferencia_centroide": -5.689623256286421e-08,
+      "efecto_doble_radio_complejo": [
+        5.229150445984487e-14,
+        1.6334156249797616e-14,
+        1.9315734973584831e-13
+      ]
+    },
+    "600": {
+      "diferencia_EQ_momento": [
+        3.5000308207244757e-10,
+        1.0651783760584621e-09,
+        -1.91073936611602e-08
+      ],
+      "diferencia_centroide": -5.652790318924788e-08,
+      "efecto_doble_radio_complejo": [
+        5.234701561107613e-14,
+        1.634803403760543e-14,
+        1.9347237933470443e-13
+      ]
+    },
+    "700": {
+      "diferencia_EQ_momento": [
+        3.5028169254047725e-10,
+        1.0654486043426559e-09,
+        -1.894425677265251e-08
+      ],
+      "diferencia_centroide": -5.604527398273979e-08,
+      "efecto_doble_radio_complejo": [
+        5.234701561107613e-14,
+        1.6334156249797616e-14,
+        1.927808257600885e-13
+      ]
+    },
+    "800": {
+      "diferencia_EQ_momento": [
+        3.504185275282623e-10,
+        1.0655815119164913e-09,
+        -1.8852021121314857e-08
+      ],
+      "diferencia_centroide": -5.577240118478811e-08,
+      "efecto_doble_radio_complejo": [
+        5.229150445984487e-14,
+        1.634803403760543e-14,
+        1.9000393204044726e-13
+      ]
+    },
+    "900": {
+      "diferencia_EQ_momento": [
+        3.504515566632449e-10,
+        1.0656134030728737e-09,
+        -1.8826119842393553e-08
+      ],
+      "diferencia_centroide": -5.5695774041734477e-08,
+      "efecto_doble_radio_complejo": [
+        5.2458037913538647e-14,
+        1.6361911825413245e-14,
+        1.6544196835481312e-13
+      ]
+    }
+  },
+  "cola_tramos": {
+    "240.000_300": {
+      "adelantada": {
+        "L1": [
+          2.7175355384134777e-11,
+          2.6468211722358406e-11,
+          5.502175861608038e-09
+        ],
+        "firmado": [
+          2.7175355384134777e-11,
+          2.6468211722358406e-11,
+          5.502175861608038e-09
+        ]
+      },
+      "diferencia_firmada": [
+        2.7174982218278716e-11,
+        2.6467858253539677e-11,
+        5.502099636923497e-09
+      ],
+      "original": {
+        "L1": [
+          3.731658560619211e-16,
+          3.5346881872863195e-16,
+          7.622468454138122e-14
+        ],
+        "firmado": [
+          3.731658560619211e-16,
+          3.5346881872863195e-16,
+          7.622468454138122e-14
+        ]
+      },
+      "sensibilidad_doble_radio_complejo": [
+        2.595345415000526e-22,
+        1.8243918612085382e-20,
+        8.648498008036409e-18
+      ]
+    },
+    "300.000_540": {
+      "adelantada": {
+        "L1": [
+          1.610851437636197e-11,
+          1.56439552657052e-11,
+          4.681768564236603e-09
+        ],
+        "firmado": [
+          1.610851437636197e-11,
+          1.56439552657052e-11,
+          4.681768564236603e-09
+        ]
+      },
+      "diferencia_firmada": [
+        1.610830511827407e-11,
+        1.5643813165767474e-11,
+        4.681700881301382e-09
+      ],
+      "original": {
+        "L1": [
+          2.0998346461930897e-16,
+          1.5000754164327703e-16,
+          6.7910194780801e-14
+        ],
+        "firmado": [
+          2.0925808790075662e-16,
+          1.4209993772642045e-16,
+          6.768293522134561e-14
+        ]
+      },
+      "sensibilidad_doble_radio_complejo": [
+        3.138048563583682e-19,
+        3.727979029624106e-19,
+        1.3805590858578506e-16
+      ]
+    },
+    "540.000_600": {
+      "adelantada": {
+        "L1": [
+          2.473168637587509e-13,
+          2.3846943751384474e-13,
+          1.245204655608972e-10
+        ],
+        "firmado": [
+          2.473168637587509e-13,
+          2.3846943751384474e-13,
+          1.245204655608972e-10
+        ]
+      },
+      "diferencia_firmada": [
+        2.4727939520561517e-13,
+        2.384323687542442e-13,
+        1.2450150384863104e-10
+      ],
+      "original": {
+        "L1": [
+          3.7468553135710984e-17,
+          3.706875960056776e-17,
+          1.896171226614551e-14
+        ],
+        "firmado": [
+          3.7468553135710984e-17,
+          3.706875960056776e-17,
+          1.896171226614551e-14
+        ]
+      },
+      "sensibilidad_doble_radio_complejo": [
+        3.830853223324658e-19,
+        4.381396881773632e-19,
+        1.661308429255696e-16
+      ]
+    },
+    "600.000_700": {
+      "adelantada": {
+        "L1": [
+          2.7865887077246493e-13,
+          2.702902977873682e-13,
+          1.6316492059516897e-10
+        ],
+        "firmado": [
+          2.7865887077246493e-13,
+          2.702902977873682e-13,
+          1.6316492059516897e-10
+        ]
+      },
+      "diferencia_firmada": [
+        2.7861063611858897e-13,
+        2.7024310435247554e-13,
+        1.6313677357884386e-10
+      ],
+      "original": {
+        "L1": [
+          4.823465387595302e-17,
+          4.719343489267748e-17,
+          2.8147016325110913e-14
+        ],
+        "firmado": [
+          4.823465387595302e-17,
+          4.719343489267748e-17,
+          2.8147016325110913e-14
+        ]
+      },
+      "sensibilidad_doble_radio_complejo": [
+        4.873315874687259e-19,
+        3.0377229994376993e-19,
+        3.74197673044589e-16
+      ]
+    },
+    "600.000_900": {
+      "adelantada": {
+        "L1": [
+          4.4857620586800343e-13,
+          4.3511740032923513e-13,
+          2.8133821769868987e-10
+        ],
+        "firmado": [
+          4.4857620586800343e-13,
+          4.3511740032923513e-13,
+          2.8133821769868987e-10
+        ]
+      },
+      "diferencia_firmada": [
+        4.484775656266362e-13,
+        4.350260910437061e-13,
+        2.812737487703815e-10
+      ],
+      "original": {
+        "L1": [
+          9.958658907773777e-17,
+          9.278987909749993e-17,
+          6.525071214547293e-14
+        ],
+        "firmado": [
+          9.864024136722714e-17,
+          9.130928552901619e-17,
+          6.446892830835858e-14
+        ]
+      },
+      "sensibilidad_doble_radio_complejo": [
+        3.487652999602533e-17,
+        1.3423147171293991e-17,
+        2.7898090352005958e-14
+      ]
+    },
+    "700.000_800": {
+      "adelantada": {
+        "L1": [
+          1.3684450948742228e-13,
+          1.329153670312583e-13,
+          9.225724739509735e-11
+        ],
+        "firmado": [
+          1.3684450948742228e-13,
+          1.329153670312583e-13,
+          9.225724739509735e-11
+        ]
+      },
+      "diferencia_firmada": [
+        1.3681310978828946e-13,
+        1.3288679090318398e-13,
+        9.223579831012431e-11
+      ],
+      "original": {
+        "L1": [
+          3.1399699132823456e-17,
+          2.85761280743126e-17,
+          2.1449084973044295e-14
+        ],
+        "firmado": [
+          3.1399699132823456e-17,
+          2.85761280743126e-17,
+          2.1449084973044295e-14
+        ]
+      },
+      "sensibilidad_doble_radio_complejo": [
+        3.675239961259866e-18,
+        1.4859219251972145e-18,
+        2.590971472326157e-15
+      ]
+    },
+    "800.000_900": {
+      "adelantada": {
+        "L1": [
+          3.307282560811622e-14,
+          3.1911735510608683e-14,
+          2.5916049708423526e-11
+        ],
+        "firmado": [
+          3.307282560811622e-14,
+          3.1911735510608683e-14,
+          2.5916049708423526e-11
+        ]
+      },
+      "diferencia_firmada": [
+        3.3053819719757765e-14,
+        3.1896195788046654e-14,
+        2.5901176881413323e-11
+      ],
+      "original": {
+        "L1": [
+          1.9952236068961288e-17,
+          1.7020316130509866e-17,
+          1.5654610847317727e-14
+        ],
+        "firmado": [
+          1.9005888358450656e-17,
+          1.5539722562026117e-17,
+          1.4872827010203376e-14
+        ]
+      },
+      "sensibilidad_doble_radio_complejo": [
+        3.0713958447321984e-17,
+        1.1633452946052037e-17,
+        2.493292120669338e-14
+      ]
+    }
+  },
+  "cotejo_prefijo": {
+    "adelantada": {
+      "eq_exacto": false,
+      "max_campo_y_velocidad": 1.6177933304654295e-15,
+      "rows": 624000
+    },
+    "original": {
+      "eq_exacto": true,
+      "max_campo_y_velocidad": 0.0,
+      "rows": 240000
+    }
+  },
+  "modelo_guarda": {
+    "adelantada": {
+      "600": {
+        "E_Q_momento_abs": [
+          1.2386447679633387e-47,
+          3.700992999472185e-48,
+          6.648931706463468e-45
+        ],
+        "alpha": 0.0002,
+        "distancia_celdas": 38559,
+        "mu_discreto": 0.004999979200233955,
+        "δq_v_max_Phi_Chi": [
+          3.114776235550571e-54,
+          1.299463257148475e-53,
+          9.810356318007702e-74,
+          3.752294670089295e-73
+        ]
+      },
+      "800": {
+        "E_Q_momento_abs": [
+          3.508186937605551e-30,
+          1.0482242877646582e-30,
+          2.5848000153341002e-27
+        ],
+        "alpha": 0.0002,
+        "distancia_celdas": 38559,
+        "mu_discreto": 0.004999979200233955,
+        "δq_v_max_Phi_Chi": [
+          7.331724353426797e-37,
+          3.058745055287969e-36,
+          2.3092133396804873e-56,
+          8.832348821700965e-56
+        ]
+      },
+      "900": {
+        "E_Q_momento_abs": [
+          1.8458045624908992e-21,
+          5.515148443572831e-22,
+          1.5445523580561847e-18
+        ],
+        "alpha": 0.0002,
+        "distancia_celdas": 38559,
+        "mu_discreto": 0.004999979200233955,
+        "δq_v_max_Phi_Chi": [
+          3.55709747862108e-28,
+          1.4839966424575384e-27,
+          1.1203499411889782e-47,
+          4.28514824200798e-47
+        ]
+      }
+    },
+    "original": {
+      "600": {
+        "E_Q_momento_abs": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "alpha": 0.0002,
+        "distancia_celdas": 38559,
+        "mu_discreto": 0.004999979200233955,
+        "δq_v_max_Phi_Chi": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "800": {
+        "E_Q_momento_abs": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "alpha": 0.0002,
+        "distancia_celdas": 38559,
+        "mu_discreto": 0.004999979200233955,
+        "δq_v_max_Phi_Chi": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "900": {
+        "E_Q_momento_abs": [
+          1.1077318528722813e-84,
+          3.2328312385932897e-85,
+          9.26939872300952e-82
+        ],
+        "alpha": 0.0002,
+        "distancia_celdas": 38559,
+        "mu_discreto": 0.004999979200233955,
+        "δq_v_max_Phi_Chi": [
+          2.9773317271160974e-91,
+          1.8024450715368738e-90,
+          3.8361117022253763e-106,
+          2.2548082377388103e-106
+        ]
+      }
+    }
+  },
+  "recibos_vacio": [
+    {
+      "fin": 900,
+      "inicio": 0,
+      "n": 900000,
+      "name": "original",
+      "radio": 1024,
+      "radios": [
+        55.9875,
+        56.0125,
+        57.587500000000006,
+        58.0125,
+        58.9875,
+        59.5125,
+        59.9875,
+        60.0125,
+        60.587500000000006,
+        61.5125,
+        61.9875,
+        62.0125,
+        63.5125,
+        999.9875,
+        1011.4875,
+        1023.9875
+      ],
+      "segundos_tramo": 203.24575537099918,
+      "sha256": {
+        "original.npy": "22085f834a7aa6d0f5f5ccee2ea4eee35a9bb741d700828ac6be4c4d2b7870f2",
+        "original_retoma.npz": "e2ff8881722d55e17d07f46f1efc1e764dc2b147295412be0ef4e5165a4e2d52"
+      }
+    },
+    {
+      "fin": 900,
+      "inicio": -384,
+      "n": 1284000,
+      "name": "adelantada",
+      "radio": 1024,
+      "radios": [
+        55.9875,
+        56.0125,
+        57.587500000000006,
+        58.0125,
+        58.9875,
+        59.5125,
+        59.9875,
+        60.0125,
+        60.587500000000006,
+        61.5125,
+        61.9875,
+        62.0125,
+        63.5125,
+        999.9875,
+        1011.4875,
+        1023.9875
+      ],
+      "segundos_tramo": 293.7041507970007,
+      "sha256": {
+        "adelantada.npy": "f4e78096ad7f990593ae2d3407779850f0dd8380afea5c96a462b2666f8614b0",
+        "adelantada_retoma.npz": "f76f83766884ac68caab75fe58d262dc9c43bcb638e56a2adc2e65112199d1ac"
+      }
+    }
+  ],
+  "reproducibilidad_limpia": {
+    "reevoluciona": false,
+    "segundos": 2.186,
+    "sha256_COLA": "81895321296945fa69000221837dbb4768d1b6419f65cadf1a2ff835b44a5093",
+    "sha256_GUARDA": "bd0e9e26452b71dada80ee1e3f588ac527e323dd48758cadef2f86fd81921228"
+  },
+  "resultado": {
+    "dictamen": "Entre τ600 y τ900 el contraste de entrada fue +4,485×10⁻¹³ E, +4,350×10⁻¹³ Q y +2,813×10⁻¹⁰ E·τ de momento centrado. Al repetir el análisis en el segundo contorno, el cambio de ese contraste fue 3,49×10⁻¹⁷ E, 1,34×10⁻¹⁷ Q y 2,79×10⁻¹⁴ E·τ; esto mide estabilidad numérica, no la cola física sin observar. La entrada adelantada sigue siendo resoluble en τ800…900. Aplicando el presupuesto de prefijo como reserva, quedan aproximadamente 1,63×10⁻⁸ E, 1,46×10⁻⁸ Q y 1,49×10⁻⁵ de centroide frente a las tolerancias, antes del resto no acotado. No se acreditó un decaimiento verificable que controle la banda cercana al umbral de masa y la fuente exterior después de τ900; un par de ventanas decrecientes no acota su primer momento. No se declara ni coincidencia completa ni desacuerdo. Se conserva el resultado del lector y se detiene la extensión en τ900.",
+    "lectura": "En τ300…540, la adelantada tiene 1,61×10⁻¹¹ E y 1,56×10⁻¹¹ Q de entrada absoluta en vacío; la traza entrante de Φ alcanza 3,64×10⁻⁹ en campo y 3,73×10⁻⁹ en velocidad. En τ240…300 la entrada acumulada adicional es 2,72×10⁻¹¹ E y 2,65×10⁻¹¹ Q. Esto caracteriza la perturbación que podría llegar, no su efecto sobre la lectura. Los adjuntos archivados del pulso al tiempo inicial no acotan el transporte de una entrada distribuida en el tiempo sobre la nueva preparación ni su interferencia con ambas donantes. Sigue faltando esa cota y su resto no lineal; no se abrió retención, donantes, receptora ni piloto.",
+    "siguiente": "Usar las retomas de vacío en τ900 para una estimación separada del resto dispersivo: acotar la masa espectral próxima al umbral y el resto de fuerzas exteriores en el problema sin pared, y demostrar un momento sumable antes de extender otra vez por tiempo bruto. Para el segundo control, construir una cota de respuesta de superficie a partir de la traza ya medida, válida para ambas donantes y sus controles de lectura, incluyendo el tramo antes de τ300 y el resto no lineal. No se ha ejecutado ninguno de estos cambios de frente; automatización recurrente en pausa.",
+    "titular": "Calibración y presupuesto del prefijo causal aprobados. La igualdad incidente completa y el efecto de la cola sobre las donantes quedan indeterminados."
+  },
+  "sha256_informe": "33363d0681f45c56920446201e6cd90852a30a3b8aff2668d150fbafb3509b99",
+  "sondas_300_540": {
+    "adelantada": {
+      "qChi_max": 4.983391240388363e-13,
+      "qPhi_L2_dt_max_por_celda": 2.698736305666258e-08,
+      "qPhi_max": 3.6423833296018765e-09,
+      "vChi_max": 7.53306314267412e-15,
+      "vPhi_L2_dt_max_por_celda": 2.7727587271067533e-08,
+      "vPhi_max": 3.732813747636259e-09
+    },
+    "original": {
+      "qChi_max": 1.1096441784354628e-21,
+      "qPhi_L2_dt_max_por_celda": 1.1091172634047477e-10,
+      "qPhi_max": 1.5882073182953778e-11,
+      "vChi_max": 4.690558272068212e-20,
+      "vPhi_L2_dt_max_por_celda": 1.1309279386513441e-10,
+      "vPhi_max": 1.615429630119188e-11
+    }
+  }
+}
