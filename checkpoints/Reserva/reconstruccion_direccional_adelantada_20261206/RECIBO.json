@@ -1,0 +1,74 @@
+{
+  "alcance": "Reproducci\u00f3n de la lectura en carpeta limpia, no nueva integraci\u00f3n. Los datos densos permanecen locales.",
+  "commits_base": {
+    "codigo": "de818c69c307ba481d4c481f5a8ff24a571ef115",
+    "origen": "5d516f82e01b27627da3c6e8228b0120f5824bf8",
+    "recibo_referencia": "69573ecdbe393b79680a76400eb12cb1258f9ea6"
+  },
+  "comprobado_copia_limpia_s": 6.987918861,
+  "controles_modales_independientes": {
+    "Phi_lenta_-1": {
+      "porcion_sentido_previsto": 1.0,
+      "tau_maximo": 90.2
+    },
+    "Phi_lenta_1": {
+      "porcion_sentido_previsto": 1.0,
+      "tau_maximo": 90.2
+    },
+    "Phi_portadora_-1": {
+      "porcion_sentido_previsto": 1.0,
+      "tau_maximo": 36.800000000000004
+    },
+    "Phi_portadora_1": {
+      "porcion_sentido_previsto": 1.0,
+      "tau_maximo": 36.800000000000004
+    },
+    "chi_libre_-1": {
+      "porcion_sentido_previsto": 0.9999999994630543,
+      "tau_maximo": 134.0
+    },
+    "chi_libre_1": {
+      "porcion_sentido_previsto": 0.9999999994630541,
+      "tau_maximo": 134.0
+    }
+  },
+  "hechos": {
+    "adelantada_tramos_registrados_segundos": [
+      313.9,
+      317.9,
+      206.1,
+      129.8,
+      355.42
+    ],
+    "nota_tiempo": "Los tiempos avanzados no incluyen el primer intento perdido, las esperas, ni pasos sin punto de reinicio; la relectura se mide aparte.",
+    "pasos_finales_sin_duplicar": [
+      240000,
+      624000
+    ],
+    "prefijo_adelantado_interrumpido_pasos_cotejados_byte_a_byte": 79000,
+    "referencia_segundos": 575.7,
+    "worker": 1
+  },
+  "reproduccion_ventanas_identicas": {
+    "adelantada": "9ec5656770b8197637449bbc5172154d204a6434d3f09af88817f4bd79821daf",
+    "original": "1319f363047473cbf0351de86f4b7b6076a32eed16b84c7dcc5de2aa35dd4e24"
+  },
+  "resumen_y_control_byte_a_byte": true,
+  "sha256": {
+    "ARCHIVO_COMPARADO.json": "1625c29061a8af7f6d86fbd7c5a73aaef4bc8d492a0289782a5d30226b35d288",
+    "CONTROL_FORZADO.json": "ab86178f3c719cd5e7a56b5511f5e0900b95982bc570697da1ebdb436023c3d1",
+    "FUENTES_BLOQUES.tar.gz": "c4a49a169b07b630e5bb2fddc9bf1d37a329111a59afee1067c924831d2b7f26",
+    "INFORME.md": "b4002267169bc5e756caf2f95c98f1b990f5e6ca5d8bf9048f75f37badeb291b",
+    "METODO_VALIDACION.md": "cce70b82cb93691d15e0d64431b0ba2567699756c84747890277ddda9f292141",
+    "PROTOCOLO.md": "c0e623328c5e986c368cd00845b626c04733d726b1bd14d3e9e5aa1535d933d7",
+    "RESULTADO.json": "68470c00bc2989bea4ed73bf8fcbb4070491b5e2a210a3dd8e281391b32843ec",
+    "RESULTADO.json.gz": "2195c7d9c247126fe0b130fd1fd200beb1796241d1ea1d73bb7d35111e40bf8f",
+    "RESUMEN.json": "a5d14b9768bb7a29136c3f762b3e5bd8a7efd9933f5acd06249e8e45125a601e",
+    "barrer.py": "c069eb61d0d87dec0557b4cd67f0d26fc72e8dff6c92689d639fa1e88d088ca6",
+    "continuar.py": "9f8ab4182c2dcb1c5c0cd28433581820473d8a95dcc9f6f5496f424da4659290",
+    "control_forzado.py": "962b3c91e5e2f9520f8e651fa2782bba9f31068413650989dcfb5c007d3ac5c5",
+    "fuente.c": "dd81ee496f61c6cd15e6c1c4902637d5aac81c77546deee5939c203617023263",
+    "sintetizar.py": "07e9134f541c93e1c2660ec3ac0a8b259d2ed6adc8139a93c5b7f3445cb6508d",
+    "verificar.py": "7b3d1eb6b8a72b58b0ed2051cf034fd416df0ce5c4147230d13c968f1b722027"
+  }
+}
