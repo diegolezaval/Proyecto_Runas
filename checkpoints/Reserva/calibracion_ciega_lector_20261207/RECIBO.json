@@ -1,0 +1,33 @@
+{
+  "costes_segundos": {
+    "atribucion": 19.188,
+    "ciego_generacion_y_lectura": 56.7,
+    "reproduccion_limpia": 89.017
+  },
+  "dictamen": "la sustracción causal no pasa la prueba ciega; dato físico no releído",
+  "entorno": {
+    "BLAS_hilos": 1,
+    "Python": "3.12.16",
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5",
+    "numpy_longdouble_nmant": 63,
+    "scipy": "1.17.0"
+  },
+  "fuente": "3aa05dcf7628b14de33920abb7ac661aaf3bedbe",
+  "pasos_M2": 0,
+  "reproduccion": "cmp idéntico PUROS.json CIEGO.json AISLAR.json en copia temporal con regeneración de la señal sintética",
+  "sha256": {
+    "AISLAR.json": "4a09b27d6566746118c759d1b253c034e2f696107b9b20312e61046ed0d9fe03",
+    "CIEGO.json": "a9018dfe69f1636b9c1127a04c7f6e65d6e68b8e206c5fd0808f43d28b854c54",
+    "INFORME.md": "1ac7ea332c6c063d5132eb0aeafd6082be344ef9eafc75177b2a495bec36028d",
+    "METODO.md": "3a69a8190581c8615b8bcc472c4031be31da2c73ca38a7566f402a104948044d",
+    "PROTOCOLO.md": "5ce8804719449d1673d52f42fde60f95b837e3bb8710f2db2f8d883b1ef14333",
+    "PUROS.json": "f919ba2cc49cff421bb45d2a23701bcc6a19784866615ca1e5423eb2b09f5887",
+    "aislar.py": "aef9cb00379785934559e3d2e1ec912964d2b1a0ed05109f6971d9cfff5eaa46",
+    "calibracion.py": "70b8ad399cb88fe98790e9d4b72be24f71426b5f47e10ddeb9f0b7a3789e579f",
+    "ciego.py": "d39fed2f7cde2f47b583d56e8203801e676aa357bf466f3ae76cbc6360be01cc",
+    "coeficientes.py": "92d42ba8b804128f3f55435a991a9ab18b850997f5c138b58918cf4cc80a5070",
+    "verificar.sh": "fd1ce0aa4272cc351762a9ad0e7d874f6e263e6d7423902990cbaafd7ef3bf1d"
+  },
+  "trabajadores": 1
+}
