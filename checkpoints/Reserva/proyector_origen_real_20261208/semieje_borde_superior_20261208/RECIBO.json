@@ -1,0 +1,49 @@
+{
+  "base": "d40526d95e325be141ef9bb8bc1a08c7080e2c0a",
+  "codigo": {
+    "cobertura.py": "21cef602d6a9203d3ec28b3ade07252039232d5a4758d489e53106825ceac692",
+    "control.py": "58eebd4ea7b49f5b541ee83dc5c0b06a4dd8048eca2bcd5329a0127a088a5084",
+    "cota_borde.py": "90ab9db13aab3a9643500c9482437322759f36cd7b80ccfc9e2aab2298ba7a83",
+    "nativo.c": "7506fab5773042706f8e97b8b0e0c27fdf7d58a15c36cc4215f87296bfac20af",
+    "reproducir.sh": "f0ca180b15bbbfdfa6b3414345fdea1c29d4e16ccef69f6c78f5ba92c02a51da",
+    "semieje.py": "31af839c4f622294899fc778140616d7a47929d8625844a5f313b17c53be56df",
+    "umbral.py": "ae10f03949df4745d448d3c99f07d14a80d0f8a67c87d4302b9f735796934426"
+  },
+  "dictamen": "indeterminado, no se demostró divergencia del flujo firmado",
+  "entorno": {
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "scipy": "1.17.0"
+  },
+  "entrada": "retomas tau600 y prefijos nativos verificados",
+  "evaluacion_de_puntos_segundos": 85.485,
+  "limites": [
+    "cota numérica del primer momento del continuo demasiado amplia",
+    "cruce con espectro puntual y extremos a cortes arbitrarios no acotados",
+    "margen para fuerza futura y error del lector no certificado"
+  ],
+  "limpio": {
+    "coincidencia_byte_a_byte": true,
+    "comando": "bash reproducir.sh /ruta/a/los/ocho_ZIP",
+    "piezas_reconstruidas": 8,
+    "proceso_desde_ficheros_fuente": true,
+    "segundos": 91.731,
+    "sha256": {
+      "COBERTURA.json": "8be9c5af99438120bc4c2c9689e4f9bbc4b84f127410c3d2ba7e934421f1390c",
+      "CONTROL.json": "9b02d32d0bbb5596cda0321432d13e70c5dd8d2a21a017c499d91fb14737b0fb",
+      "RESULTADO.json": "a4a7cb480e0757befaae46da4c7f1b5a35cfa6526e90931ffa4440b25eb83d51"
+    }
+  },
+  "pasos_nuevos_M2": 0,
+  "pasos_nuevos_de_evolucion_temporal_lineal": 0,
+  "pausas": [
+    "donantes",
+    "piloto",
+    "automatización"
+  ],
+  "rama": "ciencia/cp12-p4-validacion",
+  "sha256_zip_de_entrada": "21526e2575a81e47a3674238e4e5ed551d6d6578588319efed6da2fbe67dd679",
+  "unico_trabajador": true,
+  "verificacion_independiente": "Los tres bloques reservados se usan sólo para cotejar el balance finito archivado."
+}
