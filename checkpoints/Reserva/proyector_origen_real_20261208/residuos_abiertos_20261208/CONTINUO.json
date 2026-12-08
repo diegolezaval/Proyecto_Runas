@@ -1,0 +1,61 @@
+{
+  "alcance": "Los coeficientes de borde no son una cota de densidad espectral ponderada para estos estados.",
+  "bloques_reservados": {
+    "adelantada": {
+      "600_700": {
+        "defecto_maximo_EQM": "5.6360566466636671141196390819383e-26",
+        "son_integrales_no_normas": true
+      },
+      "700_800": {
+        "defecto_maximo_EQM": "7.1599279989435212465419353927134e-26",
+        "son_integrales_no_normas": true
+      },
+      "800_899.999": {
+        "defecto_maximo_EQM": "4.6402726368682720624770543702853e-27",
+        "son_integrales_no_normas": true
+      }
+    },
+    "original": {
+      "600_700": {
+        "defecto_maximo_EQM": "2.203372647279140464709006734163e-30",
+        "son_integrales_no_normas": true
+      },
+      "700_800": {
+        "defecto_maximo_EQM": "5.6487783001036299052808099583692e-31",
+        "son_integrales_no_normas": true
+      },
+      "800_899.999": {
+        "defecto_maximo_EQM": "1.8120164543914225361957525472207e-30",
+        "son_integrales_no_normas": true
+      }
+    }
+  },
+  "coeficiente_inverso_cuadrado_inferior_exacto": "0",
+  "coeficiente_inverso_cuadrado_superior_exacto": "2/3",
+  "continuo_tras_deflacion_acotado": false,
+  "exponente_umbral_superior": [
+    "1/2",
+    "0.64549722436790281419654423329707"
+  ],
+  "fuerza_futura_acotada": false,
+  "muestra_espacial_dos_bordes": {
+    "1024": {
+      "i2_defecto_borde_inferior": "-0.00000023795348569363182819040482334374",
+      "i2_exceso_borde_superior": "0.66601628660184422756267996541379"
+    },
+    "16384": {
+      "i2_defecto_borde_inferior": "-9.3120889645084490174963649463516e-10",
+      "i2_exceso_borde_superior": "0.66662597914934294708958138096476"
+    },
+    "4096": {
+      "i2_defecto_borde_inferior": "-0.000000014893887456137494166701710371265",
+      "i2_exceso_borde_superior": "0.66650394763160719386877251308928"
+    },
+    "65536": {
+      "i2_defecto_borde_inferior": "-5.8205884590508807882747708770956e-11",
+      "i2_exceso_borde_superior": "0.66665649430231038117098225088681"
+    }
+  },
+  "residuos_contienen_cero": [],
+  "residuos_excluyen_cero": 16
+}
