@@ -1,0 +1,33 @@
+{
+  "bloques_reservados": [
+    [
+      600,
+      700
+    ],
+    [
+      700,
+      800
+    ],
+    [
+      800,
+      900
+    ]
+  ],
+  "commit_base": "63a48908c3ccf145b5733d44de30f063c0ff6dd0",
+  "dictamen": "Continuo terminal corregido acreditado; cruce Weyl–modos próximos indeterminado: segunda derivada angular uniforme no acreditada.",
+  "entrada": "Ocho partes originales, con reconstrucción y verificación de las huellas; no se publican datos crudos.",
+  "evoluciones_M2_nuevas": 0,
+  "evoluciones_lineales_temporales_nuevas": 0,
+  "orden_desde_checkout": "bash checkpoints/Reserva/proyector_origen_real_20261208/extremo_weyl_20261208/reproducir.sh /ruta/a/los_ocho_zip",
+  "reproduccion_segundos": 43.772,
+  "retoma_tau": 600,
+  "salidas_identicas_sha256": {
+    "CONTROL.json": "8dd0027d0ce9d1770439c547a72157b47cca5d5e9675f7c77f36e07e06f9202a",
+    "EXTREMO.json": "82f46ba65e73545a53dd8915d1516af41548afb7b8c13deeec090dd60dd697d7",
+    "LARGA.json": "2ed9a298addb744bc7a1c069bd98de0424b11b1efa46052aca86d6371d0d1f0f",
+    "MODOS.json": "b6e6f6136187b78dbf7a002f2e2a21fa364ea06ee37f40b8361e4397ff4926ac",
+    "TERMINAL.json": "4c82059644a12e3846da7560d85a6572364fe5df8f5160dc962a06d7b2c107f2"
+  },
+  "trabajadores": 1,
+  "zip_reconstruido_sha256": "21526e2575a81e47a3674238e4e5ed551d6d6578588319efed6da2fbe67dd679"
+}

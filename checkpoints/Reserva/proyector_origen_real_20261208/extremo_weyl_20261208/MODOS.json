@@ -1,0 +1,65 @@
+{
+  "Bessel_por_banda_sobre_eta2": 64000,
+  "Gram_log": [
+    "0.2728833194679",
+    "-0.07585259407753",
+    "0.03939613530681"
+  ],
+  "cortes_finito_controlado": [
+    [
+      1,
+      7
+    ],
+    [
+      2,
+      14
+    ],
+    [
+      17,
+      90
+    ],
+    [
+      33,
+      222
+    ]
+  ],
+  "determinante_G_en_0_013_min": "0.000192348715167",
+  "eta_max_modosingular": "1e-6",
+  "presupuesto_cruce_completo_certificado": false,
+  "pulsos": {
+    "adelantada": {
+      "Phi": {
+        "masa_modal_X": "2.184533355179e-17",
+        "masa_modal_ponderada_sobre_raiz_g": "8.460661303842e-10",
+        "momento_X_comun_d_modal_cortes_arbitrarios": "1.19964800239e-9",
+        "momento_d_continuo_X_modal_cortes_arbitrarios": "4.112952941228e-8"
+      },
+      "chi": {
+        "masa_modal_X": "1.365333346987e-21",
+        "masa_modal_ponderada_sobre_raiz_g": "5.287913314901e-14",
+        "momento_X_comun_d_modal_cortes_arbitrarios": "6.187996136036e-18",
+        "momento_d_continuo_X_modal_cortes_arbitrarios": "2.212025841737e-16"
+      }
+    },
+    "original": {
+      "Phi": {
+        "masa_modal_X": "2.184533355179e-17",
+        "masa_modal_ponderada_sobre_raiz_g": "8.460661303842e-10",
+        "momento_X_comun_d_modal_cortes_arbitrarios": "1.091967857913e-9",
+        "momento_d_continuo_X_modal_cortes_arbitrarios": "3.643771912084e-8"
+      },
+      "chi": {
+        "masa_modal_X": "1.365333346987e-21",
+        "masa_modal_ponderada_sobre_raiz_g": "5.287913314901e-14",
+        "momento_X_comun_d_modal_cortes_arbitrarios": "4.925679090179e-18",
+        "momento_d_continuo_X_modal_cortes_arbitrarios": "1.849261663763e-16"
+      }
+    }
+  },
+  "sin_cota_uniforme": [
+    "extremo N del Weyl continuo en X con d modal",
+    "extremo cruzado B con X modal",
+    "modos fuera del paquete eta hasta 1e-6 y cruces con continuo complementario",
+    "fuerza futura e interferencia"
+  ]
+}
