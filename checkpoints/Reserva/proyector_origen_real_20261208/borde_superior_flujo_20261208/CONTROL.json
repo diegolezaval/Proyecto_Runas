@@ -1,0 +1,59 @@
+{
+  "bloques_reservados_solo_control_closure_archivada": {
+    "adelantada": {
+      "600_700": [
+        -2.6660399801520753e-27,
+        1.64571026354155e-27,
+        -5.636056642619967e-26
+      ],
+      "700_800": [
+        -3.023311616775687e-27,
+        4.637236220608008e-28,
+        7.159927988110165e-26
+      ],
+      "800_899.999": [
+        3.0660947052904747e-28,
+        3.2958771812604005e-28,
+        4.640272822690419e-27
+      ]
+    },
+    "original": {
+      "600_700": [
+        -7.676903893486047e-31,
+        -2.3367751639471493e-31,
+        -2.203372566096562e-30
+      ],
+      "700_800": [
+        -5.648778328988763e-31,
+        1.9155134187468592e-31,
+        -2.1773841727512943e-31
+      ],
+      "800_899.999": [
+        -1.1437920028645797e-31,
+        5.540830155439898e-32,
+        1.812017206707807e-30
+      ]
+    }
+  },
+  "flujos_control": {
+    "Phi": {
+      "error_E_normalizada_por_C": 9.094947017729282e-13,
+      "error_Q_normalizada_por_C": 2.220446049250313e-15,
+      "error_max_M_normalizado_por_C_cortes_arbitrarios": 1.8189894035458565e-12
+    },
+    "chi": {
+      "error_E_normalizada_por_C": 4.547473508864641e-13,
+      "error_Q_normalizada_por_C": 0.0,
+      "error_max_M_normalizado_por_C_cortes_arbitrarios": 1.8189894035458565e-12
+    }
+  },
+  "kappa_es_negativo": true,
+  "kappa_racional_huella_modulos_num_den": [
+    "1eca9d0bdc245e733849669a418737fcecef85bd581e4992f2138312ba2cf23f",
+    "cf717f6e50e184319ed7686d655cce87b33815af04551c8ef9fce6c5e1ca3f23"
+  ],
+  "regresion_salto_prefijo_puro_izquierda": [
+    0.0,
+    1.0004167534916473
+  ]
+}

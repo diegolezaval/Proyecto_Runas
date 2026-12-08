@@ -1,0 +1,43 @@
+{
+  "base": "0340b045cba0d12a11e4089d336c381b2823dac3",
+  "dictamen": "indeterminado: no hay cota infinita del borde continuo ni de sus cruces; no se acredita divergencia física",
+  "pasos_de_integracion_libre_temporal_nuevos": 0,
+  "pasos_nuevos_M2": 0,
+  "pausas": [
+    "donantes",
+    "piloto",
+    "automatización"
+  ],
+  "rama": "ciencia/cp12-p4-validacion",
+  "reproduccion": {
+    "calculo_s": 45.135,
+    "comando": "bash reproducir.sh /ruta/adjuntos",
+    "directorio_limpio": true,
+    "reconstruye_ocho_zip_antes_de_releer": true,
+    "reproduccion_s": 46.343,
+    "resultados_identicos_byte_a_byte": true,
+    "sha256": {
+      "CONTROL.json": "0724ac027c3e5bfcee16a6e9d4779e6f444f9351772810661ab4dadb624ad686",
+      "CRUCES.json": "f17f4e2de69df19f2460fd3e61f5d4aebb5b2bb542f8335b1763e7946bdcd385",
+      "RESULTADO.json": "6e03d7ccf02d9366f7e5f69fcf070e6ca538249f07a057702723b231fb040ac8"
+    },
+    "verifica_miembros_y_empalme": true
+  },
+  "sha256_codigo": {
+    "borde.py": "7df8ff9219cbbe1268ddedfdc18be8cef8e95c750cdbbfc1079e9f5cb5b429ae",
+    "control.py": "dd035d3368094e441ca7e7911cee567e0bf4235bb8d8a251d57a058748806df9",
+    "cruces.py": "4e65ec2b41603a62c85660534ec7c50822f901209c3ca2fe0783f78083e8d2eb",
+    "gap.py": "2447533ea56c10eacaeeecc3a9d41c0db12f3c8affbd7500f518e64b53fa9632",
+    "proyeccion.py": "d4cdc941c75d73e8da31745d0ebce4a69bf30f7edc33d41667f8346fe3bbd6d6",
+    "reproducir.sh": "04d32201f1fee92ed0804422b7b3e2fe2d0198ab429af14b61d455e8f25961a9",
+    "sturm.c": "9238dbb59eb4146da492adaab74f46de649e86801f156f6780ce55d0c50593ca"
+  },
+  "sha256_zip_reconstruido": "21526e2575a81e47a3674238e4e5ed551d6d6578588319efed6da2fbe67dd679",
+  "trabajadores": 1,
+  "versiones": {
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "scipy": "1.17.0"
+  }
+}

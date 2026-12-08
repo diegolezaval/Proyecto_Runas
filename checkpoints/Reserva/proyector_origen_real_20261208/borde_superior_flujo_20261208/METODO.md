@@ -1,0 +1,3 @@
+# Protocolo previo: borde superior
+
+Base 0340b045. Un trabajador; retomas verificadas de τ=600 e historia causal, con un solo empalme en τ=0. Sin nuevas evoluciones M2. Primero encerrar κ y el cociente de diferencia en el disco complejo indicado. Separar por residuo exacto los polos del lector. Calcular el salto completo de las dos caras, no sólo el salto del resolvente físico. Contrastar el efecto del cierre exterior a frecuencias de diagnóstico; esa dispersión no será cota del semieje. Tratar separadamente el espectro físico puntual vecino, el término de borde del primer momento y los cruces de la parte d. Los tres bloques de 600 a 900 quedan fuera de cualquier ajuste. No se abre el resto de la banda como prueba de cierre si el extremo superior sigue sin cota.
