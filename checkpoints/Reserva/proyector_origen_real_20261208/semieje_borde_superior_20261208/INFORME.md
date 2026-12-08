@@ -1,5 +1,7 @@
 # Borde superior abierto: prolongación, salto y primer momento
 
+**Versión corregida.** El enlace radial simétrico incluía una omisión en `f5da9616`. Este informe y las tablas enlazadas lo sustituyen. [Fe de erratas y comprobaciones](FE_DE_ERRATAS.md).
+
 **Dictamen: indeterminado para el presupuesto.** Validé la salida del semieje y la prolongación geométrica completa del proyector. En el extremo superior, la parte continua tiene las normas fraccionarias necesarias con la descomposición firmada de `d40526d`. La cota numérica obtenida para su primer momento es demasiado amplia y el cruce con los modos acumulados sigue sin cota para todo corte final. **No se demostró divergencia del flujo firmado.**
 
 ## Controles reproducidos
@@ -10,7 +12,7 @@
 
 ## Dos hojas, dos pulsos y todas las bandas del extremo
 
-[RESULTADO.json](RESULTADO.json) contiene seis evaluaciones puntuales de las dos hojas de cada cara, con fase, para Φ y χ, ambos signos y ambos pulsos. También contiene el salto tras separar los polos del lector, X, v, d y su velocidad. Incluye el prefijo desde cada lanzamiento y su derivada angular, contando una sola vez el empalme de la adelantada; no toma sólo el salto del resolvente físico. Las bandas en **ángulo temporal de Verlet** tienen recintos de amplitud y derivada en [COBERTURA.json](COBERTURA.json). La tabla finita se combina con una envolvente de todas las bandas x∈[2^(-n-1)x₀,2^(-n)x₀], con n≥0 y x₀=6×10⁻¹⁵ rad. No son exponentes ajustados a las seis muestras ni a los tres bloques reservados.
+[RESULTADO.json](RESULTADO.json) contiene seis evaluaciones puntuales de las dos hojas de cada cara, con fase, para Φ y χ, ambos signos y ambos pulsos. También contiene el salto tras separar los polos del lector, X, v, d y su velocidad, además de recintos conjuntos de Weyl, proyecciones y sus derivadas k∂_k. Incluye el prefijo desde cada lanzamiento y su derivada angular, contando una sola vez el empalme de la adelantada; no toma sólo el salto del resolvente físico. Las bandas en **ángulo temporal de Verlet** tienen recintos de amplitud y derivada en [COBERTURA.json](COBERTURA.json). La tabla finita se combina con una envolvente de todas las bandas x∈[2^(-n-1)x₀,2^(-n)x₀], con n≥0 y x₀=6×10⁻¹⁵ rad. No son exponentes ajustados a las seis muestras ni a los tres bloques reservados.
 
 Para el continuo, la envolvente da X,v=O(1) y d,δ_t d=O(√x), también al aplicar x∂_x. Ello basta para H^(1/4) y H^(3/4), respectivamente. Conserva la diferencia temporal del flujo de energía de la parte con relación real κ entre caras y la cancelación de su carga propia. Se conserva el término de borde ponderado para cortes arbitrarios; para el continuo **consigo mismo** se demuestra que su extremo final tiende a cero, no que se pueda omitir en cualquier corte. [Demostración y constantes](PRUEBA.md).
 

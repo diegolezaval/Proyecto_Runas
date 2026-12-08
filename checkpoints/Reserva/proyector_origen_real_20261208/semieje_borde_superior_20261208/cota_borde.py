@@ -13,7 +13,7 @@ def uniform(pair,modes):
  assert 2*mp.mpf('.999')*(mp.mpf('.03')/2000)*mp.exp(-2)>mp.mpf('1e-6')
  assert 4e6*mp.mpf('1e11')/mp.mpf('5e-7')**2+mp.mpf('1e11')/mp.mpf('5e-7')<mp.mpf('1e31')
  k0=I('0.0002')
- k1,k2=collar(Z(-1,0))
+ k1,k2,*_=collar(Z(-1,0))
  # Rational geometry. In the propagating arc the only imaginary terms
  # at the two outermost cells come from the outgoing roots.
  h=I(1)/40
