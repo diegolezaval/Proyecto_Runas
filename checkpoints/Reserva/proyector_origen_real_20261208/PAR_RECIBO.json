@@ -1,0 +1,224 @@
+{
+  "adquisicion_s": 1433.9838728939967,
+  "corte_direccional": 899.999,
+  "delta_abierto_menos_R1024_EQC": [
+    -1.6653345369377348e-16,
+    0.0,
+    0.0
+  ],
+  "entradas_delta_EQC": [
+    3.487233835031134e-10,
+    1.0650117315824659e-09,
+    -5.569479810674238e-08
+  ],
+  "huellas_y_tiempos": {
+    "R1024": {
+      "adelantada": {
+        "celdas": 40960,
+        "estructural": 1305605,
+        "fin": 900,
+        "inicio": -384,
+        "radios": [
+          55.9875,
+          56.0125,
+          57.587500000000006,
+          58.0125,
+          58.9875,
+          59.5125,
+          59.9875,
+          60.0125,
+          60.587500000000006,
+          61.5125,
+          61.9875,
+          62.0125,
+          63.5125,
+          999.9875,
+          1011.4875,
+          1023.9875
+        ],
+        "segundos": 428.0202777180002,
+        "serie_filas": 1284001,
+        "sha256": {
+          "empalme.npz": "3156e91a3c1b73b0b33ce3f973c430937e382ea69c64c486726c38afb56f40a7",
+          "inicio.npz": "6a9c4d4600b1c5960fc3fd0f037caee2f8aa1cd4d6dc1e6f6b6df689b45985ae",
+          "proyeccion_y_cola.npy": "a238a5cf88dea694eb213af60aaade0a503a9b134b09fad233d8313a3143f5b9",
+          "retoma.npz": "a19e08e9f8d7d70832caa9844b7e83c312dc6465f6e2545703358680df49daea",
+          "sondas.npy": "c0152ecbabc7a8583c4d3637a4397f21e58528a6a0a560c48a975bd3324db119",
+          "tau0.npz": "66371e1873c64746fb44740e97e748d67bebe87d44c45b1438f0ed4b20a7ba3f",
+          "tau105.npz": "65b3641e1b9c5abf8b541158e0aa4fcf83662750f9dabf6098f91ff297ae69b2",
+          "tau125.npz": "c0a3a062861b7d9792aae5e2481d02d19b75245f6c21b8503465247957ee89d5",
+          "tau156.npz": "336beac0742e7346a27e75af70add9b17ccda4ef81e89d7256ea133f30e0ff3f",
+          "tau240.npz": "017ef53de91b5db98fa6a2e1c5646d254b765afd7da069d482e01efd09e17441",
+          "tau300.npz": "acfcfe14fc1276fcb38a29a148c095633aed99a5da2cd74def2ab43c09dee7a3",
+          "tau540.npz": "646772c5d31f3e518f27ccd9482673a32fa4cb4470bab7c122c3631a58c7c044",
+          "tau600.npz": "9c115b40575cd85453db48203c5cbc0aa88b5e8e339f945c3014102c2ea6b511",
+          "tau700.npz": "bd8338e3ed2d28eeb493dc3d9cea6118bf054ffef0bf0400c8d614d48826efc2",
+          "tau800.npz": "908a9c0e3a774641812379ad2fe0972e618c8edfb80175df1e3e1ca1329b2c57",
+          "tau900.npz": "a19e08e9f8d7d70832caa9844b7e83c312dc6465f6e2545703358680df49daea"
+        }
+      },
+      "original": {
+        "celdas": 40960,
+        "estructural": 905765,
+        "fin": 900,
+        "inicio": 0,
+        "radios": [
+          55.9875,
+          56.0125,
+          57.587500000000006,
+          58.0125,
+          58.9875,
+          59.5125,
+          59.9875,
+          60.0125,
+          60.587500000000006,
+          61.5125,
+          61.9875,
+          62.0125,
+          63.5125,
+          999.9875,
+          1011.4875,
+          1023.9875
+        ],
+        "segundos": 210.98697792099847,
+        "serie_filas": 900001,
+        "sha256": {
+          "inicio.npz": "11e67771a1d93bc148f2d106bba4f9c19f57776ccc7559976fa93c3d2592bbb9",
+          "proyeccion_y_cola.npy": "a5dc1252d378317a61dfc5725485ec72e5e8542639f9f044fcc0af8f59e32b54",
+          "retoma.npz": "f8fa1c006261014ae6806a42efc64ff897fca6d76b6f03ce47014ec0e73a8de6",
+          "sondas.npy": "c597029f5ea1ea2300a7d4af410e14d9ef0b7603f25da7a2cfc615cb256f0b57",
+          "tau105.npz": "e6f360dab6a8668282ea6a5a2f9d5d273c99e9407ae7eb00c83a3257ed1b2e07",
+          "tau125.npz": "b149f7a19a76b93f6dbf60f6b9dd4c71139a6bcdec2c0dd292198b99221be7ca",
+          "tau156.npz": "44e64296f80d576703e2e8beffe0346e10c6437f85bf61cccd554f663a36874d",
+          "tau240.npz": "31dd416a940356cca5cddb808b3295079190adafe6673dcc523e4b7e67b84ade",
+          "tau300.npz": "06a06fdf774a85b6bcf00e7fd5d745ded52fbd2bd07cf4d8ce9b37180083bddc",
+          "tau540.npz": "4b91fc5411625479443ad71d44993c0462f437893b9d68a4486ba122892d3cae",
+          "tau600.npz": "952f329942f8b1a6a0637171866c83cd4d081f895464710e1adb2942ca254e1f",
+          "tau700.npz": "569b0358ae016cbdf4493886b09905de71d25880660be9ef6723d645e2962ce6",
+          "tau800.npz": "8759c2f1dc2c16ba674ddf0fa50a4f6a9de752c52fcd2f04309b13dfe133986f",
+          "tau900.npz": "f8fa1c006261014ae6806a42efc64ff897fca6d76b6f03ce47014ec0e73a8de6"
+        }
+      }
+    },
+    "abierto": {
+      "adelantada": {
+        "celdas": 1305605,
+        "estructural": 1305605,
+        "fin": 900,
+        "inicio": -384,
+        "radios": [
+          55.9875,
+          56.0125,
+          57.587500000000006,
+          58.0125,
+          58.9875,
+          59.5125,
+          59.9875,
+          60.0125,
+          60.587500000000006,
+          61.5125,
+          61.9875,
+          62.0125,
+          63.5125,
+          999.9875,
+          1011.4875,
+          1023.9875
+        ],
+        "segundos": 581.4452900789984,
+        "serie_filas": 1284001,
+        "sha256": {
+          "empalme.npz": "3156e91a3c1b73b0b33ce3f973c430937e382ea69c64c486726c38afb56f40a7",
+          "inicio.npz": "6a9c4d4600b1c5960fc3fd0f037caee2f8aa1cd4d6dc1e6f6b6df689b45985ae",
+          "proyeccion_y_cola.npy": "83589b69acb869af44fdd9170a5a9b69625355df1a0526fc51b7529d305946c6",
+          "retoma.npz": "2eb0af48c65cbaaea7d8da286c29c499b6801d2e0a8dda2bf4eb6f240ee72398",
+          "sondas.npy": "9b01b25c9fd09e127bfcf30c81bf21d8bdd0b334d2b7c5fa0ae3d0b1c52defe7",
+          "tau0.npz": "8d5609a0ae97ae2e1acf30b5e7fce0080734d0996cf732ae19771b45fbe69d11",
+          "tau105.npz": "1985495081e93cbb7aef04ad2bca5d3955bf07eb04e1d0f9c6d972384f274dde",
+          "tau125.npz": "80d4c2589be92ad1f0c777fa0e8920b1fd2dc383ad077521e34d838b677eac6d",
+          "tau156.npz": "847e4f3b09b735114c73170080b2175e5316ad501a1513475ae0e068d068cb7e",
+          "tau240.npz": "52f6311de7c81358d9d4878bf51379222124b21bb86adea9867cebb122c249e7",
+          "tau300.npz": "46a995c2a677cc1025e57b249268460ce3b3566bd076bf09a4ddaa6c794a0f04",
+          "tau540.npz": "f2a1f71880beba09e7335fb5a670ca18ec679a0e6349153b9b8ff66abc6cfe1e",
+          "tau600.npz": "aa5f50a802d3e2d0b44b572fd9d9dd795a263acd093d3707290bfd077aaf71aa",
+          "tau700.npz": "b1f3d579384ac233379bc0b31496915d15b607176e811071efc8a7789b548d7b",
+          "tau800.npz": "24f563ebb20773411e247ca4f75c68678e593d5d4e4246c3fcdd1872e22f62b2",
+          "tau900.npz": "2eb0af48c65cbaaea7d8da286c29c499b6801d2e0a8dda2bf4eb6f240ee72398"
+        }
+      },
+      "original": {
+        "celdas": 905765,
+        "estructural": 905765,
+        "fin": 900,
+        "inicio": 0,
+        "radios": [
+          55.9875,
+          56.0125,
+          57.587500000000006,
+          58.0125,
+          58.9875,
+          59.5125,
+          59.9875,
+          60.0125,
+          60.587500000000006,
+          61.5125,
+          61.9875,
+          62.0125,
+          63.5125,
+          999.9875,
+          1011.4875,
+          1023.9875
+        ],
+        "segundos": 213.53132717599965,
+        "serie_filas": 900001,
+        "sha256": {
+          "inicio.npz": "11e67771a1d93bc148f2d106bba4f9c19f57776ccc7559976fa93c3d2592bbb9",
+          "proyeccion_y_cola.npy": "57916ab8d0d0c179f1b1b7504f8413496b72a55e3c6d1af9829a582e3ea690a7",
+          "retoma.npz": "1ddf38fd2e61703ee7ae752ae6b0e4b83ce1c00880aa9e8eedc4ba034d535774",
+          "sondas.npy": "f139ea8e3c8afdd0c15efeab980db7436408514a06636153dcc48d389f5aa84f",
+          "tau105.npz": "ea0520ffc41e63b7390f9b3c07e310d5fe4ae2e3300363d5e9611733323d32ef",
+          "tau125.npz": "19436fc2fc765828ecd92c367025c5e76b295025461b21a6ff3c476915db6090",
+          "tau156.npz": "1495a00dc782df56c73f18b98d5699ebd679b266e57c0ebc1ae6803fc3450d45",
+          "tau240.npz": "7cabc3adf9b190879ef7e8099d69aa8b2057e6efcfa3db6fedf5d48c77ef9bd1",
+          "tau300.npz": "f1e5984f3856ea979f8e85c96f2a35b57a7944b7e02d8dbac6db3021fb1a023b",
+          "tau540.npz": "da69f9fac7542199bfabf6d010e704623856d5e7de4d9401d9e88b01e287c016",
+          "tau600.npz": "171e36de624a83ed58ef17da6bb8ab4fcddb54e8d8740229a2a930247437f1ad",
+          "tau700.npz": "29403ff493a4e2c76c765124154f63233b972026705c70e5313bd5dd11b47c74",
+          "tau800.npz": "e85c992fa7cae6cb0da3fcb937492b648deb7c077bc5a5a11b6c7a9b2f25cb21",
+          "tau900.npz": "1ddf38fd2e61703ee7ae752ae6b0e4b83ce1c00880aa9e8eedc4ba034d535774"
+        }
+      }
+    }
+  },
+  "lectura_s": 73.238,
+  "margen_bruto_EQC": [
+    1.9651276616496887e-08,
+    1.8934988268417535e-08,
+    1.994430520189326e-05
+  ],
+  "margen_equivalente_momento_si_reserva_entera_E_tau": 6.741513867611047e-06,
+  "margen_tras_reservas_empiricas_EQC": [
+    1.9651091264762926e-08,
+    1.8934930675598132e-08,
+    1.9944303894494625e-05
+  ],
+  "max_trabajadores": 1,
+  "relectura_limpia_identica": true,
+  "reproduccion_limpia_s": 74.391,
+  "sensibilidad_max_por_rama_EQC": [
+    9.259260025373806e-14,
+    2.8796409701215e-14,
+    6.536993168992922e-13
+  ],
+  "sha256": {
+    "PAR_INFORME.md": "4c40349eeae9975e069a58c8117118251dab6cff224794493fec8ffa13baeeae",
+    "PAR_PROTOCOLO.md": "7a5a77658fadfe6637fe5ff9ae89f0739818e5bfc05b50f003f2a0ca9a48d3d7",
+    "PAR_RESULTADO.json": "3c77d2eaf0b10ec75eb26f2dbd1dd53274e42e8e88d7fad694774189d3450c60",
+    "R1024_HISTORICO.json": "8a2a19cd085bfbbe3a019426862e5c194ca2d015c0f44d44079263659e67e645",
+    "crecer.c": "746aa18736c971c9cf223cd1dabefa8330fa4c32da70e864514aeab69c9593ac",
+    "finalizar.sh": "20d21b0d6faf85b246090ebbb9b65fdf1ffad917198a17d0e8451851e11cd5b2",
+    "leer_par.py": "0b54a9e770952ea05c45bb993b631f81219dbbcef47f2cce27e966ad7c17e0bd",
+    "par.py": "b5096a3f3e77d0f4fdb9c8dc4e02f78256154d8a99a428fe250670aee0fac3a6",
+    "preparar_entrega.py": "2a743378b1a4bf31ed47770a8a03e9491bdefbef877594560aaec41b7e3f3c47",
+    "verificar_par.sh": "b244da6843f3c8e47671b0546b0c2f1745039043204f804caa70ee69cde92322"
+  }
+}
