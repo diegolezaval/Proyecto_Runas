@@ -1,0 +1,51 @@
+{
+  "base": "58e76402f89bf996ad582a369ca33bf5941449e8",
+  "cobertura": "localizador 1 para 0<x<=6e-15; soporte completo hasta 6,2e-15",
+  "codigo": {
+    "cap.py": "b8237491aa2ec1e82ed3cb3a3bb62aaedeff8563feafb5f7027833a472398c65",
+    "control_archivo.py": "4c524d27c144a43bbf52e95d0d0a510414f878cb668ecf32f4b767819c425881",
+    "datos.py": "df8a9ce0d43a32c3c39e9f6a8293e1fbba985c6e5bacb9d65c749507c6763576",
+    "geometria.py": "70be546af7f5c70ffa3d9f676c6410faa4cafc5dd518e2fea643d43cc27a4ba9",
+    "larga.py": "abe008ffe907e714eb8a1c107ddf35bfa4c121b09b0dbb2f9500af504b40b037",
+    "modos_corte.py": "c405b6bb2bc0296df34092ed4ca92a1b981f10971e5c310033301f5dd38adc34",
+    "prueba_larga.py": "a055ed2002116d01636b8c45cbc0f07304e78ab8ef6887851d285e886cbc83e8",
+    "regular.c": "15ea71643cfc41f6c5efee9a97ff1936abcffe93647487afe916d515b1ffe616",
+    "reproducir.sh": "30e0582f1a6858801b4af8c191e019ae00441c0eafe26452b372cd01935d7af2"
+  },
+  "dictamen": "pasa el continuo terminal consigo mismo; cruce completo indeterminado",
+  "entorno": {
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "scipy": "1.17.0"
+  },
+  "instante_momento_solo_continuo": {
+    "adelantada": "1.46285781007e-9",
+    "conjunto": "2.57041246156e-9",
+    "original": "1.10755462579e-9"
+  },
+  "limpio": {
+    "coincidencia_byte_a_byte": true,
+    "comando": "bash reproducir.sh /ruta/a/los/ocho_ZIP",
+    "ocho_partes_reconstruidas": true,
+    "segundos": 33.619,
+    "sha256": {
+      "CONTROL.json": "8dd0027d0ce9d1770439c547a72157b47cca5d5e9675f7c77f36e07e06f9202a",
+      "LARGA.json": "2ed9a298addb744bc7a1c069bd98de0424b11b1efa46052aca86d6371d0d1f0f",
+      "MODOS.json": "e8f567e46fafada87a5800c45ce553019f8ecf676cf06d316f19b019691794b9",
+      "TERMINAL.json": "ff33c7170b647fbee8af3f8322d484580ea2c20781191e7de803d73b00628387"
+    }
+  },
+  "pasos_nuevos_M2": 0,
+  "pasos_nuevos_lineales": 0,
+  "pausas": [
+    "donantes",
+    "piloto",
+    "automatización"
+  ],
+  "rama": "ciencia/cp12-p4-validacion",
+  "segundos_calculo_terminal": 25.856,
+  "sha256_ZIP": "21526e2575a81e47a3674238e4e5ed551d6d6578588319efed6da2fbe67dd679",
+  "un_trabajador": true,
+  "verificacion_control": "El intervalo escrito se reproduce mediante recurrencia y serie por separado de cualquier adjunto."
+}
