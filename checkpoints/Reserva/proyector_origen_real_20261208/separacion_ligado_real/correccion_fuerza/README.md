@@ -6,7 +6,7 @@
 
 La versión histórica de `retomas.py` tomó `PARAM` de `par.py` como coeficientes de la fuerza. Los tres elementos de `PARAM` ajustan el logaritmo de la amplitud, el logaritmo de la frecuencia y el centro de la portadora en `medir.carrier`. El integrador usa `Grid.theta`. Usó el acoplamiento cuártico B = 99, el trilineal G = 1414,213562373095 y el mixto M = 100. [Integrador y observación](../../crecer.c) · [Preparación de la portadora](../../../carga_lenta_adelantada_20261205/medir.py)
 
-Para $a=\operatorname{Re}\Phi$, $b=\operatorname{Im}\Phi$, $\rho=a^2+b^2$ y $z=\chi$, la parte no lineal de la aceleración es
+Sean *a* y *b* las partes real e imaginaria de Φ, respectivamente. Con ρ = a² + b² y z = χ, la parte no lineal de la aceleración es
 
 $$
 S_a=-Ka,\quad S_b=-Kb,\quad S_z=-(G+Mz)\rho,\qquad
