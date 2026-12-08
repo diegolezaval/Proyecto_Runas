@@ -1,0 +1,10 @@
+# Reserva: proyector con origen radial real
+
+**Puerta manufacturada aprobada en τ=231 y 240.** Se usó el origen regular de la malla radial FV, la prolongación impar de r·q y la diferencia explícita entre el operador físico y el auxiliar. El lector recibió sólo el campo total en las dos celdas y las proyecciones del estado y de la fuerza efectiva. Las fases, la descomposición del Green radial y las contribuciones reservadas se abrieron al puntuar. Se mantuvo un solo trabajador.
+
+- **Entrada nula con retorno fuerte:** a τ=240, el retorno integrado tiene magnitud 0,3383393 E; la falsa lectura firmada fue −3,045×10⁻¹² E y −3,125×10⁻¹² Q. El error de primer momento firmado fue −1,443×10⁻¹⁰ E·τ.
+- **Entrada conocida con retorno y fuerza exterior de Φ y χ:** el máximo de error con el contraste R160/R240 y la prueba de prefijo fue 4,734×10⁻¹¹ E, 4,744×10⁻¹¹ Q y 7,922×10⁻⁹ E·τ. El error máximo del cruce entrada directa × entrada forzada fue 3,433×10⁻¹³ E, 3,427×10⁻¹³ Q y 5,914×10⁻¹¹ E·τ. El cierre puntual del balance total, con cruces, quedó por debajo de 5,72×10⁻¹⁶ E y 2,08×10⁻¹⁷ Q por unidad de tiempo.
+- Recortar la lectura a τ=231 cambió el acumulado de la prueba positiva en menos de 1,7×10⁻¹⁷ E, 1,6×10⁻¹⁷ Q y 2,6×10⁻¹⁵ E·τ. El contraste R160/R240 usa el mismo perfil, fase y objetivo de normalización en cada dominio; no es una cota teórica de pared.
+- La parte espectral del caso ciego usa un empalme exterior plano comparado en dos radios y una ventana de incrustación sólo para el fixture. Las dos familias de control verifican el lector con origen real dentro de los márgenes prerregistrados, pero no proporcionan una cota uniforme para la fuerza, el espectro de los pulsos M2 o la cola infinita.
+
+La reproducción limpia coincide byte por byte. Los resultados están en `RESULTADO.json`, y el protocolo de adquisición siguiente en `PAR_PROTOCOLO.md`. La aprobación habilita el par de vacío pero **no iguala el presupuesto incidente**. No se han abierto las donantes, ni la receptora ni el piloto.
