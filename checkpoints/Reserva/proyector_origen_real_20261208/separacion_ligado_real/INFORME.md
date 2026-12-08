@@ -1,5 +1,7 @@
 # Reserva: separar el estado ligado físico antes de leer la entrada
 
+> **Fe de erratas.** Retiré las proyecciones de fuerza de las retomas de esta entrega: usaban los ajustes de la portadora en lugar de los acoplamientos M2. La [corrección y su comprobación](FE_DE_ERRATAS.md) no alteran los controles ciegos, la lectura libre ni el dictamen.
+
 **Pasa el control ciego. La igualdad de los dos pulsos sigue indeterminada.** La separación elimina una lectura espuria que excedía la tolerancia aun con Φ=0. En las retomas físicas permite descomponer estados y corregir la parte libre reconstruible. No sustituye una cota de la cola forzada ni acredita la entrada tardía de las donantes.
 
 ## Primer momento nativo con cortes arbitrarios
@@ -27,18 +29,18 @@ Ambos cortes están dentro de las tolerancias registradas; mayor variación de c
 
 ## Retomas y lectura libre, sin nuevas evoluciones M2
 
-Se verificaron huellas y se proyectaron los estados y las fuerzas **en cada retoma**. Los dos valores aislados del operador radial se sitúan cerca de 6400.012364023673 y 6594.203604878068; el resto de la familia superior, si está sobre 6400, no se identifica con esos dos vectores. Los residuos físicos espaciales completos de los vectores prolongados, medidos con aritmética extendida, son 5.09e-13 y 4.19e-16, respectivamente; no son cotas de intervalo. En particular, el componente interior del primer residuo no debe reemplazarse por el pequeño salto de prolongación. El filtro espectral del resto usa potencias de A/6400 y sólo diagnostica norma de estado en λ≥6400; no acota ni la traza temporal ponderada ni ambos umbrales. Los rangos de solapamiento tampoco equivalen a incertidumbre física del lector.
+Se verificaron huellas y se proyectaron los estados **en cada retoma**. Las proyecciones de fuerza de esta entrega fueron retiradas; no se usan para ninguna conclusión. Los dos valores aislados del operador radial se sitúan cerca de 6400.012364023673 y 6594.203604878068; el resto de la familia superior, si está sobre 6400, no se identifica con esos dos vectores. Los residuos físicos espaciales completos de los vectores prolongados, medidos con aritmética extendida, son 5.09e-13 y 4.19e-16, respectivamente; no son cotas de intervalo. En particular, el componente interior del primer residuo no debe reemplazarse por el pequeño salto de prolongación. El filtro espectral del resto usa potencias de A/6400 y sólo diagnostica norma de estado en λ≥6400; no acota ni la traza temporal ponderada ni ambos umbrales. Los rangos de solapamiento tampoco equivalen a incertidumbre física del lector.
 
-| Rama | τ | Amplitudes χ de los dos modos | Proyecciones de fuerza χ en esa retoma |
-|---|---:|---:|---:|
-| original | 600 | 2.441682e-20 / 1.681045e-20 | 1.739379e-31 / -1.186959e-31 |
-| original | 700 | 2.441682e-20 / 1.681045e-20 | 1.055185e-31 / 6.014472e-32 |
-| original | 800 | 2.441682e-20 / 1.681045e-20 | -4.539313e-32 / -4.199912e-34 |
-| original | 900 | 2.441682e-20 / 1.681045e-20 | 1.68725e-32 / 1.838481e-32 |
-| adelantada | 600 | 3.058058e-20 / 2.579515e-20 | -4.559155e-32 / 9.94107e-30 |
-| adelantada | 700 | 3.058057e-20 / 2.579517e-20 | -4.096303e-30 / 1.721898e-29 |
-| adelantada | 800 | 3.058058e-20 / 2.579515e-20 | 6.275552e-30 / -6.549492e-30 |
-| adelantada | 900 | 3.058059e-20 / 2.579516e-20 | 5.66335e-30 / -5.177901e-31 |
+| Rama | τ | Amplitudes χ de los dos modos |
+|---|---:|---: |
+| original | 600 | 2.441682e-20 / 1.681045e-20 |
+| original | 700 | 2.441682e-20 / 1.681045e-20 |
+| original | 800 | 2.441682e-20 / 1.681045e-20 |
+| original | 900 | 2.441682e-20 / 1.681045e-20 |
+| adelantada | 600 | 3.058058e-20 / 2.579515e-20 |
+| adelantada | 700 | 3.058057e-20 / 2.579517e-20 |
+| adelantada | 800 | 3.058058e-20 / 2.579515e-20 |
+| adelantada | 900 | 3.058059e-20 / 2.579516e-20 |
 
 En la continuación libre desde τ=600 ambos modos se retiraron con sus velocidades y fase, conservando la historia original anterior a la retoma. Los siguientes cambios incluyen la respuesta del lector a ese empalme; no los confundimos con una corrección desde el lanzamiento de la trayectoria M2 física.
 

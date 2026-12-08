@@ -6,14 +6,10 @@ from scipy.fft import next_fast_len
 from ligado import spatial,geom,osc,sha,dump,LD,P,N,LL,V
 from cola_lectura import trace,bilinear,score
 from leer_par import center
-from par import PARAM
+from fuerzas_m2 import benchmark, force
+THETA_FISICO=benchmark()
 ROOT=Path(sys.argv[1]);FREE=Path(sys.argv[2]);CONTROL=Path(sys.argv[3]);OUT=Path(sys.argv[4])
 assert json.loads(CONTROL.read_text())['pasa'], 'Calibración no acreditada'
-def force(q):
-    a,b,c=q; B,G,M=PARAM.astype(LD)
-    rho=a*a+b*b
-    g=2*B*rho+G*c+.5*M*c*c
-    return np.array([-g*a,-g*b,-(M*c+G)*rho])
 def proj(w,z,arr):
     n=min(len(w),arr.shape[1])
     return (arr[:,:n]*np.sqrt(w[:n]))@z[:,:n].T
@@ -39,7 +35,7 @@ def one(name,sp):
         tick=p.stem[3:]
         j=np.load(p)
         q=j['q'][:,1:].astype(LD);v=j['v'][:,1:].astype(LD)
-        A=proj(w,z,q);B=proj(w,z,v);F=proj(w,z,force(q))
+        A=proj(w,z,q);B=proj(w,z,v);F=proj(w,z,force(q,THETA_FISICO))
         col=np.array([1,1,100],dtype=LD)
         k=(col[:,None]**2+np.array(lam));nu=np.sqrt(k*(1-LL**2*k/4))
         # Field and normalized modal energy amplitude only, no inferred late-time envelope.

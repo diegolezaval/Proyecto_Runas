@@ -20,7 +20,7 @@ snapshot=[]
 for b in ('original','adelantada'):
     for T in ('600','700','800','900'):
         rr=d[b]['retomas'][T]
-        snapshot.append(f"| {b} | {T} | {fmt(rr['radicando_amplitud_raiz'][2])} | {fmt(rr['proyeccion_F_en_retoma_no_en_intervalo'][2])} |")
+        snapshot.append(f"| {b} | {T} | {fmt(rr['radicando_amplitud_raiz'][2])} |")
 score=[]
 for b in ('original','adelantada'):
     for k,v in d[b]['bloques_libres'].items():
@@ -30,6 +30,8 @@ nom=[2.e-8-init[0],2.e-8-init[1],-(2.e-5-init[2])]
 def maxpref():
     return max(findmax(b['cambio_prefijo_EQM']) for case in ('nulo','positivo') for b in s['controles'][case]['cortes_231_240'] if 'cambio_prefijo_EQM' in b)
 txt=f"""# Reserva: separar el estado ligado físico antes de leer la entrada
+
+> **Fe de erratas.** Retiré las proyecciones de fuerza de las retomas de esta entrega: usaban los ajustes de la portadora en lugar de los acoplamientos M2. La [corrección y su comprobación](FE_DE_ERRATAS.md) no alteran los controles ciegos, la lectura libre ni el dictamen.
 
 **Pasa el control ciego. La igualdad de los dos pulsos sigue indeterminada.** La separación elimina una lectura espuria que excedía la tolerancia aun con Φ=0. En las retomas físicas permite descomponer estados y corregir la parte libre reconstruible. No sustituye una cota de la cola forzada ni acredita la entrada tardía de las donantes.
 
@@ -55,10 +57,10 @@ Ambos cortes están dentro de las tolerancias registradas; mayor variación de c
 
 ## Retomas y lectura libre, sin nuevas evoluciones M2
 
-Se verificaron huellas y se proyectaron los estados y las fuerzas **en cada retoma**. Los dos valores aislados del operador radial se sitúan cerca de {lo['lambda_']:.12f} y {hi['lambda_']:.12f}; el resto de la familia superior, si está sobre 6400, no se identifica con esos dos vectores. Los residuos físicos espaciales completos de los vectores prolongados, medidos con aritmética extendida, son {lo['full_residual_extended']:.3g} y {hi['full_residual_extended']:.3g}, respectivamente; no son cotas de intervalo. En particular, el componente interior del primer residuo no debe reemplazarse por el pequeño salto de prolongación. El filtro espectral del resto usa potencias de A/6400 y sólo diagnostica norma de estado en λ≥6400; no acota ni la traza temporal ponderada ni ambos umbrales. Los rangos de solapamiento tampoco equivalen a incertidumbre física del lector.
+Se verificaron huellas y se proyectaron los estados **en cada retoma**. Las proyecciones de fuerza de esta entrega fueron retiradas; no se usan para ninguna conclusión. Los dos valores aislados del operador radial se sitúan cerca de {lo['lambda_']:.12f} y {hi['lambda_']:.12f}; el resto de la familia superior, si está sobre 6400, no se identifica con esos dos vectores. Los residuos físicos espaciales completos de los vectores prolongados, medidos con aritmética extendida, son {lo['full_residual_extended']:.3g} y {hi['full_residual_extended']:.3g}, respectivamente; no son cotas de intervalo. En particular, el componente interior del primer residuo no debe reemplazarse por el pequeño salto de prolongación. El filtro espectral del resto usa potencias de A/6400 y sólo diagnostica norma de estado en λ≥6400; no acota ni la traza temporal ponderada ni ambos umbrales. Los rangos de solapamiento tampoco equivalen a incertidumbre física del lector.
 
-| Rama | τ | Amplitudes χ de los dos modos | Proyecciones de fuerza χ en esa retoma |
-|---|---:|---:|---:|
+| Rama | τ | Amplitudes χ de los dos modos |
+|---|---:|---:|
 {chr(10).join(snapshot)}
 
 En la continuación libre desde τ=600 ambos modos se retiraron con sus velocidades y fase, conservando la historia original anterior a la retoma. Los siguientes cambios incluyen la respuesta del lector a ese empalme; no los confundimos con una corrección desde el lanzamiento de la trayectoria M2 física.
@@ -79,6 +81,6 @@ Path('INFORME.md').write_text(txt)
 paths=['INFORME.md','PROTOCOLO.md','LIMPIA.sha256','ligado.py','retomas.py','control.sh','reproducir.sh','entregar.py']
 files={f:sha(f) for f in paths}
 files.update({f:sha(R/f) for f in ('CALIBRACION.json','RETOMAS.json')})
-rec={'base':'aa9c5043a13c836bbef5a5fe1b72a7fe435c71c5','reproduccion_limpia_byte_a_byte':True,
+rec={'base':'aa9c5043a13c836bbef5a5fe1b72a7fe435c71c5','reproduccion_limpia_byte_a_byte':True, 'alcance':'calibración y campos conservados de retomas; verificar errata y control de fuerza por separado',
      'puerta':'indeterminada','M2_pasos_nuevos':0,'trabajadores':1,'sha256':files}
 Path('RECIBO.json').write_text(json.dumps(rec,indent=2,sort_keys=True)+'\n')

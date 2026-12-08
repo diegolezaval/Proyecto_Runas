@@ -1,19 +1,28 @@
 {
   "M2_pasos_nuevos": 0,
+  "alcance_reproduccion_byte_a_byte": "Control de fuerza de una celda y retiro de columna. La prueba ciega y los dem\u00e1s resultados conservan su verificaci\u00f3n previa. Fuerzas f\u00edsicas no recalculadas: retomas crudas no disponibles.",
   "base": "aa9c5043a13c836bbef5a5fe1b72a7fe435c71c5",
+  "correccion_de": "0410415ea91b23497d9bff27a027d52a7dceb385",
   "puerta": "indeterminada",
   "reproduccion_limpia_byte_a_byte": true,
+  "retomas_anteriores_sha256": "9c14e6aded3efdd6fadcf046cf4749f92ce3f264068128e7779120c9c31678d9",
   "sha256": {
     "CALIBRACION.json": "b6f72429307c47ca9058489a02efb0a7d78fa393705f8256d9d1509b3d158dcb",
-    "INFORME.md": "f9c35f44bd06298b32a87d0ef5d23f57d0da33694a277c774d0ee3505af05c76",
-    "LIMPIA.sha256": "1a716b457add47687186e5849beb3c927afe942f7affed5763d88a6bbafbedba",
+    "CONTROL_FUERZA.json": "e568d9ae6ff257756149bcd2254f8d838e81b23cdcfce6b2a50689945281179f",
+    "FE_DE_ERRATAS.md": "35189aa2dc108ffb86159d4cdaf54673d91ab0a2e8065d92d541c572628d78f2",
+    "INFORME.md": "49ead4933670500ec7a73cad691e1a53a9470ce0e1f92a9be2a8b6839640427a",
+    "LIMPIA.sha256": "0c6c512a6933b3da97ce8b95a5397536b5a6d9222a8426f40561fcea7ba1d57b",
     "PROTOCOLO.md": "12e78421585fdf0e5a123e3ba339aecd63f7d6e0cc9ffdc902772b19f847a6c2",
-    "RETOMAS.json": "9c14e6aded3efdd6fadcf046cf4749f92ce3f264068128e7779120c9c31678d9",
+    "RETOMAS.json": "610185336063277dfa64fc6635aeb3a6fc4f1bf8dd090722cd97ef3eaa232500",
     "control.sh": "d823ac481e46454ebefb92210abb0cd9083f0fabdc553e65bd7ae0519fc55f0a",
-    "entregar.py": "e5d1b54620106d2adcf2d7291bb8acf295807a41d56ece54e734c8796036fe21",
+    "entregar.py": "3c15bd8781f196ba61b516929eea3569eecf2ec7a61629134362af4d80301603",
+    "fuerzas_m2.py": "3c24439f45dfd18abe2f6c46fe6f66992c63e16ea7e86545352dd9332e93b9da",
     "ligado.py": "95f1cb4d0b6d21f0d2cc3ba44cb18ee3afc65cffafb31347b4530cfd9f244f01",
-    "reproducir.sh": "cf55813888b229f655a80b241938b7b23324d782f0fb3161ce419b2c3f0d1ebf",
-    "retomas.py": "aadab3f962da0ba7d2bdc9b833c0bda0f8e1415a7949b7e72220f439a5dcc74e"
+    "quitar_columna.py": "94242056c174357487f0b5f98209c2dcd61af1883ecb9ce422226a1b96909c0c",
+    "releer_fuerzas.py": "eae7cc4a30fcffae6c95bf8a76485c8d045c28339c3f470a3b216865af61b2a5",
+    "reproducir.sh": "030205cb7aeffd42e6a97ed83337ae9720a013b257e77eb96e018cb3b80b8e12",
+    "retomas.py": "17fcfa7c538db8a37b7c4422224bfbce968521fddd73d10a40e58b6d1f86dcab",
+    "verificar_fuerza.py": "d2304e66c830e19d76d6d99cbf76ea6bb712a823f255a6c4e5691c75945d0f4e"
   },
   "trabajadores": 1
 }
