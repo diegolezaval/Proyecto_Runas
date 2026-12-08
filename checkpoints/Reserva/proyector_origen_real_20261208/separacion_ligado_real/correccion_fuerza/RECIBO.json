@@ -1,0 +1,92 @@
+{
+  "archivos_entrega": {
+    "FUERZAS.json": "47bb9f914fe87d44adff38d0c09d1b19ec1b39916e890d0b6777f15fa29174f3",
+    "README.md": "18e45585385be8defb1303dde9ee170021d2f325eff9e6bdde38a45829cb1965",
+    "recalcular.py": "faf2d7236c4ec2985860466edb28156f5f3ee9cdc5d0b3e7dd9f2633f43409b1"
+  },
+  "archivos_inmutables": {
+    "checkpoints/Reserva/paso2_20261117/ensayo.py": "e3d8d663d72e22945206b9fcc8328adbb3d04d5161d64c2940dc53e783e54677",
+    "checkpoints/Reserva/proyector_origen_real_20261208/crecer.c": "746aa18736c971c9cf223cd1dabefa8330fa4c32da70e864514aeab69c9593ac",
+    "checkpoints/Reserva/proyector_origen_real_20261208/par.py": "b5096a3f3e77d0f4fdb9c8dc4e02f78256154d8a99a428fe250670aee0fac3a6",
+    "checkpoints/Reserva/proyector_origen_real_20261208/separacion_ligado_real/fuerzas_m2.py": "3c24439f45dfd18abe2f6c46fe6f66992c63e16ea7e86545352dd9332e93b9da",
+    "checkpoints/Reserva/proyector_origen_real_20261208/separacion_ligado_real/ligado.py": "95f1cb4d0b6d21f0d2cc3ba44cb18ee3afc65cffafb31347b4530cfd9f244f01",
+    "checkpoints/Reserva/proyector_origen_real_20261208/separacion_ligado_real/releer_fuerzas.py": "eae7cc4a30fcffae6c95bf8a76485c8d045c28339c3f470a3b216865af61b2a5",
+    "checkpoints/Reserva/proyector_origen_real_20261208/separacion_ligado_real/retomas.py": "17fcfa7c538db8a37b7c4422224bfbce968521fddd73d10a40e58b6d1f86dcab",
+    "herramientas/modelo_m2.py": "87562e977135cc5092ef3567b5980f58e726187e4df5c418de4660291702374f"
+  },
+  "casos_fisicos_nuevos": 0,
+  "commit_fe_de_erratas": "8a7309d14e740fad0b334f0a06877d041c743bd6",
+  "commit_historico": "0410415ea91b23497d9bff27a027d52a7dceb385",
+  "comparacion_con_lector_fe_de_erratas": {
+    "adelantada": {
+      "max_diferencia_absoluta": 2.0394138002494897e-21,
+      "max_fraccion_margen_numerico": 7.528708208032081e-06,
+      "valores": 66
+    },
+    "original": {
+      "max_diferencia_absoluta": 2.0054525431079327e-21,
+      "max_fraccion_margen_numerico": 4.861168823809992e-06,
+      "valores": 60
+    }
+  },
+  "detalle_retomas": {
+    "adelantada": 11,
+    "original": 10
+  },
+  "donantes": 0,
+  "entorno": {
+    "bits_mantisa_np_longdouble_sin_oculto": 63,
+    "cc": "cc (Debian 14.2.0-19) 14.2.0",
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5",
+    "plataforma": "x86_64",
+    "python": "3.12.16",
+    "scipy": "1.17.0"
+  },
+  "huellas_continuacion_libre": {
+    "adelantada_bordes.json": "61ea425b0792d420081df0cdc74220d5abe0f747ba007d9f9bb2c784085a5c70",
+    "adelantada_libre.npz": "93cef3fa5c02c1b289af8a45f9372eb12721b6cb155d904449d900e977d62aaf",
+    "original_bordes.json": "c5c66e3e8100686725dc68ea319cdd642b969ddd95f63f1825eff43752624a8a",
+    "original_libre.npz": "cc1b6ec6bde8045594062361c84257012f1ac6d3ae65e8dde2ada4134f6d27d8"
+  },
+  "huellas_historicas_reproducidas_par": {
+    "adelantada": {
+      "empalme.npz": "3156e91a3c1b73b0b33ce3f973c430937e382ea69c64c486726c38afb56f40a7",
+      "inicio.npz": "6a9c4d4600b1c5960fc3fd0f037caee2f8aa1cd4d6dc1e6f6b6df689b45985ae",
+      "proyeccion_y_cola.npy": "83589b69acb869af44fdd9170a5a9b69625355df1a0526fc51b7529d305946c6",
+      "sondas.npy": "9b01b25c9fd09e127bfcf30c81bf21d8bdd0b334d2b7c5fa0ae3d0b1c52defe7"
+    },
+    "original": {
+      "inicio.npz": "11e67771a1d93bc148f2d106bba4f9c19f57776ccc7559976fa93c3d2592bbb9",
+      "proyeccion_y_cola.npy": "57916ab8d0d0c179f1b1b7504f8413496b72a55e3c6d1af9829a582e3ea690a7",
+      "sondas.npy": "f139ea8e3c8afdd0c15efeab980db7436408514a06636153dcc48d389f5aa84f"
+    }
+  },
+  "huellas_relectura_original": {
+    "CALIBRACION.json": "b6f72429307c47ca9058489a02efb0a7d78fa393705f8256d9d1509b3d158dcb",
+    "RETOMAS.json": "610185336063277dfa64fc6635aeb3a6fc4f1bf8dd090722cd97ef3eaa232500"
+  },
+  "identidad_retomas": "Las huellas de los datos q y v están en FUERZAS.json. Los archivos NPZ contienen tiempo de ejecución.",
+  "maximo_error_absoluto_con_crecer_c": 7.50017627457932e-18,
+  "orden_componentes": [
+    "Re Phi",
+    "Im Phi",
+    "chi"
+  ],
+  "pasos_M2_reproduccion_vacio": {
+    "adelantada": 1284000,
+    "original": 900000
+  },
+  "pasos_lineales_reproduccion_continuacion_libre": {
+    "adelantada": 400000,
+    "original": 400000
+  },
+  "puerta_presupuesto_incidente": "indeterminada",
+  "replicas_SHA256": {
+    "limpia_64": "47bb9f914fe87d44adff38d0c09d1b19ec1b39916e890d0b6777f15fa29174f3",
+    "limpia_96": "47bb9f914fe87d44adff38d0c09d1b19ec1b39916e890d0b6777f15fa29174f3",
+    "primaria_64": "47bb9f914fe87d44adff38d0c09d1b19ec1b39916e890d0b6777f15fa29174f3"
+  },
+  "sha256_resultado_integral_con_fuerzas_lector_oficial": "39954dbf661b2ee9f7bedee052f024091d1ef1cea5713f3763b7db0a03acf135",
+  "trabajadores": 1
+}
