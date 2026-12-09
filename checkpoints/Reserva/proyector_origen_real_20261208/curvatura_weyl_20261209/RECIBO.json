@@ -1,0 +1,30 @@
+{
+  "base": "d297d4ab811cba139086a14b53ac2aaf3f573186",
+  "bloques_reservados_sin_ajuste": [
+    [
+      600,
+      700
+    ],
+    [
+      700,
+      800
+    ],
+    [
+      800,
+      900
+    ]
+  ],
+  "nota": "Se reconstruyeron las ocho partes originales y se verificaron sus huellas internas; no se publican datos crudos.",
+  "pasos_M2_nuevos": 0,
+  "pasos_evolucion_lineal_nuevos": 0,
+  "reproducir_desde_checkout": "bash checkpoints/Reserva/proyector_origen_real_20261208/curvatura_weyl_20261209/reproducir.sh /ruta/a/las/ocho/partes",
+  "retomas_tau": 600,
+  "segundos_reproduccion": 7.434,
+  "sha256_salidas_byte_a_byte": {
+    "CRUCE.json": "4585913f3d5e458df3182134618f983a8286ec7812311727091d25828ce895dd",
+    "DISCOS.json": "687e24ae1c7bb5ff12b886e36514c8ca93b4a3ad89a9fbb6264d0a0329d26d66",
+    "WEYL.json": "3576267d4744b79d7afdde209b91502ec3374184d309c4a3ae3e57ef73cd0db5"
+  },
+  "trabajadores": 1,
+  "zip_reconstruido_sha256": "21526e2575a81e47a3674238e4e5ed551d6d6578588319efed6da2fbe67dd679"
+}
