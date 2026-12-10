@@ -1,0 +1,54 @@
+{
+  "archivos_base_con_sha_git_verificado_y_sha256": 11,
+  "base": "357d219b952e12621de5b234b9fc091c93d0a26c",
+  "bloques_reservados_usados_para_ajustar": false,
+  "comparacion_independiente": {
+    "ALTERNATIVO.json": {
+      "control_adjuntado": 7.200881865280617e-12,
+      "recalculado": 7.200862649310522e-12,
+      "solapan_8_amplitudes_K1_D_norma_ganancia": true
+    },
+    "RESULTADO.json": {
+      "control_adjuntado": 7.2007292408741785e-12,
+      "recalculado": 7.20072637271979e-12,
+      "solapan_8_amplitudes_K1_D_norma_ganancia": true
+    }
+  },
+  "copia_limpia_byte_por_byte": {
+    "ALTERNATIVO.json": "d9194c74a06ba200b89018a3e5446addb2cc9dff3cf2a3b747b9e90dcf024b88",
+    "RESULTADO.json": "88f65630541cf15ad9a7e85bce88d270956e3fb0fff04f93b2827e0e940c9665"
+  },
+  "huellas_entrega": {
+    "ALTERNATIVO.json": "d9194c74a06ba200b89018a3e5446addb2cc9dff3cf2a3b747b9e90dcf024b88",
+    "BASE.json": "34c4e35dced9561dae67ba2f36c3a065c5ac4a77d4146627c7d4fe499d846855",
+    "CONTRASTE.json": "0489e6233fcfb6075a12bdd7a1b2bb4a8079063d74d9141f312672a48be062bf",
+    "INFORME.md": "229a20980f63c2796526d62a7c9bb53d28ad647ea329d85703747dec504ea492",
+    "PRESUPUESTO.json": "f95bae6344f2b0ae11f5272125df430b05fae91ebe5f57d0666d22dbd6e5964a",
+    "PRUEBA.md": "0cc6d71a556929d756287d85348940c1dcd51baecb4ecbd2e28c02bd8fadbc67",
+    "RESULTADO.json": "88f65630541cf15ad9a7e85bce88d270956e3fb0fff04f93b2827e0e940c9665",
+    "auditar.py": "7eeb5683ec8891878a7d5fa9014e1af77106dcecdc82d16e9f5c12f4fd0bf118",
+    "espectral.c": "10ccc3dfbe09716f219e2d00ca9f6573e5e249b6257a97893af0b59516594a9b",
+    "momento.py": "99c54c8a870c1fd8c14e49ee5bb419f44b3355183c27758e30cfded578afe9db",
+    "reproducir.sh": "4a52985164f4f4f5c26826a0d9eac23305e05b94c4e034530768d42c93104b83"
+  },
+  "huellas_internas_adjunto_verificadas": 10,
+  "pasos_nuevos_M2": 0,
+  "pasos_nuevos_lineales_temporales": 0,
+  "presupuesto_fisico_completo_acreditado": false,
+  "rama": "ciencia/cp12-p4-validacion",
+  "retomas_zip_reconstruido_sha256": "21526e2575a81e47a3674238e4e5ed551d6d6578588319efed6da2fbe67dd679",
+  "segundos": {
+    "calculo_principal": 30.984,
+    "control_alternativo": 27.412,
+    "reproduccion_limpia_dos_calculos_y_reconstruccion": 59.15
+  },
+  "trabajadores": 1,
+  "versiones": {
+    "arquitectura": "x86_64",
+    "compilador": "14",
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5",
+    "python": "3.12.16"
+  },
+  "zip_adjunto_sha256": "18557463225678060e331f1ace96e4f563d3353b6c375d5d181d949810ba76ab"
+}
