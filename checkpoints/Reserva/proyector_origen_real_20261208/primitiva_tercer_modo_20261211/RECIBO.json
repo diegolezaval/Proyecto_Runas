@@ -1,0 +1,43 @@
+{
+  "base": "964a46f9ef4add6f397668e47c9c88d54012c9fb",
+  "bloques_reservados_usados_para_ajuste": false,
+  "copia_limpia_byte_por_byte": {
+    "CRUCE_FISICO.json": "77820831485c50e1e5f66f9556c3dd242fe45f550fa9883af49c12b786d9c3d1",
+    "PROPIO.json": "d3c84efe5f88dd0d8babf76d9f51d42c2bacfc070b7622313555e4ef832cb7fe"
+  },
+  "entrega_sha256": {
+    "CONTRASTE.json": "6a566c1ae1398dbc9ce7f5eae8648d7934b43129ac2da8ddd29418a2feb8f77a",
+    "CRUCE_FISICO.json": "77820831485c50e1e5f66f9556c3dd242fe45f550fa9883af49c12b786d9c3d1",
+    "INFORME.md": "0c734527b7332eb748770505d09cc5c5dfcea00fe21503a86785a9446f433f51",
+    "PROPIO.json": "d3c84efe5f88dd0d8babf76d9f51d42c2bacfc070b7622313555e4ef832cb7fe",
+    "PRUEBA.md": "25a9bd7d4619d8c2da036c7c6f233c2848fab6c4f9a993fad25ffba39dc9a7f5",
+    "cruce.py": "7460cf0a858db1ffa3a2a97b9fd163307b0503abbd0790e345e6d73e4425a8d7",
+    "propio.py": "aa7be326d5e1c3331fb82c560608b3a3750a05ebddad217205f73a94d86e8ba7",
+    "reproducir.sh": "db14cd686ae713f1a1f918093d6d0061c27fac4ff2059cc65f4d5222091904c7"
+  },
+  "ficheros_base_sha256_con_blob_git_cotejado": {
+    "checkpoints/Reserva/proyector_origen_real_20261208/borde_superior_flujo_20261208/RESULTADO.json": "6e03d7ccf02d9366f7e5f69fcf070e6ca538249f07a057702723b231fb040ac8",
+    "checkpoints/Reserva/proyector_origen_real_20261208/residuos_abiertos_20261208/reconstruir.py": "a34f4839f64dfe1383879322194049601b7d0dee7bc81c1d9c5650dd9143f555",
+    "checkpoints/Reserva/proyector_origen_real_20261208/tercer_modo_fisico_20261210/ALTERNATIVO.json": "d9194c74a06ba200b89018a3e5446addb2cc9dff3cf2a3b747b9e90dcf024b88",
+    "checkpoints/Reserva/proyector_origen_real_20261208/tercer_modo_fisico_20261210/PRESUPUESTO.json": "f95bae6344f2b0ae11f5272125df430b05fae91ebe5f57d0666d22dbd6e5964a",
+    "checkpoints/Reserva/proyector_origen_real_20261208/tercer_modo_fisico_20261210/RESULTADO.json": "88f65630541cf15ad9a7e85bce88d270956e3fb0fff04f93b2827e0e940c9665"
+  },
+  "miembros_declarados_del_adjunto_verificados": 3,
+  "nuevo_cargo_incidente": 0,
+  "pasos_evolucion_M2_nuevos": 0,
+  "pasos_evolucion_lineal_temporales_nuevos": 0,
+  "presupuesto_completo_acreditado": false,
+  "retomas_zip_reconstruido_sha256": "21526e2575a81e47a3674238e4e5ed551d6d6578588319efed6da2fbe67dd679",
+  "segundos": {
+    "cruce": 0.403,
+    "limpia": 3.672,
+    "propio": 0.398
+  },
+  "trabajadores": 1,
+  "versiones": {
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5",
+    "python": "3.12.16"
+  },
+  "zip_adjunto_sha256": "26666fd2154be615da03765efe9dac2b91723bcbcd7581819a001c43b92ac1bc"
+}

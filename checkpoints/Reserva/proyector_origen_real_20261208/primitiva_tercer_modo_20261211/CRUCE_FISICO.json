@@ -1,0 +1,115 @@
+{
+  "cargo_nuevo": 0,
+  "coef_conjunto_cota_extremos_E": 6.517641600045825e-13,
+  "controles_racionales_cruce": 36,
+  "corte_espectral": "6000",
+  "cota_conjunta_E_sin_peso": 1.303528320009165e-12,
+  "cota_conjunta_Q_sin_peso": 1.6551363116261226e-14,
+  "cota_conjunta_resto_Etau_sin_bordes": 5.210473650135938e-13,
+  "fuente_futura_incluida": false,
+  "incluye_sector_fisico_terminal_sin_lector": true,
+  "lector_auxiliar_incluido": false,
+  "primer_momento_completo_uniforme_acreditado": false,
+  "pulsos": {
+    "adelantada": {
+      "bandas_por_campo": {
+        "Phi": {
+          "amplitud_escalar_tercer_modo": 9.860430811761019e-18,
+          "bandas": {
+            "lambda_mayor_igual_6000": {
+              "cota_TV_primitiva_E": 2.1089301029519627e-26,
+              "cota_TV_primitiva_Q": 2.6155358498875095e-28,
+              "cuerda_inferior": 4.571340114728545e-12,
+              "norma_combinada_q_v": 6.546370651736303e-15,
+              "resto_primer_momento_sin_bordes": 9.22674773708976e-18
+            },
+            "lambda_menor_6000": {
+              "cota_TV_primitiva_E": 4.677981178281816e-13,
+              "cota_TV_primitiva_Q": 5.939799232620908e-15,
+              "cuerda_inferior": 0.002501807270254446,
+              "norma_combinada_q_v": 0.15220595645347007,
+              "resto_primer_momento_sin_bordes": 3.7396814965735084e-13
+            }
+          }
+        },
+        "chi": {
+          "amplitud_escalar_tercer_modo": 3.9270642508712656e-22,
+          "bandas": {
+            "lambda_mayor_igual_6000": {
+              "cota_TV_primitiva_E": 2.775035877426613e-34,
+              "cota_TV_primitiva_Q": 5e-324,
+              "cuerda_inferior": 2.859498610623696e-12,
+              "norma_combinada_q_v": 1.704135703056086e-18,
+              "resto_primer_momento_sin_bordes": 1.94092479507891e-25
+            },
+            "lambda_menor_6000": {
+              "cota_TV_primitiva_E": 7.699875972776729e-23,
+              "cota_TV_primitiva_Q": 5e-324,
+              "cuerda_inferior": 0.0015649490595310172,
+              "norma_combinada_q_v": 4.81542258996964e-07,
+              "resto_primer_momento_sin_bordes": 9.840417393629696e-23
+            }
+          }
+        }
+      },
+      "normas_FV_q_v_retoma": [
+        0.025621981049815754,
+        0.02562198128126531,
+        1.307732557918934e-07,
+        0.0820038725676454,
+        0.08200387249076763,
+        3.503302675696964e-05
+      ]
+    },
+    "original": {
+      "bandas_por_campo": {
+        "Phi": {
+          "amplitud_escalar_tercer_modo": 3.8777945373700265e-18,
+          "bandas": {
+            "lambda_mayor_igual_6000": {
+              "cota_TV_primitiva_E": 7.932142748431771e-27,
+              "cota_TV_primitiva_Q": 9.837596654297987e-29,
+              "cuerda_inferior": 4.571340114728545e-12,
+              "norma_combinada_q_v": 6.260946922017904e-15,
+              "resto_primer_momento_sin_bordes": 3.4703796039480625e-18
+            },
+            "lambda_menor_6000": {
+              "cota_TV_primitiva_E": 1.839660420406548e-13,
+              "cota_TV_primitiva_Q": 2.335882325509344e-15,
+              "cuerda_inferior": 0.002501807270254446,
+              "norma_combinada_q_v": 0.15220255354344436,
+              "resto_primer_momento_sin_bordes": 1.4706651805512144e-13
+            }
+          }
+        },
+        "chi": {
+          "amplitud_escalar_tercer_modo": 2.993976381801869e-22,
+          "bandas": {
+            "lambda_mayor_igual_6000": {
+              "cota_TV_primitiva_E": 2.0066370522392505e-34,
+              "cota_TV_primitiva_Q": 5e-324,
+              "cuerda_inferior": 2.859498610623696e-12,
+              "norma_combinada_q_v": 1.6163076817582528e-18,
+              "resto_primer_momento_sin_bordes": 1.403488740847176e-25
+            },
+            "lambda_menor_6000": {
+              "cota_TV_primitiva_E": 5.871830094590598e-23,
+              "cota_TV_primitiva_Q": 5e-324,
+              "cuerda_inferior": 0.0015649490595310172,
+              "norma_combinada_q_v": 4.816635622803649e-07,
+              "resto_primer_momento_sin_bordes": 7.504180482846214e-23
+            }
+          }
+        }
+      },
+      "normas_FV_q_v_retoma": [
+        0.025619574987506378,
+        0.025619574987501992,
+        1.3080183203662902e-07,
+        0.08200387248648544,
+        0.08200387248649042,
+        3.5042287862702975e-05
+      ]
+    }
+  }
+}
