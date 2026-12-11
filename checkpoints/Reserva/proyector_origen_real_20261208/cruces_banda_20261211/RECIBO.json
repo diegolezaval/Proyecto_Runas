@@ -1,0 +1,31 @@
+{
+  "adjunto": {
+    "bytes": 10492,
+    "coeficientes_temporales_exactos": 8,
+    "huellas_internas_aprobadas": 3,
+    "momentos_exactos": 9,
+    "sha256": "5ec5aa72028e9b49cfb59e0c540c3f06a65ed6c17a5ce3c21edc953459fd3db3"
+  },
+  "anclaje_de_fuentes": "BASE.json",
+  "base": "fa9b9d31ff484bffa98500c75d941c45ed3b9d30",
+  "calculo_principal_segundos": 11.641,
+  "cargo_nuevo_linea_3": 0,
+  "evoluciones_M2": 0,
+  "evoluciones_temporales_lineales": 0,
+  "exterior_completo_certificado": false,
+  "limpia": {
+    "byte_identico": true,
+    "copia_de_fuentes_fijadas": true,
+    "segundos": 12.006,
+    "sha256": "27f3fdade76e17a976026484e7c09f3ee7f2fa27c3ba223f1f727f0b87eded95"
+  },
+  "publica_el_adjunto": false,
+  "rama": "ciencia/cp12-p4-validacion",
+  "trabajadores": 1,
+  "versiones": {
+    "gcc": "14.2.0",
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5",
+    "python": "3.12.16"
+  }
+}
