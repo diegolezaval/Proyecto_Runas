@@ -1,0 +1,63 @@
+{
+  "adjunto": {
+    "bytes": 89415,
+    "componentes_en_extremos_cotejadas": 128,
+    "huellas_internas": 12,
+    "reproduccion_independiente": "cinco puntos FV a dos radios y ejemplo de integración local; se reutilizan los 512 recintos abiertos del adjunto",
+    "sha256": "5ae60f1ed335537bb5dd3b0f0481573404e010ee9e95112504e513f6fc57dd9c",
+    "sha256_cotas_Weyl": "04db3eb75ae8497d619253be561528e6dfc958a06a515c45c00d0aad843391b7"
+  },
+  "cargo_nuevo_linea_3": 0,
+  "entorno": {
+    "arquitectura": "x86_64",
+    "blas_hilos": 1,
+    "filtro_y_prefijo_bits_significando": 113,
+    "gcc": "14.2.0",
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "python_asserts_activos": true,
+    "recintos_recurrencia_bits_significando": 64
+  },
+  "evoluciones_M2": 0,
+  "evoluciones_lineales_en_tiempo": 0,
+  "igualdad_vacio_acreditada": false,
+  "numero_trabajadores": 1,
+  "rama": "ciencia/cp12-p4-validacion",
+  "replica": {
+    "celdas": 512,
+    "cmp_identicas": [
+      "RECINTOS.tsv.gz",
+      "EXTREMOS.json",
+      "MOMENTO.json",
+      "CONTROLES.json",
+      "RECINTOS.json"
+    ],
+    "metodo": "Copia nueva con fuentes versionadas verificadas por BASE.json; reconstrucción independiente de las ocho partes, recompilación y comparación byte por byte de cinco salidas.",
+    "recintos_complejos_no_subidos": "RECINTOS.json se regenera en limpio; en Git quedan máximos, extremos y TSV de cotas dirigidas por subintervalo.",
+    "recintos_por_pulso_campo_signo": 4096
+  },
+  "retomas": {
+    "empalmes_adelantada_en_prefijo": 1,
+    "filas_prefijo": {
+      "adelantada": 984000,
+      "original": 600000
+    },
+    "partes": 8,
+    "sha256_zip_reconstruido": "21526e2575a81e47a3674238e4e5ed551d6d6578588319efed6da2fbe67dd679",
+    "tau": 600,
+    "verificacion_miembros": true
+  },
+  "revision_base": "1556f072323c3c78031f271240253438f4101bf8",
+  "sha256_salidas": {
+    "CONTROLES.json": "a98824f776f4863f2c2fa06b32bcc05de63d00e976816d7808dbb26000951af1",
+    "EXTREMOS.json": "f7a1e37c6dc181d91bbf5c41327129757e900be1dc6a7107acab70ce802a7157",
+    "MOMENTO.json": "6c78b18e7322c7d4d7187b01b0352622634717e3d2cb99ec78c119212a97a4cc",
+    "RECINTOS.json": "15afcac0d1ec6d9b5fc9af87e00a9c1b4f886787e80694d410f49e89dae0716a",
+    "RECINTOS.tsv.gz": "1dcac792d9b02132911ef8bc545a074afac726f2a3ec5986d408bdc0245b9af1"
+  },
+  "tiempo_segundos": {
+    "calculo_principal": 208.789,
+    "reproduccion_limpia": 215.27
+  }
+}
