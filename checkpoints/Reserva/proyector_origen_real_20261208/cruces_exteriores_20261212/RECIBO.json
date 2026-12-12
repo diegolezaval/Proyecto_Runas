@@ -1,0 +1,34 @@
+{
+  "auditoria_seccion_5_y_cotejo_s": 0.068,
+  "base": "9d16ff43590e7c67893ce01ea43e835ff11546c6",
+  "cargo_nuevo_linea_3": 0,
+  "cierre_tramo_lejano": false,
+  "cota_publicada_dos_tramos_E_tau": "1.598e-12",
+  "entorno": "Linux x86_64, Python 3.12.16, GCC/G++ 14.2.0, NumPy 2.3.5, SciPy 1.17.0, mpmath 1.3.0",
+  "fecha_utc": "2026-12-12",
+  "fragmentos_reconstruidos": 8,
+  "igualdad_vacio": "indeterminada",
+  "origen_reproduccion": "30 archivos recuperados de la revisión Git fijada; dependencias verificadas desde FUENTES.json. Adjuntos en copia nueva sin salidas.",
+  "pasos_M2": 0,
+  "rama": "ciencia/cp12-p4-validacion",
+  "referencia_tiempo_asesor_s": 125.324,
+  "reproduccion_independiente_8_partes_s": 167.315,
+  "sha256_adjunto": "819ffaa5139cdb7a8927e032109d4dbe275c4469ce14cfa08463a7d75c925cf3",
+  "sha256_miembros_manifiesto": "150b26ee30972c48d3d66b27bcb4c376457c3f2bc9d4d48df116d542cf9874cf",
+  "sha256_recintos_comprimidos": {
+    "DERECHA.json.gz": "b3f77570346b0421a3038e24127bc4910828194f85acf12f0d387955af1d1183",
+    "RECINTOS.json.gz": "2c5f4d3b161386c67bb916e16d6d044f67b34f6fb5ed0587f5bd73fb5a8710ce"
+  },
+  "sha256_resto_independiente": "57d45590d6f9baf45505952d688b83abadefe4ba2f2e8602eec5255f0550ebab",
+  "sha256_zip_reconstruido": "21526e2575a81e47a3674238e4e5ed551d6d6578588319efed6da2fbe67dd679",
+  "siete_salidas_identicas_sha256": {
+    "CONTRASTE.json": "b6b6cf6bbbf791ba52fd4234c23aaa56c37e06f10d65507a137cb6b5854dcfc6",
+    "CONTROL.json": "25b965d763dd4195fc57532c46b2782d6da8fc2acd32fc0aa895541cabd7246a",
+    "CONTROL_DERECHA.json": "60053f5c65d773aedb0f6d84fd16232d7f2212440f00a03e0d7fdb02d81ed8b9",
+    "DERECHA.json": "6ba66bbaea4c265025c5171d6ffb9473e2fbf309cee12eb76c7576231c537abe",
+    "RECINTOS.json": "578129e2331c90260cdbde764895d931954ce35e5ed51b9fbd8fbaa229a70fa8",
+    "RESULTADO.json": "5281064a29072e1660b891ce96ae2cae92770959b2b57ef2deb446c376980616",
+    "SEPARACION.json": "59fd3a351b6c8a9bc948c19bb9e5e136b417882512b9e50c879f64db6e3eb4cf"
+  },
+  "trabajadores": 1
+}

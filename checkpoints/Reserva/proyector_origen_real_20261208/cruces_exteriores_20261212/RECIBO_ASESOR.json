@@ -1,0 +1,48 @@
+{
+  "base": "9d16ff43590e7c67893ce01ea43e835ff11546c6",
+  "rama": "ciencia/cp12-p4-validacion",
+  "fecha_Lima": "2026-12-11",
+  "sha256_tabla_reproducida_9d16ff43": "27f3fdade76e17a976026484e7c09f3ee7f2fa27c3ba223f1f727f0b87eded95",
+  "sha256_zip_datos": "21526e2575a81e47a3674238e4e5ed551d6d6578588319efed6da2fbe67dd679",
+  "sha256_lista_fuentes": "902477e27d1a000247ccb2a4fa52c576cc9e9f596aea55d8ea3a203b75726602",
+  "replica_desde_ocho_partes": true,
+  "trabajadores": 1,
+  "segundos_replica_en_este_entorno": 125.324,
+  "pasos_M2": 0,
+  "coincidencias_byte_por_byte": 7,
+  "salidas_sha256": {
+    "CONTRASTE.json": "b6b6cf6bbbf791ba52fd4234c23aaa56c37e06f10d65507a137cb6b5854dcfc6",
+    "CONTROL.json": "25b965d763dd4195fc57532c46b2782d6da8fc2acd32fc0aa895541cabd7246a",
+    "CONTROL_DERECHA.json": "60053f5c65d773aedb0f6d84fd16232d7f2212440f00a03e0d7fdb02d81ed8b9",
+    "DERECHA.json": "6ba66bbaea4c265025c5171d6ffb9473e2fbf309cee12eb76c7576231c537abe",
+    "RECINTOS.json": "578129e2331c90260cdbde764895d931954ce35e5ed51b9fbd8fbaa229a70fa8",
+    "RESULTADO.json": "5281064a29072e1660b891ce96ae2cae92770959b2b57ef2deb446c376980616",
+    "SEPARACION.json": "59fd3a351b6c8a9bc948c19bb9e5e136b417882512b9e50c879f64db6e3eb4cf"
+  },
+  "resultado_nuevo": {
+    "adelantada": {
+      "E": "2.385944596740385345051991e-21",
+      "M_B_R": "5.108900820441710179021888e-13",
+      "M_R_B": "5.099955341287055383814644e-13",
+      "M_total": "1.020885616172876556283654e-12",
+      "Q": "1.582360080930201749016004e-24"
+    },
+    "ambos": {
+      "E": "4.198188057113857800734466e-21",
+      "M_B_R": "8.005657801428636091227032e-13",
+      "M_R_B": "7.967649538070423171024997e-13",
+      "M_total": "1.597330733949905926225204e-12",
+      "Q": "2.791868162427654896460038e-24"
+    },
+    "original": {
+      "E": "1.812243460373472455682476e-21",
+      "M_B_R": "2.896756980986925912205146e-13",
+      "M_R_B": "2.867694196783367787210354e-13",
+      "M_total": "5.764451177770293699415500e-13",
+      "Q": "1.209508081497453147444033e-24"
+    }
+  },
+  "iguales_en_vacio": "indeterminado",
+  "cierre_de_todo_el_exterior": false,
+  "publicado_por_esta_revision": false
+}
