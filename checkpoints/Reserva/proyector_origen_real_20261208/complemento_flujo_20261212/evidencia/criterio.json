@@ -1,0 +1,32 @@
+{
+  "cargo_nuevo_linea_3": 0,
+  "casos": {
+    "adelantada/Phi": {
+      "K_max_suficiente_si_todo_lo_demas_cero": "0.2914255499594673753316",
+      "coef_Etau_por_K": "0.00002242981097885596890797",
+      "condicion": "|d_n| <= K n^(-3/2), en las muestras de toda la cola",
+      "n0": 1283998
+    },
+    "adelantada/chi": {
+      "K_max_suficiente_si_todo_lo_demas_cero": "0.00009645374199360782819511",
+      "coef_Etau_por_K": "0.06776948063283220430508",
+      "condicion": "|d_n| <= K n^(-3/2), en las muestras de toda la cola",
+      "n0": 1283998
+    },
+    "original/Phi": {
+      "K_max_suficiente_si_todo_lo_demas_cero": "4.038479597535556168969",
+      "coef_Etau_por_K": "0.000001618584381109393320454",
+      "condicion": "|d_n| <= K n^(-3/2), en las muestras de toda la cola",
+      "n0": 899998
+    },
+    "original/chi": {
+      "K_max_suficiente_si_todo_lo_demas_cero": "0.00009574895021149808198659",
+      "coef_Etau_por_K": "0.06826832028509326942235",
+      "condicion": "|d_n| <= K n^(-3/2), en las muestras de toda la cola",
+      "n0": 899998
+    }
+  },
+  "es_una_condicion_no_resultado": true,
+  "incluye_solo": "-2 C gamma h sum (tau-c) Re(conj(d) delta A)",
+  "separa_otras_interferencias_y_bordes": true
+}

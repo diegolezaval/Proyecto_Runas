@@ -1,0 +1,47 @@
+{
+  "base": "8a123e1c04d47cd89350eec616afdb0740dd0eb6",
+  "coste_s": {
+    "diagnostico_tres_resoluciones": 306.595,
+    "integracion_M2": 0,
+    "reproduccion_adjunto_inicial": 16.438,
+    "reproduccion_limpia_adjunto_y_diagnostico": 318.246,
+    "verificacion_fracciones_independiente": 6.586
+  },
+  "datos_crudos_publicados": false,
+  "decisiones": {
+    "autoaporte_del_complemento_completo_acotado": false,
+    "cambios_balance_B": false,
+    "cargo_nuevo_linea_3": 0,
+    "igualdad_presupuesto": "indeterminada"
+  },
+  "dependencias_base_verificadas": 15,
+  "entorno": {
+    "arch": "x86_64",
+    "gcc": "gcc (Debian 14.2.0-19) 14.2.0",
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "scipy": "1.17.0"
+  },
+  "evoluciones_M2": 0,
+  "evoluciones_lineales": 0,
+  "miembros_adjunto_verificados": 20,
+  "reproduccion_limpia": "Reconstrucción y validación de las ocho partes; siete salidas del adjunto y ocho JSON nuevos idénticos en la ejecución en copia limpia. La novena salida, el control racional de cortes fraccionarios, se contrastó aparte y resultó también idéntica.",
+  "salidas_adjunto_identicas": 7,
+  "salidas_auditoria_identicas": 9,
+  "sha256_adjunto": "38468ac5b7507639bce666d93299953990ed096bb7b46453d8686570b72c3a77",
+  "sha256_huellas_tau600": "150b26ee30972c48d3d66b27bcb4c376457c3f2bc9d4d48df116d542cf9874cf",
+  "sha256_listado_salidas": "05ee0c1a9121b9dc831a3d1a6e27422316fee81a1ad8f66123b610e1c14d77bd",
+  "sha256_partes_tau600": {
+    "Runica_tau600_01_de_08(1).zip": "a60ec44f44a3c633afbbb5f288469b4bfbd698d6272f427c8ada08263818c3dd",
+    "Runica_tau600_02_de_08(1).zip": "34ec170814dfeedd6c47856bae292f4740ee6e32cbc2c4cd7c56f79504e25163",
+    "Runica_tau600_03_de_08(1).zip": "5ce8f164ab1269ca1e9ce64560b4f97377e06d20e71aa0122e92ba9bff7073f7",
+    "Runica_tau600_04_de_08(1).zip": "014613d8a56ad27d877a3a1e10e3183248a80ceb25ad0608b59a67fea4625ef7",
+    "Runica_tau600_05_de_08(1).zip": "aa0516ca5322b3eb38d702ccfe2dc0d4f96fa4bf072131c88d0325b2fbd6e075",
+    "Runica_tau600_06_de_08(1).zip": "0352e31dd687fb6e9f3d3fe481fbdb1231033d34dcd0981d75b0d09f4b34932c",
+    "Runica_tau600_07_de_08(1).zip": "672a066b8a20ca88d65114e934438e51c7450af7e238be3afedbd71abb9d251b",
+    "Runica_tau600_08_de_08(1).zip": "4286779e11c277ece4596701a45767e5ca4ac6d0d02ca2498cd34890f4ea02ef"
+  },
+  "sha256_zip_reconstruido": "21526e2575a81e47a3674238e4e5ed551d6d6578588319efed6da2fbe67dd679",
+  "trabajadores": 1
+}
