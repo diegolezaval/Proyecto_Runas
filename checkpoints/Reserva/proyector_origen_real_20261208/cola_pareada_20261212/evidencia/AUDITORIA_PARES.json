@@ -1,0 +1,54 @@
+{
+  "anillo_chi": {
+    "Lambda2": "5.0e-18",
+    "escala_referencia_compartida": "0.09167425438",
+    "intervalo_E_tau": [
+      "5.9768188450920990377e-7",
+      "1.8124277462233365425e-6"
+    ],
+    "p_max": "7e-8",
+    "radio_tras_sustraer_referencia": "5.9923976466167271728e-7"
+  },
+  "borde_superior_x_y_cadena": {
+    "Phi": [
+      4.9035422499787784e-15,
+      4.9035422499787784e-15,
+      0.5000000000000051
+    ],
+    "chi": [
+      5.070434952993019e-15,
+      5.070434952993019e-15,
+      0.5000000000000239
+    ]
+  },
+  "cargo_nuevo_linea_3": 0,
+  "centro": "63.209155810178025",
+  "complemento_certificado": false,
+  "control_parcial_no_aplica_a_todo_W": true,
+  "correccion_de_denominador_condicionada": "3.5220878937e-10",
+  "definicion_subtotal": "referencia integral + residuo W1 candidato + residuo de interferencia de masa chi en W2-W1, sin las otras filas de W2-W1 ni residuo 1-W2",
+  "formula_denominadores": "(M_a-M_o)/V_a - M_o (V_a-V_o)/(V_a V_o)",
+  "guardia_central_para_extender_resto": {
+    "amortiguamiento_actual": "1.4e-18",
+    "amortiguamiento_min_si_constante_igual": "3.1029112867591e-15",
+    "factor_mejora": "2216.36520483",
+    "log10_exceso_mayorante": "53.878769496",
+    "n_para_Lambda_n_igual_0p2": "4.0e+16"
+  },
+  "identidad_multiplicador_Jost_error_max": 5.949711698353506e-74,
+  "nuevas_evoluciones_M2": 0,
+  "primera_fuga_que_cruza_presupuesto": {
+    "E_tau": "0.000053918797189066535306",
+    "Lambda2": "6e-18",
+    "sobre_margen": "8.248727506"
+  },
+  "q": 32,
+  "reloj": [
+    384000,
+    600000
+  ],
+  "subtotal_condicionado": [
+    "5.50270055941958129e-6",
+    "7.76037867662790724e-6"
+  ]
+}

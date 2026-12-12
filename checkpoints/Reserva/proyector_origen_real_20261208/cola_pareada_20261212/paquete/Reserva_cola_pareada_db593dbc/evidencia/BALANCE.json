@@ -1,0 +1,129 @@
+{
+  "M2": 0,
+  "alcance": "Parte W del autoaporte del continuo libre proyectado complementario de B. Dos particiones alternativas.",
+  "autoriza_descontar_margen": false,
+  "cargo_nuevo_linea_3": 0,
+  "igualdad_presupuesto": "indeterminada",
+  "particiones": [
+    {
+      "Delta_E_max": "3.2372144411374805571e-9",
+      "Delta_Q_max": "1.4387619937499913587e-11",
+      "Lambda": [
+        "1.9999999999999999999e-21",
+        "2.0000000000000000001e-21"
+      ],
+      "por_radio": [
+        {
+          "Delta_M": [
+            "3.2852944777450200575e-7",
+            "1.3853413799496109215e-6"
+          ],
+          "M": 2200000,
+          "M_adelantada": [
+            "1.7771423007700752723e-3",
+            "1.8601877819514753113e-3"
+          ],
+          "M_en_algun_prefijo_adelantada_min": "8.8857115038503763617e-4",
+          "M_en_algun_prefijo_original_min": "8.8814831114588119510e-4",
+          "M_original": [
+            "1.7762966222917623902e-3",
+            "1.8593195934251185421e-3"
+          ],
+          "efecto_parcial_con_denominador_propio": [
+            "9.7187329878800885822e-7",
+            "4.0984837247167816714e-6"
+          ],
+          "radio_M_sin_interferencia_por_pulso": "2.2023899658104133700e-7"
+        },
+        {
+          "Delta_M": [
+            "3.2850807669879659465e-7",
+            "1.3853627510076016278e-6"
+          ],
+          "M": 2600000,
+          "M_adelantada": [
+            "1.7771150345516245346e-3",
+            "1.8602150481169917867e-3"
+          ],
+          "M_en_algun_prefijo_adelantada_min": "8.8855751727581226732e-4",
+          "M_en_algun_prefijo_original_min": "8.8813468217284792920e-4",
+          "M_original": [
+            "1.7762693643456958584e-3",
+            "1.8593468513182798740e-3"
+          ],
+          "efecto_parcial_con_denominador_propio": [
+            "9.7181007308279367574e-7",
+            "4.0985469502038050231e-6"
+          ],
+          "radio_M_sin_interferencia_por_pulso": "2.2023899658104133700e-7"
+        }
+      ],
+      "q": 32,
+      "transicion_tau": [
+        "1.5999999999999999999e+19",
+        "1.6000000000000000001e+19"
+      ]
+    },
+    {
+      "Delta_E_max": "5.9243784286116770285e-9",
+      "Delta_Q_max": "2.6330570992940786794e-11",
+      "Lambda": [
+        "9.9999999999999999999e-21",
+        "1.0000000000000000001e-20"
+      ],
+      "por_radio": [
+        {
+          "Delta_M": [
+            "1.4952738802274466444e-7",
+            "1.9427995154621440240e-6"
+          ],
+          "M": 2200000,
+          "M_adelantada": [
+            "2.0982218771824440958e-3",
+            "2.1878733759235130804e-3"
+          ],
+          "M_en_algun_prefijo_adelantada_min": "1.0491109385912220479e-3",
+          "M_en_algun_prefijo_original_min": "1.0485934627769808425e-3",
+          "M_original": [
+            "2.0971869255539616850e-3",
+            "2.1868160030129613185e-3"
+          ],
+          "efecto_parcial_con_denominador_propio": [
+            "4.4224637049534392421e-7",
+            "5.7477448216351555348e-6"
+          ],
+          "radio_M_sin_interferencia_por_pulso": "3.7668273426731158658e-7"
+        },
+        {
+          "Delta_M": [
+            "1.4949588914905964171e-7",
+            "1.9428310143199412230e-6"
+          ],
+          "M": 2600000,
+          "M_adelantada": [
+            "2.0981816902130277347e-3",
+            "2.1879135628607116955e-3"
+          ],
+          "M_en_algun_prefijo_adelantada_min": "1.0490908451065138673e-3",
+          "M_en_algun_prefijo_original_min": "1.0485733753885822172e-3",
+          "M_original": [
+            "2.0971467507771644345e-3",
+            "2.1868561777575587059e-3"
+          ],
+          "efecto_parcial_con_denominador_propio": [
+            "4.4215318105022324961e-7",
+            "5.7478380107896688661e-6"
+          ],
+          "radio_M_sin_interferencia_por_pulso": "3.7668273426731158658e-7"
+        }
+      ],
+      "q": 46,
+      "transicion_tau": [
+        "4.5999999999999999999e+18",
+        "4.6000000000000000001e+18"
+      ]
+    }
+  ],
+  "resta_uno_menos_W": true,
+  "sumar_particiones": false
+}

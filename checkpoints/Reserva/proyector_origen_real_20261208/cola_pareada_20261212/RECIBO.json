@@ -1,0 +1,58 @@
+{
+  "Lambda_1": "2e-21",
+  "Lambda_2_para_subpartida": "6e-18",
+  "base": "db593dbc3483ec2ae288e7a568153dd2e893171b",
+  "cargo_nuevo_linea_3": 0,
+  "coste_segundos": {
+    "controles_analiticos_refinados_cpu": 11.815,
+    "evaluacion_espectral_puntual_ambas_mallas": 305.105,
+    "evoluciones_fisicas_M2": 0,
+    "reproduccion_inicial_adjunto": 32.37,
+    "reproduccion_limpia_base": 377.692,
+    "suma_por_pares_finita": 34.024
+  },
+  "cota_uniforme_global": false,
+  "dependencias_fijadas": 29,
+  "equipo": {
+    "cpu": "x86_64",
+    "gcc": "gcc (Debian 14.2.0-19) 14.2.0",
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "scipy": "1.17.0"
+  },
+  "estados_crudos_publicados": false,
+  "huellas_del_adjunto": 30,
+  "huellas_resultados_nuevos": {
+    "ANILLO.json": "c2dc23fe2c9b8f923e79f27afaac13cb8ecb14ae307507bfe6c3b1e6e77db644",
+    "ANILLO_REFINADO.json": "cd44962657a701287c884f2c53ae5e3236183db76d2ecfdfa809765ecbdf8e2b",
+    "AUDITORIA_PARES.json": "50201760c10e13e9ab1db70c1287df05f4520b5926c24b3603645203ad2fe6fa",
+    "DECISION.json": "fa23b90607afa77f117cb7ef6598b2b6c1fd995907274c04bb00cfe6f623f522",
+    "DIAGONAL_2097152.json": "3b7f78c3494a66e404c08b5a71f0a36c2aa2d17efdde9a40b17da7b982f1c680",
+    "DIAGONAL_4194304.json": "037631fee196d8922d772e2281babb5136cace535063fe1381a9ab6ead91ac95",
+    "MASA_EXTREMO.json": "ab2a3e5a259a140e40b79fcc4142536c643991c2b9efe99ad143bf2951bd28d4",
+    "MASA_REFINADA.json": "e7d996f93550b8a37d79c75a0b85903e81dc541e7361e226a1309272814ee696",
+    "PARES_FISICOS_2097152.json": "a81f0145723c20b400c3a616a152f09a63dd7d5bb5abe4b8f89df58a6267b5c5",
+    "PARES_FISICOS_4194304.json": "7b87783a7b4627f509ee4fde822b17904e058bd05feb9e54e717d91801b688d8"
+  },
+  "igualdad_vacio": "indeterminada",
+  "pasos_limpios": "Se repitió el paquete y la reconstrucción de espectros desde copia nueva con ocho partes. El anillo refinado, la decisión y su contraste de masa se repitieron después sobre esa misma copia, con reconstrucción independiente para el control de masa.",
+  "q": 32,
+  "resultado": "Bloque finito integral contrastado; cruce de masa de chi en W2−W1 con cota. W del adjunto conservado como candidato condicionado. Falta el contraste físico completo.",
+  "resultados_adjunto_byte_a_byte": 16,
+  "resultados_nuevos_byte_a_byte": 10,
+  "sha256_adjunto": "e3d95bcc814c12c6dce593100d2bca415b478a995b3b772002be51e8944505de",
+  "sha256_huellas_internas_tau600": "150b26ee30972c48d3d66b27bcb4c376457c3f2bc9d4d48df116d542cf9874cf",
+  "sha256_partes": {
+    "Runica_tau600_01_de_08(1).zip": "a60ec44f44a3c633afbbb5f288469b4bfbd698d6272f427c8ada08263818c3dd",
+    "Runica_tau600_02_de_08(1).zip": "34ec170814dfeedd6c47856bae292f4740ee6e32cbc2c4cd7c56f79504e25163",
+    "Runica_tau600_03_de_08(1).zip": "5ce8f164ab1269ca1e9ce64560b4f97377e06d20e71aa0122e92ba9bff7073f7",
+    "Runica_tau600_04_de_08(1).zip": "014613d8a56ad27d877a3a1e10e3183248a80ceb25ad0608b59a67fea4625ef7",
+    "Runica_tau600_05_de_08(1).zip": "aa0516ca5322b3eb38d702ccfe2dc0d4f96fa4bf072131c88d0325b2fbd6e075",
+    "Runica_tau600_06_de_08(1).zip": "0352e31dd687fb6e9f3d3fe481fbdb1231033d34dcd0981d75b0d09f4b34932c",
+    "Runica_tau600_07_de_08(1).zip": "672a066b8a20ca88d65114e934438e51c7450af7e238be3afedbd71abb9d251b",
+    "Runica_tau600_08_de_08(1).zip": "4286779e11c277ece4596701a45767e5ca4ac6d0d02ca2498cd34890f4ea02ef"
+  },
+  "sha256_reconstruido_tau600": "21526e2575a81e47a3674238e4e5ed551d6d6578588319efed6da2fbe67dd679",
+  "trabajadores": 1
+}
