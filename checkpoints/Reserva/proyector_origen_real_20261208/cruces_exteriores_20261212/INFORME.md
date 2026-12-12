@@ -1,5 +1,7 @@
 # Reserva · Cruces exteriores del corte suave en r=60
 
+> **Resultado histórico.** El lector de estos recintos usó un desfase de un índice en los radios de proyección. No volver a cargar estas partidas: el [balance corregido](../balance_B_corregido_20261212/INFORME.md) las sustituye.
+
 Se verifican dos tramos nuevos del continuo libre proyectado frente a la banda suave (B=eta G), con el primer momento de energía centrado en 63,209155810178025. Se acota el valor absoluto del momento **con signo** para cualquier corte posterior a (	au=900). La retoma es (	au=600); se preservan reloj, fase, ambas hojas y signos de frecuencia, y un solo empalme de la adelantada. Los modos persistentes quedan fuera.
 
 | Tramo del continuo que se cruza con B | Original (E·τ) | Adelantada (E·τ) | Conjunto (E·τ) |

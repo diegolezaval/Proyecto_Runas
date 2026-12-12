@@ -1,5 +1,7 @@
 # Reserva · autoaporte de la banda propagante superior en r=60
 
+> **Resultado histórico.** El lector de estos recintos usó un desfase de un índice en los radios de proyección. No volver a cargar estas partidas: el [balance corregido](../balance_B_corregido_20261212/INFORME.md) las sustituye.
+
 **Pasa la cota del autoaporte de la banda**, no la igualdad del presupuesto incidente. Se usa el dominio abierto en \(2,5\times10^{-5}\le k\le5\times10^{-5}\), con las retomas de \(\tau=600\) y el prefijo causal desde cada lanzamiento. No se ejecutaron evoluciones M2 ni lineales en el tiempo.
 
 ## Recintos y momento

@@ -1,5 +1,7 @@
 # Reserva · cruces del corte suave en r=60
 
+> **Resultado histórico.** El lector de estos recintos usó un desfase de un índice en los radios de proyección. No volver a cargar estas partidas: el [balance corregido](../balance_B_corregido_20261212/INFORME.md) las sustituye.
+
 **Dictamen.** Se reproduce \(1,365\times10^{-14}\) E·τ para los dos cruces con el complemento **dentro de I**. Se acota además el cruce con un tramo exterior pegado al borde superior. No queda acotado el cruce con todo el continuo exterior, para cortes arbitrarios, al nivel necesario para decidir el presupuesto. No se demostró divergencia.
 
 La rama seguía en `fa9b9d31` al comenzar la revisión; las tres huellas del adjunto coincidieron. El programa independiente reproduce las nueve entradas del momento por orientación y total, y los ocho coeficientes temporales, a las cifras que publica el adjunto. Se usan los 4096 recintos locales dirigidos de esa revisión, no sólo los máximos globales.

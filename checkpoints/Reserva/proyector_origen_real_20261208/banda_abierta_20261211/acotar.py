@@ -120,7 +120,8 @@ def evaluate_native(cache,k):
   # of radius >=0.9999999 for Cauchy. Read conversion padding separately.
   e=I(S(e))*I('1.000001')+I('1e-60')
   return J(y+box(e),(d+box(e*I('1.000001')))*td)
- bas=[[ev(z,U[r]) for r,z in enumerate(A[s])] for s in (0,1)]
+ # U[0] is eta; C stores the four projection errors at U[1:5].
+ bas=[[ev(z,U[1+r]) for r,z in enumerate(A[s])] for s in (0,1)]
  pb=[ev(z,e[0]) for z,e in zip(P[:12],B)]
  H=[[ev(z,e[i+1]) for i,z in enumerate(p)] for p,e in zip(P[12:].reshape(12,5,6),B)]
  return bas,pb,H,lam,dl,t,td

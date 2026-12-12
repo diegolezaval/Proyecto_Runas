@@ -1,0 +1,32 @@
+{
+  "fraccionarios": {
+    "cota_kernel": "2/g",
+    "prueba_numerica": "fases trasladadas",
+    "resto_peso_pasos": 1
+  },
+  "identidades": {
+    "cambio_base": "exacto",
+    "prefijo": "identidad con ambos extremos hasta orden 4"
+  },
+  "regresion": {
+    "factores_antes_por_columna": [
+      "0.25",
+      "0.5",
+      "0.5",
+      "0.5"
+    ],
+    "filas_en_dos_columnas": 8,
+    "filas_particular": 72,
+    "valor_y_derivada": true
+  },
+  "semieje_y_masa": {
+    "W_masa_min": "0.9984028497027492",
+    "cotas_F0": [
+      6,
+      28,
+      9200
+    ],
+    "df_masa_max": "5.105541608548963e-07",
+    "factor_collar_max": "0.5010727909025412"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "base": "09f7c92c7a0c27944dcbdff633f5e84a7eb0b419",
+  "fecha_lima": "2026-12-11",
+  "rama": "ciencia/cp12-p4-validacion",
+  "trabajadores": 1,
+  "pasos_m2": 0,
+  "pasos_libres_en_tiempo": 0,
+  "sha256_datos_tau600": "21526e2575a81e47a3674238e4e5ed551d6d6578588319efed6da2fbe67dd679",
+  "sha256_Weyl": "04db3eb75ae8497d619253be561528e6dfc958a06a515c45c00d0aad843391b7",
+  "sha256_dependencias": "1101bf8b3a01cf4684ef3d981e89b28f5889dc5a597c3b0f6b4d974fd46c0b3b",
+  "sha256_resto_anterior": "57d45590d6f9baf45505952d688b83abadefe4ba2f2e8602eec5255f0550ebab",
+  "reproduccion_desde_ocho_partes": true,
+  "segundos_replica_principal_12_salidas": 253.146,
+  "controles_adicionales_repetidos": [
+    "CONTRASTE_AMPLIO.json",
+    "BALANCE.json"
+  ],
+  "coincidencias_byte_por_byte": 14,
+  "salidas": {
+    "BALANCE.json": "f92df23d18966f7d87f70def5452c8a99a3bb68b9960f5c2035ad90284e8e9a1",
+    "BANDA.json": "2cdf168befee9adec18ed6ad9dceed9615ea2ff5df844a7769430423e6245761",
+    "BANDA_COTAS.json": "b826b3eb609e65df4a498487ddcab1d35715224bd7a05c651297ed7aec4fd9eb",
+    "CONTRASTE_AMPLIO.json": "3f5b5f78f0877931a6fd0336ead90c36bfa889d7d372c8b364a20cb23334c92f",
+    "CONTROL.json": "5f2d3219b297fd36e2440aa156665892b1961b0dabbcec385a5f78d28568cd47",
+    "CONTROL_DERECHA.json": "abcd4ef054a27b79aefdf4c9c5bd9395196e8455c99d5906407cc9ced3e97d3f",
+    "DERECHA.json": "5999090100f3ed8827b2811887dbb5f4c2074f5beed7e6d23e0d31b541c8d421",
+    "FUENTES_LEJANAS.json": "885ce84499d21c9d1fe33fd892ee136b9da7dfa09def7b850dbc4d980dbfbc6e",
+    "LEJANO_1.json": "32aafb765b9191a18e72e37fff48c1d96d6994c159d3ee33dbd8b8f2f1226efa",
+    "LEJANO_4.json": "79fe92704516833f487b8572c89b05bdb6251ee5610944c0680b83ad7bebc2d1",
+    "NUEVOS.tsv.gz": "ef1ef79367bafba709dc312ac699819660f04d087e3b08bcfe96d560c0c01c87",
+    "PROPIO.json": "aa2802addf1cd74c461337c7b83ac9e8f8f59635b14f7246b868659c4f7981c2",
+    "RECINTOS.json": "e2a7eac506dc3f8fa8d500a7904c0b0c80ea5a580a879bf13c5048481b613cf2",
+    "VECINOS.json": "27d9fe2f3d888a5ba3611736430424b3ebfeac33e2a1ebdba373c8b530a32506"
+  },
+  "resultado": {
+    "exterior": "4.4917340078720205243354077748055465E-8",
+    "interior": "1.504644872664090001266069E-19",
+    "lejano": "4.4917339905944007867E-8",
+    "partidas_B": "4.49173400790078163929481661270747372431531E-8",
+    "propio": "1.371466623276793788926653431531E-19",
+    "terminal": "1.637563621113447829183749E-16",
+    "vecinos": "9.019835265009294829680565E-18"
+  },
+  "autoriza_donantes": false,
+  "igualdad_vacio": "indeterminada",
+  "publicado_en_github_por_esta_revision": false
+}

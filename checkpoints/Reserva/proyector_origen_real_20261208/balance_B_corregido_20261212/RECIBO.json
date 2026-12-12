@@ -1,0 +1,69 @@
+{
+  "adjunto_sha256": "b79d62c538c7854f762d58a3e6b85b1c120d30a621380bf12d98580db6aa2085",
+  "base": "09f7c92c7a0c27944dcbdff633f5e84a7eb0b419",
+  "cargo_nuevo_linea_3": 0,
+  "comprobacion_fuentes": "Copia nueva de la revisión Git fijada, con hashes del adjunto, salidas nuevas; se verifican datos crudos locales, no se publican.",
+  "cotas_E_tau": {
+    "adelantada": {
+      "exterior": "3.4022882096033844702968834785002777E-8",
+      "interior": "1.330282874292946417053233E-19",
+      "lejano": "3.4022881961051899221E-8",
+      "partidas_B": "3.40228820962889643853490637513419503205744E-8",
+      "propio": "1.220913949509343246338500205744E-19",
+      "terminal": "1.261455665601688501298114E-16",
+      "vecinos": "8.836378921799984655191377E-18"
+    },
+    "ambos": {
+      "exterior": "4.4917340078720205243354077748055465E-8",
+      "interior": "1.504644872664090001266069E-19",
+      "lejano": "4.4917339905944007867E-8",
+      "partidas_B": "4.49173400790078163929481661270747372431531E-8",
+      "propio": "1.371466623276793788926653431531E-19",
+      "terminal": "1.637563621113447829183749E-16",
+      "vecinos": "9.019835265009294829680565E-18"
+    },
+    "original": {
+      "exterior": "1.08944579826863605413852429630527584E-8",
+      "interior": "1.743619983711435842128362E-20",
+      "lejano": "1.0894457944892108647E-8",
+      "partidas_B": "1.08944579827188520085991023757328573425787E-8",
+      "propio": "1.50552673767450542588153225787E-20",
+      "terminal": "3.761079555117593278856357E-17",
+      "vecinos": "1.834563432093101744891884E-19"
+    }
+  },
+  "dependencias_git_verificadas": 39,
+  "evoluciones_nuevas": 0,
+  "fecha_utc": "2026-12-12",
+  "huellas_internas_adjunto_verificadas": 30,
+  "igualdad_vacio": "indeterminada",
+  "partes_reconstruidas": 8,
+  "pasos_M2": 0,
+  "rama": "ciencia/cp12-p4-validacion",
+  "sec_regresion_y_controles_independientes": 0.206,
+  "sec_reproduccion_completa": 350.421,
+  "sha256_14_salidas": {
+    "BALANCE.json": "f92df23d18966f7d87f70def5452c8a99a3bb68b9960f5c2035ad90284e8e9a1",
+    "BANDA.json": "2cdf168befee9adec18ed6ad9dceed9615ea2ff5df844a7769430423e6245761",
+    "BANDA_COTAS.json": "b826b3eb609e65df4a498487ddcab1d35715224bd7a05c651297ed7aec4fd9eb",
+    "CONTRASTE_AMPLIO.json": "3f5b5f78f0877931a6fd0336ead90c36bfa889d7d372c8b364a20cb23334c92f",
+    "CONTROL.json": "5f2d3219b297fd36e2440aa156665892b1961b0dabbcec385a5f78d28568cd47",
+    "CONTROL_DERECHA.json": "abcd4ef054a27b79aefdf4c9c5bd9395196e8455c99d5906407cc9ced3e97d3f",
+    "DERECHA.json": "5999090100f3ed8827b2811887dbb5f4c2074f5beed7e6d23e0d31b541c8d421",
+    "FUENTES_LEJANAS.json": "885ce84499d21c9d1fe33fd892ee136b9da7dfa09def7b850dbc4d980dbfbc6e",
+    "LEJANO_1.json": "32aafb765b9191a18e72e37fff48c1d96d6994c159d3ee33dbd8b8f2f1226efa",
+    "LEJANO_4.json": "79fe92704516833f487b8572c89b05bdb6251ee5610944c0680b83ad7bebc2d1",
+    "NUEVOS.tsv.gz": "ef1ef79367bafba709dc312ac699819660f04d087e3b08bcfe96d560c0c01c87",
+    "PROPIO.json": "aa2802addf1cd74c461337c7b83ac9e8f8f59635b14f7246b868659c4f7981c2",
+    "RECINTOS.json": "e2a7eac506dc3f8fa8d500a7904c0b0c80ea5a580a879bf13c5048481b613cf2",
+    "VECINOS.json": "27d9fe2f3d888a5ba3611736430424b3ebfeac33e2a1ebdba373c8b530a32506"
+  },
+  "sha256_auditoria_independiente": "05ca6785955652b8cbfcd101ec771110af6f6671be8d35ee031aba6f29ca2891",
+  "sha256_evaluador_corregido": "a78cbaf2a96c4206341d62f0f17050f4cc657590362cb1c6009af637f41dcef3",
+  "sha256_manifiesto_miembros": "150b26ee30972c48d3d66b27bcb4c376457c3f2bc9d4d48df116d542cf9874cf",
+  "sha256_weyl": "04db3eb75ae8497d619253be561528e6dfc958a06a515c45c00d0aad843391b7",
+  "sha256_weyl_comprimido": "8039b2bcc07f1fd66e56266fb63988cc9f2c66328b1ef4bece48b7a0540f616d",
+  "software": "Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0, mpmath 1.3.0, GCC/G++ 14.2.0, Linux x86_64",
+  "trabajadores": 1,
+  "zip_datos_sha256": "21526e2575a81e47a3674238e4e5ed551d6d6578588319efed6da2fbe67dd679"
+}
