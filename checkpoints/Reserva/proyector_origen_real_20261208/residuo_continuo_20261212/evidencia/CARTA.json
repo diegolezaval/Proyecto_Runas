@@ -1,0 +1,44 @@
+{
+  "filas": [
+    {
+      "masa": 1,
+      "extremo": "masa",
+      "p": 0.02,
+      "radio_p": 7.999466677333233e-05,
+      "radio_theta_real": 1.99633031581191e-06,
+      "paso_uniforme": 1.4980281131695715e-06,
+      "cociente_semi_paso_radio": 0.37519545270250565
+    },
+    {
+      "masa": 1,
+      "extremo": "alto",
+      "p": 3.121592653589793,
+      "radio_p": 7.999466677333288e-05,
+      "radio_theta_real": 3.195642721491967e-08,
+      "paso_uniforme": 1.4980281131695715e-06,
+      "cociente_semi_paso_radio": 23.438604433072843
+    },
+    {
+      "masa": 100,
+      "extremo": "masa",
+      "p": 0.02,
+      "radio_p": 7.999466677333233e-05,
+      "radio_theta_real": 2.5576582537449268e-08,
+      "paso_uniforme": 1.4980281131695715e-06,
+      "cociente_semi_paso_radio": 29.2851500190879
+    },
+    {
+      "masa": 100,
+      "extremo": "alto",
+      "p": 3.121592653589793,
+      "radio_p": 7.999466677333288e-05,
+      "radio_theta_real": 1.9989014758164413e-08,
+      "paso_uniforme": 1.4980281131695715e-06,
+      "cociente_semi_paso_radio": 37.4712843852824
+    }
+  ],
+  "N": 4194304,
+  "paneles_orientativos_con_p_geometrico": 16506,
+  "paso_log_tan_p_sobre_2": 0.0012,
+  "cota_fisica": false
+}

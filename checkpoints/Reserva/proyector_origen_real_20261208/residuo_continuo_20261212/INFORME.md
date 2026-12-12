@@ -1,0 +1,50 @@
+# Reserva · Auditoría de las dos hojas y del residuo de (1-W_2)
+
+Base científica: `af7a3092b722c00ddb7f4a61d9a211b2c5f729ba`. Un trabajador. Sin evoluciones M2 ni cambios de umbrales. El nuevo cargo de la línea 3 sigue en cero.
+
+**Dictamen: la igualdad en vacío no está decidida.** La suma temporal de las celdas se puede hacer hasta infinito; la prueba con las retomas localiza el error dominante de esta vía antes de esa suma: interpolar el salto físico (en particular Φ) con sólo alturas nodales no conserva suficientemente su fase entre nodos. Se descarta esa aproximación como certificado, no el pulso ni el método de integración continua.
+
+## Qué se reprodujo y qué se auditó
+
+Las ocho partes, las huellas internas, las 16 salidas heredadas y las 11 nuevas se verificaron en un directorio limpio. La única diferencia entre el manifiesto privado de entrada y el publicado en la base es la fila de `ORDEN_DOT.md`; se usó el manifiesto privado fijado por el adjunto y el resto coincide. No se publicó la orden ni se movieron los crudos.
+
+- La matriz FV por masas (w_j=(j+1/2)^2+1/12) y caras (j^2) reproduce (q_1=1-e/3), ambas expresiones de (E_j) y la telescopía (W_j-W_{j-1}=z^jE_j). En (z=-1), (q_1=-1/3). Se verificaron por aritmética racional, no contra otra copia de las recurrencias del adjunto.
+- En ambas hojas, ((1-e^{-t})(1-z^2e^{-t})/(ze^{-t})=4sinh(t/2)sinh(t/2mp ip)). Esto da (|K|le 1/[2t|sin(Re p)|]). En la cuña, (Re p=u) y (2sin(u)/uge2-U^2/3>1,999). En el disco (lvert p-u
+vertle sin u/8), el factor es al menos (7/4>1,74). Al pasar de (J) a (J+1) se gana otro (1/J): con (Jge r_0/u), la cota de (d_J/u) tiene (r_0^2) en el divisor y no queda un (u^{-1}). Para la continuación geométrica, (|1-bze^{-t}|) en el eje es al menos (max(1-|b|,|sin u|)) para razón real (b). La continuación usa el denominador racional, no la serie geométrica fuera de su convergencia.
+- Sobre el eje real la hoja sólo cambia los coeficientes espaciales, no el campo complejo Φ ni la fase temporal. El salto lleva (1/(2pi i)) una vez. Las historias terminan antes de la media fila; se incorporan los 600000 y 984000 índices, el empalme adelantado una vez y el cambio de reloj de 384000 por fase antes del producto. Los signos temporales se conservan. En el extremo alto, la medida para el peso (x^{-2}) viene de (xge u k^2) y (x'le2vk): (v(k_l^{-2}-k_r^{-2})/u^2). Se mantiene la corrección del modo 3 sólo dentro del salto libre proyectado, no como otra partida.
+- Validé el logaritmo con la integral beta independiente y la integral de pares con la suma directa de 71 pasos: diagonal, casi coincidencia, signos opuestos, (1-W_2) y suma sin peso. Los resultados guardados del contorno global siguen siendo **condicionados** a encerrar el Green completo, ambas uniones y las fases del salto en el dominio complejo. Reproducción numérica no es una verificación de todos esos intervalos.
+
+## Resultado firmado de masa dentro de (1-W_2)
+
+Se mantiene (q=32,Lambda_1=2×10^{-21},Lambda_2=6×10^{-18}). En (W_2-W_1), el cruce de masa de χ queda en **[1,229744, 1,230319]×10⁻⁶ E·τ**; radio del residuo tras restar la referencia ≤(2,877×10^{-10}) E·τ. Esto refina la **misma** partida de `af7a3092`. No se añade sobre la anterior ni sobre una estimación que ya incluye el cruce.
+
+Para abordar lo que quedaba temprano, se aplicó una única partición (1-W_2=(W_3-W_2)+(1-W_3)), (Lambda_3=10^{-13}). Para el cruce de masa de χ en **(W_3-W_2)** se obtuvo **[1,50261933, 1,50672272]×10⁻⁶ E·τ**, con **radio ≤2,054×10⁻⁹ E·τ** tras retirar la misma referencia. El resultado conserva ambos signos y ambas orientaciones del producto, la primitiva, la fase de lanzamiento y la fracción de paso. Los radios estáticos 2,2 y 2,6 millones de celdas encierran el mismo resultado; se comprobó además el solapamiento con (I(W_3)-I(W_2)). Ninguna de esas comprobaciones se suma. Quedan los otros términos de (W_3-W_2), (1-W_3), y las partidas no libres.
+
+Para situar la precisión requerida, si se validara el candidato completo de (W_2), entonces con esta sustracción analítica el subtotal auxiliar quedaría en **[6,60656, 6,65100]×10⁻⁶ E·τ**. Frente a la referencia aún compartida de (6,53662266×10^{-6}), el restante firmado tendría que ser **menor que −6,99×10⁻⁸ E·τ** incluso en el extremo favorable, antes de reservar para fuerza, cruces y lector. Ese subtotal no es flujo físico ni prueba de exceso.
+
+## Integración hasta infinito: celdas reales frente a aproximaciones de frecuencia
+
+Sobre los nodos regulares de la reconstrucción se tomó una densidad lineal continua. A diferencia de una suma de masas puntuales, su transformada discreta lleva exactamente (operatorname{sinc}^2(n/K)) multiplicando la DFT de las alturas por el ancho angular. Los productos con desplazamientos (a=0,1) y (b=-1,0,1,2) se reúnen por el resto módulo (K). Con (x=n+(a+b)/2) (o restando un portador de representación entero), el denominador se reduce a (x^{-4}(1-(a-b)^2/(4x^2))^{-2}); los primeros dos términos se suman con zetas de Hurwitz y el resto se acota geométricamente. Se comprobaron las fracciones de muestra en 900,000125…900,127875. En el cálculo no se liga el centro del reloj a cada arco, ni se reemplaza ningún centroide por un cociente con energía común.
+
+El horario de fase no cambia al reconstruir: en el segundo control se retira un portador auxiliar (e^{i600000	heta}) **sólo para interpolar** y se lo restituye para integrar. Exactamente los mismos datos nodales de Φ a (K=4194304) dieron (Delta M=+6,482×10^{-9}) o (-4,437×10^{-5}) E·τ. En el primer bloque ambos modelos daban menos de (10^{-18}) E·τ de contraste regular. Eso discrimina el error de representación del error de integrar el modelo: en ninguno de los dos falta una masa puntual infinita en la diagonal. Los números no incluyen ambos extremos irregulares y sus cruces, y no se usan para votar sobre la igualdad.
+
+Cambié de interpolante. Una base cardinal periódica interpola los mismos nodos con multiplicador \(\operatorname{sinc}^{\nu}\), normalizado por la suma de sus copias en frecuencia discreta. Con \(\nu=16\) reduce el artefacto de Φ en este ensayo sin modificar las muestras ni su reloj. Resultado **del modelo regular**, no del continuo físico:
+
+| Rejilla \(K\) | Φ: \(\Delta M\) cardinal 16 (E·τ) | χ: \(\Delta M\) cardinal 16 (E·τ) |
+|---:|---:|---:|
+| 2 097 152 | \(+9,463×10^{-15}\) | \(+9,411×10^{-17}\) |
+| 4 194 304 | \(+7,810×10^{-15}\) | \(+4,734×10^{-13}\) |
+
+Para el interpolante fino de Φ, el mayorante de la cola de alias después de tres vueltas es \(1,74×10^{-25}\) E·τ y el del truncamiento del divisor cardinal es \(8,00×10^{-13}\) E·τ. Los dos mayorantes son del **modelo** y no incluyen redondeo FFT, error del resolvente ni error de interpolar la densidad verdadera. El grado 8 no dio un mayorante suficientemente apretado del divisor, aun con una cifra central similar. Ni la reducción del artefacto ni la diferencia entre mallas son un certificado de integración del salto completo. El lado de alta frecuencia y el de masa siguen requiriendo la unión con la densidad regular y la contabilización de los cruces.
+
+La reconstrucción de los nodos desde las retomas tomó 306,681 s en serie. Integrar y verificar los modelos de celdas tomó 204,708 s en la réplica. No son tiempos de evolución M2.
+
+## Próximo cálculo que puede decidir el continuo
+
+Lo primero que falta es el radio **entre nodos** del salto real de ambas hojas, en base (R,d=L-kappa R), incluyendo las uniones del tramo regular con los dos extremos. El error llega al producto firmado (overline{Delta d},delta R_a+ar d_o,deltaDelta R) y a los bordes de la primitiva. Queda demostrar ese radio con el resolvente abierto y las dos observaciones, no medir la diferencia entre dos interpolaciones de puntos. Para lograrlo, separe el prefijo conocido como polinomio de fase en el reloj común y encierre las partes lentas del Green en paneles complejos con resto de Cauchy. En los paneles de masa conserve el perfil y la sustracción analítica. En cada unión forme primero las caras y densidades completas, antes de tomar diferencias de pendientes. Integre después los pares continuos y sus cruces con el núcleo ponderado. Las cotas del flujo firmado para un corte final arbitrario requieren además ambos términos de borde; una suma límite no las sustituye.
+
+La primera comprobación geométrica que falla al intentar aislar ese error con la rejilla uniforme es cuantificable. Con \(K=4194304\), \(\Delta	heta=1,49803×10^{-6}\). Para χ cerca de \(p=0,02\), el radio \(0,004\sin p\) se traduce en apenas \(2,558×10^{-8}\) de radio angular real; cerca de \(p=\pi-0,02\), en \(1,999×10^{-8}\). El semipaso rebasa esos radios por factores **29,29** y **37,47**, respectivamente. Por tanto, el disco no puede justificar siquiera la interpolación de la celda de la unión. En Φ el semipaso rebasa por **23,44** el radio cerca del borde alto. No se multiplican esos factores por el flujo. El remedio es panelar en \(p\), no aumentar la rejilla uniforme de todo el ángulo. Para \(10^{-4}\le p\le\pi-10^{-4}\), una rejilla con paso \(0,0012\) en \(\log	an(p/2)\) usa unas 16 500 celdas de partida, reutilizables para ambos pulsos y signos. Antes de la campaña completa basta construir el primer disco de cada unión y verificar la envolvente del salto y su fase en ambos lados. Ni el número de paneles ni el tiempo de la reconstrucción puntual son una cota del coste de certificarlos.
+
+Mantengo separado lo ya cerrado de B. La prueba de malla, la referencia artificial y los recortes de control no consumen presupuesto. Para la fuerza, con retoma libre en τ=600, habrá que conservar la respuesta forzada heredada de 600 a 900 también para τ>900, añadir la posterior y sus cruces mutuos y con la libre. No basta continuar sólo con fuerza nueva. Modos y error del lector siguen fuera de esta auditoría. Las tolerancias siguen siendo (2×10^{-8}) en E y Q y (2×10^{-5}) en centroide, usando la energía propia de cada pulso. No se abren las donantes, el piloto ni la automatización.
+
+[Recibo](RECIBO.json) · [Código](propio/) · [Evidencia](evidencia/)

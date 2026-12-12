@@ -1,0 +1,56 @@
+{
+  "archivos_crudos_publicados": false,
+  "base": "af7a3092b722c00ddb7f4a61d9a211b2c5f729ba",
+  "cargo_nuevo_linea_3": 0,
+  "decision_vacio": "indeterminada",
+  "entradas_adjunto_sha256": "01af43770d56d4982997b328f4f9712c0ae515fafd918543de14a0e7c020a323",
+  "huellas_adjunto_sha256": "52e4760dfc3ed7eef0f5a8c5baa4048396c44700406c61d056eb02102fcc9906",
+  "manifiesto_interno_tau600_sha256": "150b26ee30972c48d3d66b27bcb4c376457c3f2bc9d4d48df116d542cf9874cf",
+  "manifiesto_publico": "c46385288965fe58e4e7087d7ec8c63d810a076ffd47c85af293f0a0819b0929",
+  "pasos_M2": 0,
+  "pasos_de_evolucion_lineal": 0,
+  "pausas": [
+    "M2",
+    "donantes",
+    "piloto",
+    "automatización"
+  ],
+  "rama": "ciencia/cp12-p4-validacion",
+  "replica_segundos": {
+    "adjunto_completo": 67.432,
+    "espectros_desde_retomas": 306.681,
+    "integracion_celdas": 204.708,
+    "replica_limpia_total": 620.128
+  },
+  "reproduccion": "REPRODUCCION.md",
+  "salidas_adicionales_exactas": 9,
+  "salidas_adjunto_exactas": 11,
+  "salidas_adjunto_sha256": "d24cd6291c0a94c5136a0de5c1b4852099f1f58f4b8faad398606f0bf80e3540",
+  "salidas_heredadas_exactas": 16,
+  "sha256_partes": {
+    "Runica_tau600_01_de_08(1).zip": "a60ec44f44a3c633afbbb5f288469b4bfbd698d6272f427c8ada08263818c3dd",
+    "Runica_tau600_02_de_08(1).zip": "34ec170814dfeedd6c47856bae292f4740ee6e32cbc2c4cd7c56f79504e25163",
+    "Runica_tau600_03_de_08(1).zip": "5ce8f164ab1269ca1e9ce64560b4f97377e06d20e71aa0122e92ba9bff7073f7",
+    "Runica_tau600_04_de_08(1).zip": "014613d8a56ad27d877a3a1e10e3183248a80ceb25ad0608b59a67fea4625ef7",
+    "Runica_tau600_05_de_08(1).zip": "aa0516ca5322b3eb38d702ccfe2dc0d4f96fa4bf072131c88d0325b2fbd6e075",
+    "Runica_tau600_06_de_08(1).zip": "0352e31dd687fb6e9f3d3fe481fbdb1231033d34dcd0981d75b0d09f4b34932c",
+    "Runica_tau600_07_de_08(1).zip": "672a066b8a20ca88d65114e934438e51c7450af7e238be3afedbd71abb9d251b",
+    "Runica_tau600_08_de_08(1).zip": "4286779e11c277ece4596701a45767e5ca4ac6d0d02ca2498cd34890f4ea02ef"
+  },
+  "trabajador": 1,
+  "umbrales": {
+    "E": 2e-08,
+    "Q": 2e-08,
+    "centroide": 2e-05
+  },
+  "verificaciones": {
+    "FV_exacto": 1196,
+    "celdas_vs_densidad_cardinal": "Solo validación de modelos continuos de interpolación",
+    "cota_continuo_libre_completo": false,
+    "incluye_residuo_chi_W3_menos_W2": true,
+    "nucleo": 160,
+    "referencia_beta": 3
+  },
+  "zip_adjunto_sha256": "6a1031f3f3dfa8798e3b4d9ecc5b4bcb761b337989b29579a587a0107a14b143",
+  "zip_reconstruido_tau600_sha256": "21526e2575a81e47a3674238e4e5ed551d6d6578588319efed6da2fbe67dd679"
+}
