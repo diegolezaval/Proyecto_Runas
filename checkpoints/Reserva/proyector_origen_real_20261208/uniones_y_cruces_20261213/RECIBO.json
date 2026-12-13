@@ -1,0 +1,59 @@
+{
+  "base": "78836831e67fc79d2e7b1367aae2c10813f0c7ba",
+  "cota_complemento_libre_completo": false,
+  "crudos_publicados": false,
+  "igualdad_vacio": "indeterminada",
+  "orden_privada_publicada": false,
+  "pasos_M2": 0,
+  "pasos_lineales": 0,
+  "pausas": [
+    "M2",
+    "donantes",
+    "piloto",
+    "automatización"
+  ],
+  "presupuesto_linea_3_nuevo": 0,
+  "prueba_adjunto_registro_primero_s": 126.879,
+  "rama": "ciencia/cp12-p4-validacion",
+  "replica_adjunto": 14,
+  "replica_nueva": 11,
+  "replica_total_cpu_usuario_s": 339.649,
+  "replica_total_registro_s": 425.677,
+  "reproduccion": "REPRODUCCION.md",
+  "sha256_base": "821243d9c6ccaf9b14b341b06473b8dfa8aa47b469abb2c861ebdb3b1b394509",
+  "sha256_manifiesto_publicado": "8c099bb7c66e63d5a5aaa85d4d731ba63a1e72fbecc447b09679d65f4ef440af",
+  "sha256_paquete_control": "3595caa833a4ebfe1365143425fe3c1b68079b70e0b563ea21cf4886691bae45",
+  "sha256_partes": {
+    "Runica_tau600_01_de_08(1).zip": "a60ec44f44a3c633afbbb5f288469b4bfbd698d6272f427c8ada08263818c3dd",
+    "Runica_tau600_02_de_08(1).zip": "34ec170814dfeedd6c47856bae292f4740ee6e32cbc2c4cd7c56f79504e25163",
+    "Runica_tau600_03_de_08(1).zip": "5ce8f164ab1269ca1e9ce64560b4f97377e06d20e71aa0122e92ba9bff7073f7",
+    "Runica_tau600_04_de_08(1).zip": "014613d8a56ad27d877a3a1e10e3183248a80ceb25ad0608b59a67fea4625ef7",
+    "Runica_tau600_05_de_08(1).zip": "aa0516ca5322b3eb38d702ccfe2dc0d4f96fa4bf072131c88d0325b2fbd6e075",
+    "Runica_tau600_06_de_08(1).zip": "0352e31dd687fb6e9f3d3fe481fbdb1231033d34dcd0981d75b0d09f4b34932c",
+    "Runica_tau600_07_de_08(1).zip": "672a066b8a20ca88d65114e934438e51c7450af7e238be3afedbd71abb9d251b",
+    "Runica_tau600_08_de_08(1).zip": "4286779e11c277ece4596701a45767e5ca4ac6d0d02ca2498cd34890f4ea02ef"
+  },
+  "sha256_reconstruido_tau600": "21526e2575a81e47a3674238e4e5ed551d6d6578588319efed6da2fbe67dd679",
+  "sha256_resultados_paquete": "12a8b8a1863499ee11e94349c5e734d65db764186add96750d32f1156447cdd1",
+  "sha256_salida_nueva": {
+    "AUDITORIA_NUEVA.json": "9bf6dede5ab780a90bd3a5afab5a7eabf33d589270ba8c70a80841423d10ce6b",
+    "BLOQUES_CONTROL.json": "22cea893080efe3978bac02d9a9db89f3397cb036599ce1f29b1b4bc25292ee2",
+    "CADENA_CONTROL.json": "d47f9d428cee6fcb1ead29a3f538ec30c48df1ac89cbb119e6100e87ce9fec84",
+    "CARTAS_EXTERIORES.json": "7c7aca9fc63f000c6b80412d0e928edf5c1add988cf6d253e7183a58cfe91c43",
+    "CRUCE_FISICO.json": "4fb5a44c41dfb9180516c23a3fbc81c13ba731bbfb3a50fd247742950bde85a6",
+    "CUERDA_LOCAL.json": "5c82265e2f6c90509f41ed95fbc4d53425bf99dc9c8586b811f579f066007871",
+    "GMP_CONTROL.json": "35c8e63047ac537d3c1de9fce9b842db429804f748d2e9458cca7c2617dcda45",
+    "HISTORIA_CONTROL.json": "b5a299669c5941c39aa6f8431c14372c60524131b9fc925bba4d112119caba7b",
+    "REAL128_CONTROL.json": "8556ef89fde82a8f7882a8ec05ebb42d1bed5daf0f44caf50b026da160636c87",
+    "SEPARABLE.json": "854411621cb7a2495696d8710a66e0eb2777a012542eeed967e80c0e366eedeb",
+    "WEYL_CONTROL.json": "89f0778dd0a30aeb2e429bc432dc3d332c941b59a8e3cb615632fae1016faf9e"
+  },
+  "sha256_zip": "c9e98dba4cc61c2e79a727a58e297ddaaa3d31d6a618991d8b3ff9d930ef0b48",
+  "tiempos": "Pared total con espera de serialización. Evaluar tiempos por nodo y preparación por separado.",
+  "trabajadores": 1,
+  "umbrales_vacio": {
+    "E": 2e-08,
+    "Q": 2e-08,
+    "centroide": 2e-05
+  }
+}

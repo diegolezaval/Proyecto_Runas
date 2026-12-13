@@ -1,0 +1,40 @@
+{
+  "control": {
+    "diferencia_max": "3.49211185687e-52",
+    "errores_modelo": [
+      [
+        900000,
+        900031,
+        "2.72856306162e-57"
+      ],
+      [
+        900000,
+        1000000000000000000,
+        "3.49211185687e-52"
+      ],
+      [
+        900000,
+        null,
+        "3.05430142974e-52"
+      ]
+    ],
+    "mover_n_al_error": "2.22275874949e-162"
+  },
+  "corte_arbitrario_peso_movido_a_Y": true,
+  "faltante": "Transformadas exteriores firmadas que multiplican las 96 potencias, mas los cruces locales.",
+  "modo3_sin_cargo_nuevo": true,
+  "orden": 96,
+  "parcial_y_limite": true,
+  "razones": {
+    "alto/1": "0.7503938549601727791138",
+    "alto/100": "0.7503938309444788539909",
+    "masa/1": "0.7502401052591064926176",
+    "masa/100": "0.7503937904905530150865"
+  },
+  "resto_kernel_exterior": {
+    "E": "7.427551991291442581355e-16",
+    "M": "1.513019568657618542798e-11",
+    "Q": "5.762479510392975551174e-16"
+  },
+  "validez": "Cruces exteriores separados; no incluye los pares con frecuencias del mismo panel."
+}
