@@ -1,0 +1,77 @@
+{
+  "base": "f0070751a6a2c3433bbdd1c7037df669797aafa4",
+  "cargo_nuevo_linea_3": 0,
+  "contraste_estimado_acumulado": {
+    "E": "3.465716532383082251766073039E-10",
+    "M": "2.261483597013438932529550768E-7",
+    "Q": "1.06503459644415901597626214903E-9",
+    "centroide": "6.690483192032530524775523829033421959125182412320106E-7"
+  },
+  "distribucion": {
+    "SHA256": {
+      "BASE.sha256": "2d45690e8533775b2a0a3550c2dee6f9101fb088b0bf80544eebcdadcba38c5f",
+      "CONTINUAR_RESERVA.md en la raíz": "e0ec84d7dc7e8e93c4fd3e025ba414c681430a3a216c95546f91a290071966e7",
+      "EVIDENCIA.sha256": "335c7006838d8ab83a0327cb03a480dce4d159c2632dea66a664d59cc32ef469",
+      "INFORME.md": "4ab62bbb3d433d1d11a916ad915886f4a3f9a42c2ba8f3fbfb995e3a1e801574",
+      "RELEVO.md": "7ce87f8efbd0e9a4731f70edea39e08bb73c5c6c69f65e75aa0b17baf96fdc4b",
+      "VERIFICAR.md": "b6d6edac32c99f544481f6571ca1e587f31b724e2a2d4a45786230900290983f"
+    },
+    "archivos_de_trabajo_privados": false,
+    "datos_crudos": false,
+    "verificacion": "VERIFICAR.md"
+  },
+  "estado": "Igualdad en vacío indeterminada",
+  "estado_de_M2": "En pausa tras recuperar únicamente los dos intervalos históricos de vacío. Sin pasos posteriores a 900.",
+  "fecha_local": "2026-12-13",
+  "limites": {
+    "E": "2E-8",
+    "Q": "2E-8",
+    "centroide": "0.00002"
+  },
+  "paso": 3,
+  "pausas": [
+    "M2",
+    "donantes",
+    "piloto",
+    "automatización"
+  ],
+  "pendientes": [
+    "fuerza restante e interferencias",
+    "radios físicos del continuo y nueva parte de B",
+    "modos y bordes con cortes ordinarios",
+    "error físico del lector"
+  ],
+  "rama": "ciencia/cp12-p4-validacion",
+  "reproduccion": {
+    "SHA256_zip_reconstruido": "21526e2575a81e47a3674238e4e5ed551d6d6578588319efed6da2fbe67dd679",
+    "archivos_de_base_contrastados": 40,
+    "cortes": [
+      600,
+      700,
+      800,
+      900
+    ],
+    "desde": 600,
+    "ejecuciones_de_cada_tramo": 1,
+    "hasta": 900,
+    "huellas_de_estado_contrastadas": 16,
+    "nodos_mallas": [
+      278859,
+      431275
+    ],
+    "pasos_por_preparacion": 300000,
+    "proyeccion": "Se usaron los coeficientes registrados y se comprobó la continuidad de las caras y el empalme. Sin envolvente de error físico total.",
+    "relectura_publica_identica": [
+      "SALTO.json",
+      "UMBRAL.json",
+      "PRIMITIVA.json",
+      "POLO.json",
+      "BALANCE.json"
+    ],
+    "salidas_derivadas": 16,
+    "segundos_reproduccion_estados": 117.405,
+    "tramos_de_vacio": 2
+  },
+  "ruta": "checkpoints/Reserva/proyector_origen_real_20261208/historia_hasta_900_20261213/",
+  "trabajadores": 1
+}
