@@ -1,0 +1,80 @@
+{
+  "anterior": {
+    "componentes_disjuntas": 320,
+    "correccion_maxima": "2.169181122452052317322e-19",
+    "norma_cuadrada_para_unidad_en_dos_arcos": {
+      "anterior": 2,
+      "integral": 4
+    }
+  },
+  "comparacion_diagnostico_sin_usar_como_cota": {
+    "debajo/Phi/Y_Z": {
+      "diferencia_128": "1.688042778547770513429e-30",
+      "diferencia_abel": "1.310208661862469668911e-25"
+    },
+    "debajo/Phi/Z_Y": {
+      "diferencia_128": "2.929012466356033495412e-31",
+      "diferencia_abel": "1.295659400769446898796e-25"
+    },
+    "debajo/chi/Y_Z": {
+      "diferencia_128": "8.153401775462103282656e-35",
+      "diferencia_abel": "5.519503112373784136162e-28"
+    },
+    "debajo/chi/Z_Y": {
+      "diferencia_128": "2.901488908428725914787e-34",
+      "diferencia_abel": "3.02531780185589835893e-28"
+    },
+    "encima/Phi/Y_Z": {
+      "diferencia_128": "2.385260174741812811071e-31",
+      "diferencia_abel": "1.920127379939724088846e-25"
+    },
+    "encima/Phi/Z_Y": {
+      "diferencia_128": "1.544786934203893794742e-30",
+      "diferencia_abel": "1.90139803008359092935e-25"
+    },
+    "encima/chi/Y_Z": {
+      "diferencia_128": "1.234888218071439864635e-34",
+      "diferencia_abel": "5.411899513893123695299e-27"
+    },
+    "encima/chi/Z_Y": {
+      "diferencia_128": "3.771712478918751371514e-35",
+      "diferencia_abel": "3.630806123815544484621e-27"
+    }
+  },
+  "intervalo_M_de_900_a_900_128": {
+    "adelantada": [
+      "6.530741202263277740299999999999998e-14",
+      "6.534142090180374399700000000000002e-14"
+    ],
+    "contraste": [
+      "6.528110827787433656999999999999998e-14",
+      "6.535223426548046323000000000000002e-14"
+    ],
+    "original": [
+      "7.547790502594431559999999999999998e-18",
+      "7.942590579263316440000000000000002e-18"
+    ]
+  },
+  "referencias": {
+    "directos_nuevos": {
+      "componentes": 128,
+      "desvio_maximo": "2.69143126346776619251e-18",
+      "razon_max": "0.01103579105200339496727"
+    },
+    "veinte_antes_de_restituir": {
+      "componentes": 320,
+      "desvio_maximo": "1.066340228020494826356e-22",
+      "razon_max": "0.0003681974071388591474979"
+    },
+    "veinte_restituidos": {
+      "componentes": 320,
+      "desvio_maximo": "1.075168071108899062896e-22",
+      "razon_max": "0.0003712451166630586109131"
+    },
+    "ventana_64": {
+      "componentes": 1040,
+      "desvio_maximo": "1.634505568410448228948e-22",
+      "razon_max": "0.0005625324481518273533507"
+    }
+  }
+}

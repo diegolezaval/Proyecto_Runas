@@ -1,0 +1,659 @@
+{
+  "alcance": "Y de masa frente al complemento, incluido Y una vez. No incluye Z con Z. No sumar subtotales a sus componentes.",
+  "cortes": "uniforme para intervalos, incluso fraccionarios. Mayorante infinito desde 900.",
+  "lejano": "p [0,.01], [.05,.5], [.5,2.5], [2.5,pi−1e−4], remate. Complemento de B.",
+  "maximo_continuo_exterior": "4.485808461524356296549",
+  "partidas": {
+    "central": {
+      "E/adelantada": {
+        "infinito_mayorante": "4.711909892103361658467e-13",
+        "uniforme": "9.421135372737658575204e-13"
+      },
+      "E/contraste": {
+        "infinito_mayorante": "6.95683580605952307481e-13",
+        "uniforme": "1.390934817845477963746e-12"
+      },
+      "E/original": {
+        "infinito_mayorante": "5.007599163048179859626e-16",
+        "uniforme": "9.494991085930402548995e-16"
+      },
+      "M/adelantada": {
+        "infinito_mayorante": "4.052472863954760220011e-10",
+        "uniforme": "4.657850748834180931892e-9"
+      },
+      "M/contraste": {
+        "infinito_mayorante": "5.982039333987677301762e-10",
+        "uniforme": "6.768759032733213928895e-9"
+      },
+      "M/original": {
+        "infinito_mayorante": "2.351568394564879163875e-12",
+        "uniforme": "3.420684140872173202634e-11"
+      },
+      "Q/adelantada": {
+        "infinito_mayorante": "3.48550176248183431992e-11",
+        "uniforme": "6.969105127195408801977e-11"
+      },
+      "Q/contraste": {
+        "infinito_mayorante": "4.386777790653377017382e-11",
+        "uniforme": "8.771137526677006632923e-11"
+      },
+      "Q/original": {
+        "infinito_mayorante": "1.332229805304668937596e-14",
+        "uniforme": "2.465895133604883426955e-14"
+      }
+    },
+    "debajo_resto": {
+      "E/adelantada": {
+        "infinito_mayorante": "4.697989223642128180193e-13",
+        "uniforme": "9.395978447284256360384e-13"
+      },
+      "E/contraste": {
+        "infinito_mayorante": "6.93925553224877731925e-13",
+        "uniforme": "1.387851106449755463851e-12"
+      },
+      "E/original": {
+        "infinito_mayorante": "7.679669876249496073654e-17",
+        "uniforme": "1.535933975249899214732e-16"
+      },
+      "M/adelantada": {
+        "infinito_mayorante": "3.965640289786509686753e-10",
+        "uniforme": "4.64045801451103034874e-9"
+      },
+      "M/contraste": {
+        "infinito_mayorante": "5.857140351738736249884e-10",
+        "uniforme": "6.746900337780270015119e-9"
+      },
+      "M/original": {
+        "infinito_mayorante": "9.093469139812986756718e-14",
+        "uniforme": "2.877394909455448988002e-11"
+      },
+      "Q/adelantada": {
+        "infinito_mayorante": "3.479075717785218869891e-11",
+        "uniforme": "6.95815143557043773978e-11"
+      },
+      "Q/contraste": {
+        "infinito_mayorante": "4.379289348876571771884e-11",
+        "uniforme": "8.758578697753143543767e-11"
+      },
+      "Q/original": {
+        "infinito_mayorante": "1.860897253407437210778e-15",
+        "uniforme": "3.721794506814874421555e-15"
+      }
+    },
+    "debajo_vecino": {
+      "E/adelantada": {
+        "infinito_mayorante": "1.183205399295912735318e-16",
+        "uniforme": "2.366410798591825470635e-16"
+      },
+      "E/contraste": {
+        "infinito_mayorante": "1.884587181418092294036e-16",
+        "uniforme": "3.76917436283618458807e-16"
+      },
+      "E/original": {
+        "infinito_mayorante": "3.380530169864661788293e-17",
+        "uniforme": "6.761060339729323576584e-17"
+      },
+      "M/adelantada": {
+        "infinito_mayorante": "9.379772494975166334949e-13",
+        "uniforme": "1.398148502262723082047e-12"
+      },
+      "M/contraste": {
+        "infinito_mayorante": "1.315024508933290384653e-12",
+        "uniforme": "1.849248174050190392234e-12"
+      },
+      "M/original": {
+        "infinito_mayorante": "3.120546650882776319804e-13",
+        "uniforme": "5.527386375226304749583e-13"
+      },
+      "Q/adelantada": {
+        "infinito_mayorante": "8.407726876589509297576e-15",
+        "uniforme": "1.681545375317901859516e-14"
+      },
+      "Q/contraste": {
+        "infinito_mayorante": "1.092171757211394391934e-14",
+        "uniforme": "2.184343514422788783867e-14"
+      },
+      "Q/original": {
+        "infinito_mayorante": "1.310658447859721413184e-15",
+        "uniforme": "2.621316895719442826366e-15"
+      }
+    },
+    "encima_resto": {
+      "E/adelantada": {
+        "infinito_mayorante": "8.347750625935185021768e-16",
+        "uniforme": "1.669550125187037004355e-15"
+      },
+      "E/contraste": {
+        "infinito_mayorante": "8.966172428974177378186e-16",
+        "uniforme": "1.793234485794835475638e-15"
+      },
+      "E/original": {
+        "infinito_mayorante": "3.128252498756413407987e-16",
+        "uniforme": "6.256504997512826815973e-16"
+      },
+      "M/adelantada": {
+        "infinito_mayorante": "7.163221871243860008679e-13",
+        "uniforme": "8.283501408793222851842e-12"
+      },
+      "M/contraste": {
+        "infinito_mayorante": "7.721999474731141545278e-13",
+        "uniforme": "8.804143766004490396074e-12"
+      },
+      "M/original": {
+        "infinito_mayorante": "2.669532933678883245902e-13",
+        "uniforme": "3.056322920370525112867e-12"
+      },
+      "Q/adelantada": {
+        "infinito_mayorante": "2.597205556642212043607e-14",
+        "uniforme": "5.194411113284424087212e-14"
+      },
+      "Q/contraste": {
+        "infinito_mayorante": "2.656942140777409317712e-14",
+        "uniforme": "5.313884281554818635422e-14"
+      },
+      "Q/original": {
+        "infinito_mayorante": "7.250110165584476345627e-15",
+        "uniforme": "1.450022033116895269127e-14"
+      }
+    },
+    "encima_vecino": {
+      "E/adelantada": {
+        "infinito_mayorante": "1.705300966937638789253e-16",
+        "uniforme": "3.410601933875277578505e-16"
+      },
+      "E/contraste": {
+        "infinito_mayorante": "2.40608053608697370278e-16",
+        "uniforme": "4.812161072173947405559e-16"
+      },
+      "E/original": {
+        "infinito_mayorante": "2.531194195143934951886e-17",
+        "uniforme": "5.062388390287869903771e-17"
+      },
+      "M/adelantada": {
+        "infinito_mayorante": "1.156989980141277720003e-12",
+        "uniforme": "1.839116412032764245828e-12"
+      },
+      "M/contraste": {
+        "infinito_mayorante": "1.555002493167799067805e-12",
+        "uniforme": "2.357631737569331406163e-12"
+      },
+      "M/original": {
+        "infinito_mayorante": "2.605700401275199314872e-13",
+        "uniforme": "4.027750516910231502337e-13"
+      },
+      "Q/adelantada": {
+        "infinito_mayorante": "1.089668684054449194431e-14",
+        "uniforme": "2.17933736810889838886e-14"
+      },
+      "Q/contraste": {
+        "infinito_mayorante": "1.321273249069039948964e-14",
+        "uniforme": "2.642546498138079897926e-14"
+      },
+      "Q/original": {
+        "infinito_mayorante": "9.149874161505099240108e-16",
+        "uniforme": "1.829974832301019848023e-15"
+      }
+    },
+    "extremo": {
+      "E/adelantada": {
+        "infinito_mayorante": "2.227837533396034585882e-20",
+        "uniforme": "4.455675066792069171762e-20"
+      },
+      "E/contraste": {
+        "infinito_mayorante": "3.064814595991302578921e-20",
+        "uniforme": "6.12962919198260515784e-20"
+      },
+      "E/original": {
+        "infinito_mayorante": "8.369770625952679930392e-21",
+        "uniforme": "1.67395412519053598608e-20"
+      },
+      "M/adelantada": {
+        "infinito_mayorante": "1.864270733175288011673e-17",
+        "uniforme": "1.476817999223367438687e-15"
+      },
+      "M/contraste": {
+        "infinito_mayorante": "2.564661714954633996204e-17",
+        "uniforme": "2.817597335275866874235e-15"
+      },
+      "M/original": {
+        "infinito_mayorante": "7.003909817793459845311e-18",
+        "uniforme": "1.340779336052499435549e-15"
+      },
+      "Q/adelantada": {
+        "infinito_mayorante": "3.196498375843565996999e-20",
+        "uniforme": "6.392996751687131993997e-20"
+      },
+      "Q/contraste": {
+        "infinito_mayorante": "4.226657972365652886351e-20",
+        "uniforme": "8.453315944731305772701e-20"
+      },
+      "Q/original": {
+        "infinito_mayorante": "1.030159596522086889353e-20",
+        "uniforme": "2.060319193044173778705e-20"
+      }
+    },
+    "lejano": {
+      "E/adelantada": {
+        "infinito_mayorante": "3.725501432015637160687e-9",
+        "uniforme": "7.45100286403127432137e-9"
+      },
+      "E/contraste": {
+        "infinito_mayorante": "5.342776704799955945549e-9",
+        "uniforme": "1.068555340959991189111e-8"
+      },
+      "E/original": {
+        "infinito_mayorante": "1.617275272784318784863e-9",
+        "uniforme": "3.234550545568637569727e-9"
+      },
+      "M/adelantada": {
+        "infinito_mayorante": "0.00000312476842503241811194",
+        "uniforme": "0.00003655493099883018227164"
+      },
+      "M/contraste": {
+        "infinito_mayorante": "0.000004481587019563888129415",
+        "uniforme": "0.00005172052437744238575537"
+      },
+      "M/original": {
+        "infinito_mayorante": "0.000001356818594531470017478",
+        "uniforme": "0.00001516559337861220348375"
+      },
+      "Q/adelantada": {
+        "infinito_mayorante": "0.0000002240133574960341572569",
+        "uniforme": "0.0000004480267149920683145135"
+      },
+      "Q/contraste": {
+        "infinito_mayorante": "0.0000002947215991075420830649",
+        "uniforme": "0.0000005894431982150841661295"
+      },
+      "Q/original": {
+        "infinito_mayorante": "7.070824161150792580806e-8",
+        "uniforme": "0.0000001414164832230158516164"
+      }
+    },
+    "p_005_05": {
+      "E/adelantada": {
+        "infinito_mayorante": "2.247637603212578090891e-9",
+        "uniforme": "4.495275206425156181781e-9"
+      },
+      "E/contraste": {
+        "infinito_mayorante": "3.115051855916910368416e-9",
+        "uniforme": "6.230103711833820736831e-9"
+      },
+      "E/original": {
+        "infinito_mayorante": "8.674142527043322775248e-10",
+        "uniforme": "1.734828505408664555051e-9"
+      },
+      "M/adelantada": {
+        "infinito_mayorante": "0.000001882267736199880558193",
+        "uniforme": "0.00002192475464313541561241"
+      },
+      "M/contraste": {
+        "infinito_mayorante": "0.000002608676244380584302139",
+        "uniforme": "0.00003003794119504764222942"
+      },
+      "M/original": {
+        "infinito_mayorante": "0.0000007264085081807037439466",
+        "uniforme": "0.000008113186551912226617012"
+      },
+      "Q/adelantada": {
+        "infinito_mayorante": "3.681047218285045346253e-8",
+        "uniforme": "7.362094436570090692505e-8"
+      },
+      "Q/contraste": {
+        "infinito_mayorante": "4.839637159973162493351e-8",
+        "uniforme": "9.6792743199463249867e-8"
+      },
+      "Q/original": {
+        "infinito_mayorante": "1.158589941688117147099e-8",
+        "uniforme": "2.317179883376234294197e-8"
+      }
+    },
+    "p_05_25": {
+      "E/adelantada": {
+        "infinito_mayorante": "8.81882687175746935191e-13",
+        "uniforme": "1.763765374351493870383e-12"
+      },
+      "E/contraste": {
+        "infinito_mayorante": "1.217673571835608043227e-12",
+        "uniforme": "2.435347143671216086452e-12"
+      },
+      "E/original": {
+        "infinito_mayorante": "3.357908846598611080346e-13",
+        "uniforme": "6.715817693197222160691e-13"
+      },
+      "M/adelantada": {
+        "infinito_mayorante": "7.379873935254849060597e-10",
+        "uniforme": "8.594975107936821573196e-9"
+      },
+      "M/contraste": {
+        "infinito_mayorante": "1.018987931668339294004e-9",
+        "uniforme": "1.173480842217992010426e-8"
+      },
+      "M/original": {
+        "infinito_mayorante": "2.810005381428543879435e-10",
+        "uniforme": "3.139833314243098531057e-9"
+      },
+      "Q/adelantada": {
+        "infinito_mayorante": "1.51369264937873037942e-12",
+        "uniforme": "3.027385298757460758839e-12"
+      },
+      "Q/contraste": {
+        "infinito_mayorante": "1.995132197746248630645e-12",
+        "uniforme": "3.990264395492497261289e-12"
+      },
+      "Q/original": {
+        "infinito_mayorante": "4.814395483675182512249e-13",
+        "uniforme": "9.628790967350365024496e-13"
+      }
+    },
+    "p_0_001": {
+      "E/adelantada": {
+        "infinito_mayorante": "1.476960380421174952984e-9",
+        "uniforme": "2.953920760842349905966e-9"
+      },
+      "E/contraste": {
+        "infinito_mayorante": "2.226478671949716112788e-9",
+        "uniforme": "4.452957343899432225574e-9"
+      },
+      "E/original": {
+        "infinito_mayorante": "7.49518291528541159804e-10",
+        "uniforme": "1.499036583057082319609e-9"
+      },
+      "M/adelantada": {
+        "infinito_mayorante": "0.000001241744655140503209114",
+        "uniforme": "0.00001462137240037347242124"
+      },
+      "M/contraste": {
+        "infinito_mayorante": "0.000001871867935473255131863",
+        "uniforme": "0.00002167057470013309198057"
+      },
+      "M/original": {
+        "infinito_mayorante": "0.0000006301232803327519227497",
+        "uniforme": "0.000007049202299759619559335"
+      },
+      "Q/adelantada": {
+        "infinito_mayorante": "0.0000001872013554321377522172",
+        "uniforme": "0.0000003744027108642755044343"
+      },
+      "Q/contraste": {
+        "infinito_mayorante": "0.0000002463232112116042723703",
+        "uniforme": "0.0000004926464224232085447405"
+      },
+      "Q/original": {
+        "infinito_mayorante": "5.912185577946652015314e-8",
+        "uniforme": "0.0000001182437115589330403064"
+      }
+    },
+    "p_25_extremo": {
+      "E/adelantada": {
+        "infinito_mayorante": "2.156567242999454146617e-14",
+        "uniforme": "4.313134485998908293232e-14"
+      },
+      "E/contraste": {
+        "infinito_mayorante": "2.850333084571034009345e-14",
+        "uniforme": "5.700666169142068018689e-14"
+      },
+      "E/original": {
+        "infinito_mayorante": "6.937658415715798627286e-15",
+        "uniforme": "1.387531683143159725458e-14"
+      },
+      "M/adelantada": {
+        "infinito_mayorante": "1.804627986615239410525e-11",
+        "uniforme": "2.089787365394171784403e-10"
+      },
+      "M/contraste": {
+        "infinito_mayorante": "2.385175273373896840735e-11",
+        "uniforme": "2.7367102187428998768e-10"
+      },
+      "M/original": {
+        "infinito_mayorante": "5.805472867586574302108e-12",
+        "uniforme": "6.469228533487280923973e-11"
+      },
+      "Q/adelantada": {
+        "infinito_mayorante": "1.61883646078628703173e-14",
+        "uniforme": "3.237672921572574063459e-14"
+      },
+      "Q/contraste": {
+        "infinito_mayorante": "2.116396617293257083868e-14",
+        "uniforme": "4.232793234586514167734e-14"
+      },
+      "Q/original": {
+        "infinito_mayorante": "4.975601565069700521375e-15",
+        "uniforme": "9.951203130139401042749e-15"
+      }
+    },
+    "propio": {
+      "E/adelantada": {
+        "infinito_mayorante": "8.948038230215805755192e-17",
+        "uniforme": "8.948038230215805755192e-17"
+      },
+      "E/contraste": {
+        "infinito_mayorante": "1.561933972235986270539e-16",
+        "uniforme": "1.561933972235986270539e-16"
+      },
+      "E/original": {
+        "infinito_mayorante": "1.734024133886523900849e-17",
+        "uniforme": "1.734024133886523900849e-17"
+      },
+      "M/adelantada": {
+        "infinito_mayorante": "1.965531617850450434799e-12",
+        "uniforme": "1.965531617850450434799e-12"
+      },
+      "M/contraste": {
+        "infinito_mayorante": "3.199745531543023005026e-12",
+        "uniforme": "3.199745531543023005026e-12"
+      },
+      "M/original": {
+        "infinito_mayorante": "4.778680510769035425864e-13",
+        "uniforme": "4.778680510769035425864e-13"
+      },
+      "Q/adelantada": {
+        "infinito_mayorante": "6.327992560866126201379e-15",
+        "uniforme": "6.327992560866126201379e-15"
+      },
+      "Q/contraste": {
+        "infinito_mayorante": "8.057741977785820238713e-15",
+        "uniforme": "8.057741977785820238713e-15"
+      },
+      "Q/original": {
+        "infinito_mayorante": "6.618815900148481607771e-16",
+        "uniforme": "6.618815900148481607771e-16"
+      }
+    },
+    "resto": {
+      "E/adelantada": {
+        "infinito_mayorante": "4.706336974268063365214e-13",
+        "uniforme": "9.412673948536126730427e-13"
+      },
+      "E/contraste": {
+        "infinito_mayorante": "6.948221704677751496629e-13",
+        "uniforme": "1.389644340935550299327e-12"
+      },
+      "E/original": {
+        "infinito_mayorante": "3.896219486381363015353e-16",
+        "uniforme": "7.792438972762726030704e-16"
+      },
+      "M/adelantada": {
+        "infinito_mayorante": "3.972803511657753546762e-10",
+        "uniforme": "4.648741515919823571592e-9"
+      },
+      "M/contraste": {
+        "infinito_mayorante": "5.86486235121346739143e-10",
+        "uniforme": "6.755704481546274505515e-9"
+      },
+      "M/original": {
+        "infinito_mayorante": "3.578879847660181921574e-13",
+        "uniforme": "3.183027201492501499288e-11"
+      },
+      "Q/adelantada": {
+        "infinito_mayorante": "3.481672923341861081934e-11",
+        "uniforme": "6.963345846683722163867e-11"
+      },
+      "Q/contraste": {
+        "infinito_mayorante": "4.381946291017349181202e-11",
+        "uniforme": "8.763892582034698362403e-11"
+      },
+      "Q/original": {
+        "infinito_mayorante": "9.111007418991913556403e-15",
+        "uniforme": "1.822201483798382711282e-14"
+      }
+    },
+    "solape": {
+      "E/adelantada": {
+        "infinito_mayorante": "1.78960764604316115104e-16",
+        "uniforme": "1.78960764604316115104e-16"
+      },
+      "E/contraste": {
+        "infinito_mayorante": "2.761499692030525912929e-16",
+        "uniforme": "2.761499692030525912929e-16"
+      },
+      "E/original": {
+        "infinito_mayorante": "3.468048267773047801697e-17",
+        "uniforme": "3.468048267773047801697e-17"
+      },
+      "M/adelantada": {
+        "infinito_mayorante": "3.906436382211422536473e-12",
+        "uniforme": "3.906436382211422536473e-12"
+      },
+      "M/contraste": {
+        "infinito_mayorante": "5.647925743776878575576e-12",
+        "uniforme": "5.647925743776878575576e-12"
+      },
+      "M/original": {
+        "infinito_mayorante": "9.431876535061598656627e-13",
+        "uniforme": "9.431876535061598656627e-13"
+      },
+      "Q/adelantada": {
+        "infinito_mayorante": "1.265598512173225240277e-14",
+        "uniforme": "1.265598512173225240277e-14"
+      },
+      "Q/contraste": {
+        "infinito_mayorante": "1.612280431968819813332e-14",
+        "uniforme": "1.612280431968819813332e-14"
+      },
+      "Q/original": {
+        "infinito_mayorante": "1.323763180029696321555e-15",
+        "uniforme": "1.323763180029696321555e-15"
+      }
+    },
+    "todo": {
+      "E/adelantada": {
+        "infinito_mayorante": "4.709225480634296916739e-13",
+        "uniforme": "9.418450961268593833476e-13"
+      },
+      "E/contraste": {
+        "infinito_mayorante": "6.952512372395256562625e-13",
+        "uniforme": "1.390502474479051312526e-12"
+      },
+      "E/original": {
+        "infinito_mayorante": "4.48739192288222268937e-16",
+        "uniforme": "8.974783845764445378739e-16"
+      },
+      "M/adelantada": {
+        "infinito_mayorante": "3.993753183954141490297e-10",
+        "uniforme": "4.651978780834119058919e-9"
+      },
+      "M/contraste": {
+        "infinito_mayorante": "5.893562621234478285954e-10",
+        "uniforme": "6.759911361457894027313e-9"
+      },
+      "M/original": {
+        "infinito_mayorante": "9.305126899818157556247e-13",
+        "uniforme": "3.278578570413866861808e-11"
+      },
+      "Q/adelantada": {
+        "infinito_mayorante": "3.483603364713574482058e-11",
+        "uniforme": "6.967206729427148964115e-11"
+      },
+      "Q/contraste": {
+        "infinito_mayorante": "4.384359736023629615543e-11",
+        "uniforme": "8.768719472047259231084e-11"
+      },
+      "Q/original": {
+        "infinito_mayorante": "1.133665328300214489361e-14",
+        "uniforme": "2.26733065660042897872e-14"
+      }
+    },
+    "vecinos": {
+      "E/adelantada": {
+        "infinito_mayorante": "2.88850636623355152457e-16",
+        "uniforme": "5.776760070084654836261e-16"
+      },
+      "E/contraste": {
+        "infinito_mayorante": "4.290667717505065996814e-16",
+        "uniforme": "8.58132900220462201906e-16"
+      },
+      "E/original": {
+        "infinito_mayorante": "5.911724365008596740178e-17",
+        "uniforme": "1.182090828796201166223e-16"
+      },
+      "M/adelantada": {
+        "infinito_mayorante": "2.094967229638794353497e-12",
+        "uniforme": "3.237264914295487327874e-12"
+      },
+      "M/contraste": {
+        "infinito_mayorante": "2.870027002101089452456e-12",
+        "uniforme": "4.206879911619521798396e-12"
+      },
+      "M/original": {
+        "infinito_mayorante": "5.726247052157975634674e-13",
+        "uniforme": "9.555136892136536251918e-13"
+      },
+      "Q/adelantada": {
+        "infinito_mayorante": "1.930441371713400124188e-14",
+        "uniforme": "3.860882743426800248375e-14"
+      },
+      "Q/contraste": {
+        "infinito_mayorante": "2.413445006280434340897e-14",
+        "uniforme": "4.826890012560868681792e-14"
+      },
+      "Q/original": {
+        "infinito_mayorante": "2.225645864010231337194e-15",
+        "uniforme": "4.451291728020462674387e-15"
+      }
+    },
+    "ventana_completa": {
+      "E/adelantada": {
+        "infinito_mayorante": "3.725972623004847496854e-9",
+        "uniforme": "7.451944977568548087229e-9"
+      },
+      "E/contraste": {
+        "infinito_mayorante": "5.343472388380561897858e-9",
+        "uniforme": "1.068694434441775736909e-8"
+      },
+      "E/original": {
+        "infinito_mayorante": "1.617275773544235089682e-9",
+        "uniforme": "3.234551495067746162769e-9"
+      },
+      "M/adelantada": {
+        "infinito_mayorante": "0.000003125173672318813587964",
+        "uniforme": "0.00003655958884957901645259"
+      },
+      "M/contraste": {
+        "infinito_mayorante": "0.000004482185223497286897147",
+        "uniforme": "0.00005172729313647511896931"
+      },
+      "M/original": {
+        "infinito_mayorante": "0.000001356820946099864582359",
+        "uniforme": "0.0000151656275854536122055"
+      },
+      "Q/adelantada": {
+        "infinito_mayorante": "0.0000002240482125136589756002",
+        "uniforme": "0.0000004480964060433402686017"
+      },
+      "Q/contraste": {
+        "infinito_mayorante": "0.0000002947654668854486168352",
+        "uniforme": "0.000000589530909590350936196"
+      },
+      "Q/original": {
+        "infinito_mayorante": "7.070825493380597885476e-8",
+        "uniforme": "0.0000001414165078819671876654"
+      }
+    }
+  },
+  "unidades": [
+    "E",
+    "Q",
+    "E tau centrado"
+  ]
+}

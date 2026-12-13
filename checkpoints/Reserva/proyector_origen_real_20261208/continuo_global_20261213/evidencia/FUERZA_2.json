@@ -1,0 +1,43 @@
+{
+  "alcance": "Aporte algebraico del valor y un término de diferencia elegido en τ=600. Se conserva aparte el resto de fuerza, incluido el primer incremento.",
+  "casos": {
+    "adelantada": {
+      "coef_modo3": [
+        1.4320889195452303e-26,
+        1.096450495469676e-25,
+        -2.0370704461505867e-20,
+        3.0743977717090225e-23,
+        3.435082893994811e-23,
+        -1.4492141985491497e-18
+      ],
+      "integral_radial_sin_4pi": {
+        "F_chi_sobre_m2": -0.00018568225780185427,
+        "chi": -0.00022044628528122162,
+        "dF_chi_sobre_m2": -6.288156458040229e-16,
+        "v_chi": -0.018212297236364448
+      }
+    },
+    "original": {
+      "coef_modo3": [
+        -1.523446324628059e-25,
+        -2.8401201131639766e-25,
+        5.932239660497354e-21,
+        -7.399938011918608e-23,
+        -7.531737555601629e-23,
+        1.445032979918857e-18
+      ],
+      "integral_radial_sin_4pi": {
+        "F_chi_sobre_m2": -0.00018564738433998914,
+        "chi": -0.00022036185778988716,
+        "dF_chi_sobre_m2": 2.0812579821449334e-17,
+        "v_chi": -0.01821122225343053
+      }
+    }
+  },
+  "identidades_racionales": 42,
+  "proyeccion": {
+    "corriente_antes": 2.7012680287041846e-13,
+    "corriente_interpolada": 3.522025769989168e-11,
+    "nodos_salida": 2862
+  }
+}

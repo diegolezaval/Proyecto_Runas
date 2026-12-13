@@ -1,0 +1,139 @@
+{
+  "base": "bdce32ab225a529cc26f0bdb69a37ca7b94c39e4",
+  "cruce_parcial_chi_intervalo": {
+    "adelantada": [
+      "0.00412347005151145436523911534319870366841837531588",
+      "0.00412731403874189198946955893954349169340976729851"
+    ],
+    "adelantada-original": [
+      "0.00000199148781053384719377482843698539857139491030239",
+      "0.00000199494715353097078469928220189470832336635256854"
+    ],
+    "original": [
+      "0.00412147724439665088366710064448557114115829255402",
+      "0.00412532041089263065310095184172874994119896569362"
+    ]
+  },
+  "dictamen": "Indeterminado. El intervalo de masa cubre un producto. La suma global es numérica y falta la fuerza restante.",
+  "entorno": {
+    "gcc": "14.2.0",
+    "mpmath": "1.3.0",
+    "numpy": "2.3.5",
+    "python": "3.12.16",
+    "scipy": "1.17.0",
+    "sistema": "Linux x86-64"
+  },
+  "fecha": "2026-12-13",
+  "huellas_arco": {
+    "ARMONICOS.json": "1189d567ab703f9b917eb83a7b6b11c95dae0c84b0207c3f6bd9d8dd2331c125",
+    "BALANCE.json": "7c1a248c73877e6b8ef515329d94116f468a3f3e7d7ee11a3a486c2a5eeeb016",
+    "CONTINUO.json": "fdbba366a79bc42eb440be4da7f3e067172fd9db3b37b647eefa08c8421753a0",
+    "CONTROLES.json": "861c4baf4e537d21ddf455c070b0a2739badaf2438629b4c1f370b92bb97ce5a",
+    "FIRMADO_900000.json": "c472ea3086de56341d75451c5ef3119167504e04449fff331cc31779e41f48dc",
+    "FIRMADO_900128.json": "7e95bb68ee6e72ae1a08ff0f89dfb564ec247f72d05cfb5d32b878c289c5a69f",
+    "MALLA.json": "7ff4f814f6b190673f85efbb7658735677e31767a46ac681ca3455a51b7c576d",
+    "NODOS.sha256": "2c17a640131038e0bc7cc693fe142c12e1f6dd2fb9f8a33c3b9e74aefc9d6acc"
+  },
+  "huellas_globales": {
+    "ARBOL.json": "de9f7d809b4e7fb02c9225bcc3e11b07be5d3157398c9d6c0deb154ae9d3add8",
+    "BALANCE.json": "3ae4cf8e52a5de12584b8dcd0322b947e7891ce93d74fb455e99f2ce8afb2c14",
+    "CONTROL_MASA.json": "dc56c9f91923af43b8cc5f2c9b651c07ff9059ef781246bc21e7efecba2d03c0",
+    "EXTREMOS_1.json": "18de0b8deb253cff1c463b8108f9c6dc103d972f1d1a0852abda8f31b174cc9d",
+    "EXTREMOS_2.json": "524e422d04eefd98b8d3d7ff20133d5b3690f7886c6c6254e9569dc8bc272c67",
+    "FRONTERA_1.json": "ac6344b720148acf311b05d79c158599c3ba0460a187bb95b500245acba34805",
+    "FRONTERA_2.json": "17ca3ea2e976959fe7bb6e378c5957ed4566b8523ef2860145c0434120e4e898",
+    "FUERZA_1.json": "cd4ccbbfe98bad34d26ccc401cba105f0d90b43ff9b889745f67229c7c68e57f",
+    "FUERZA_2.json": "e35910c4af6f3d1f3d4d59b2b581fe40ee2372c8dce69b50e154f76accfbe30e",
+    "LIBRE_1.json": "b378fda14590ed316e40032354d0ab3939386b288fe82395285b5de13c85c22d",
+    "LIBRE_2.json": "d5a5d1723c1f9687f67168b88e2d98d25d21412dab286898b08fea4300895ae7",
+    "MASA.json": "bff40cd5beb5d83ea68c8f0bd10d4d11fcbe7984657907eafaa48584cf3c6bbc",
+    "RADIAL_1.json": "15e89b1bd62b112dbc3c4cf50776c62a4487ebd99d1c7399fa34fedfca939f44",
+    "RADIAL_2.json": "acc2ce12dce37423c9a10dcde4cfcb97564dea3733268b7e459451d213cec2c6"
+  },
+  "incremento_numerico_frontera": [
+    [
+      -3.1642630336547787e-10,
+      -3.1675734748170744e-10,
+      -3.3104411643871416e-13
+    ],
+    [
+      -2.2353081555882233e-21,
+      -1.1299549195017375e-16,
+      -1.1299312979506736e-16
+    ],
+    [
+      -0.005023522061378824,
+      -0.005027611083035524,
+      -4.089021656699933e-06
+    ]
+  ],
+  "insumos": {
+    "archivos_base": 32,
+    "crudos_incluidos": false,
+    "partes": 8,
+    "sha256_MANIFIESTO_BASE": "8044b3782bff262aef29c449b9c342917e453ee519b6f3995be90f923a4b4668",
+    "sha256_reconstruido": "21526e2575a81e47a3674238e4e5ed551d6d6578588319efed6da2fbe67dd679"
+  },
+  "libre_numerico_sin_radio_fisico": [
+    [
+      4.432536088827065e-09,
+      4.430789144561536e-09,
+      -1.7469442653430818e-12
+    ],
+    [
+      1.7251905392413342e-18,
+      2.286919279909666e-14,
+      2.2867467609964165e-14
+    ],
+    [
+      0.010629204754205054,
+      0.01063427262325771,
+      5.06786905265421e-06
+    ]
+  ],
+  "lineas": {
+    "automatizacion": false,
+    "cargo_nuevo_linea_3": 0,
+    "donantes": false,
+    "pasos_M2_nuevos": 0,
+    "piloto": false,
+    "trabajadores": 1
+  },
+  "orden_columnas": [
+    "original",
+    "adelantada",
+    "adelantada-original"
+  ],
+  "orden_filas": [
+    "E",
+    "Q",
+    "M"
+  ],
+  "rama": "ciencia/cp12-p4-validacion",
+  "tolerancias": {
+    "E": 2e-08,
+    "Q": 2e-08,
+    "centroide": 2e-05
+  },
+  "verificacion": {
+    "arco_desde_ocho_partes": {
+      "coincidencias": 8,
+      "segundos": 250.004,
+      "tablas_con_huella": 26
+    },
+    "casos_armonicos": 24,
+    "controles_sobre_mallas_reconstruidas": {
+      "coincidencias": 5,
+      "segundos": 84.592
+    },
+    "descripcion": "Cálculos por etapas, con directorios y tablas de salida independientes. Comparación de todos los bytes de los resultados. Se conservaron los programas verificados y se regeneraron los manifiestos sobre esta selección.",
+    "fuera_intervalo_local": 0,
+    "global_desde_ocho_partes": {
+      "coincidencias": 9,
+      "segundos": 648.835
+    },
+    "identidades_racionales_fuerza": 42,
+    "incluye_128_pasos_directos": true,
+    "pruebas_bloque": 72
+  }
+}
